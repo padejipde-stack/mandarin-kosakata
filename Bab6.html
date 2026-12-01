@@ -2662,17 +2662,17 @@
   // Finals dan Regex Pinyin untuk mencocokkan suku kata (syllable) Mandarin
   // ⚡ ERHUA (儿化) AWARE: suku kata berakhiran -r yang BUKAN "er/ér/ěr/èr" dianggap
   //    sebagai fusion dengan karakter 儿 berikutnya. Contoh: nǎr = 哪+儿, tiáor = 条+儿
-  const _A = '[aāáǎàĀÁǍÀ]', _O = '[oōóǒòŌÓǑÒ]', _E = '[eēéěèĒÉĚÈ]', _I = '[iīíǐìĪÍǏÌ]', _U = '[uūúǔùŪÚǓÙ]', _V = '[üǖǘǚǜǕǗǙǛv]';
+  const _A = '[aāáǎàĀÁǍÀɑ]', _O = '[oōóǒòŌÓǑÒ]', _E = '[eēéěèĒÉĚÈ]', _I = '[iīíǐìĪÍǏÌ]', _U = '[uūúǔùŪÚǓÙ]', _V = '[üǖǘǚǜǕǗǙǛv]';
   const _finals = [
     _I+_A+'ng', _I+_O+'ng', _U+_A+'ng', _U+_E+'ng',
     _I+_A+'n', _I+_A+_O, _I+'ng', _U+_A+'i', _U+_A+'n', _U+_E+'n',
     _A+'ng', _E+'ng', _O+'ng',
     _A+'i', _E+'i', _A+_O, _O+_U, _A+'n', _E+'n',
     _I+_A, _I+_E, _I+'n', _I+_U, _U+_A, _U+_O, _U+_E, _U+_I, _U+'n',
-    _V+_E, 'er',
+    '[üÜv]'+_E, 'er',
     _A, _O, _E, _I, _U, _V
   ].join('|');
-  const PINYIN_SYLL_RE = new RegExp('^(?:zh|ch|sh|[bpmfdtnlgkhjqxzcsywr])?(?:' + _finals + ')r?', 'i');
+  const PINYIN_SYLL_RE = new RegExp('^(?:zh|ch|sh|[bpmfdtnlgkhjqxzcsywr])?(?:' + _finals + ')' + '(?:r(?![a-zA-ZāáǎàōóǒòēéěèīíǐìūúǔùüǖǘǚǜĀÁǍÀŌÓǑÒĒÉĚÈĪÍǏÌŪÚǓÙǕǗǙǛv]))?', 'i');
 
   function isHanziChar(ch) {
     return /[\u3007\u4e00-\u9fa5]/.test(ch);
@@ -2729,6 +2729,23 @@
 
       posColors.push(col);
       prevColor = col;
+    }
+
+    // 2a. Pastikan posisi bersebelahan (termasuk karakter kembar seperti 谢谢/妈妈) tidak pernah sama warna
+    const hzColors = [];
+    let _prevCol = null;
+    for (let i = 0; i < hzList.length; i++) {
+      let col = charColorMap[hzList[i]];
+      if (col === _prevCol) {
+        const baseIdx = Math.max(0, COLOR_PALETTE.indexOf(col));
+        let off = 1;
+        while (off < COLOR_PALETTE.length && COLOR_PALETTE[(baseIdx + off) % COLOR_PALETTE.length] === _prevCol) {
+          off++;
+        }
+        col = COLOR_PALETTE[(baseIdx + off) % COLOR_PALETTE.length];
+      }
+      hzColors.push(col);
+      _prevCol = col;
     }
 
     // 2. Beri warna pada tiap karakter Hanzi sesuai warnanya di posColors
@@ -3015,7 +3032,77 @@
       applyColors();
     }
     updateToggleUI();
+    initBabAudio();
   });
+
+  // === Unified Mandarin Neural Voice & Hanzi Audio Engine ===
+  let chineseVoice = null;
+  function getChineseVoice() {
+    if (!('speechSynthesis' in window)) return null;
+    if (chineseVoice) return chineseVoice;
+    const voices = window.speechSynthesis.getVoices();
+    const isMainland = v => /^(zh[-_]CN|cmn[-_]Hans[-_]CN)$/i.test(v.lang);
+    chineseVoice = voices.find(v => isMainland(v) && /Natural|Online|Xiaoxiao|Yunxi|Xiaoyi|Yunjian|Yunyang/i.test(v.name))
+                || voices.find(v => isMainland(v) && /Google|Ting-?ting/i.test(v.name))
+                || voices.find(v => isMainland(v))
+                || voices.find(v => /^(zh|cmn)/i.test(v.lang));
+    return chineseVoice;
+  }
+  if ('speechSynthesis' in window) {
+    window.speechSynthesis.onvoiceschanged = () => {
+      chineseVoice = null;
+      getChineseVoice();
+    };
+  }
+
+  function playWord(hanzi, pinyin) {
+    if (!('speechSynthesis' in window)) return;
+    window.speechSynthesis.cancel();
+    const textToSpeak = (hanzi || pinyin || '').trim();
+    if (!textToSpeak) return;
+    const u = new SpeechSynthesisUtterance(textToSpeak);
+    u.lang = 'zh-CN';
+    u.rate = 0.75;
+    const v = getChineseVoice();
+    if (v) u.voice = v;
+    window.speechSynthesis.speak(u);
+  }
+
+  function playPinyin(text) {
+    playWord(text, text);
+  }
+  function initBabAudio() {
+    const bind = (el, getText) => {
+      if (!el || el.dataset.audioBound || el.hasAttribute('onclick')) return;
+      const txt = getText();
+      if (!txt || !/[\u4e00-\u9fff]/.test(txt)) return;
+      el.dataset.audioBound = '1';
+      el.style.cursor = 'pointer';
+      if (!el.title) el.title = 'Klik untuk mendengar audio';
+      el.addEventListener('click', (e) => {
+        e.stopPropagation();
+        playWord(getText());
+      });
+    };
+
+    document.querySelectorAll('.bubble').forEach(el => {
+      const hz = el.querySelector('.bubble-hanzi');
+      if (hz) bind(el, () => hz.textContent.trim());
+    });
+    document.querySelectorAll('.word-card').forEach(el => {
+      const hz = el.querySelector('.word-char');
+      if (hz) bind(el, () => hz.textContent.trim());
+    });
+    document.querySelectorAll('.number-card').forEach(el => {
+      const hz = el.querySelector('.bubble-hanzi');
+      if (hz) bind(el, () => hz.textContent.trim());
+    });
+    document.querySelectorAll('.bubble-hanzi').forEach(el => {
+      if (!el.closest('.bubble') && !el.closest('.number-card')) {
+        bind(el, () => el.textContent.trim());
+      }
+    });
+  }
 </script>
 
 </body>

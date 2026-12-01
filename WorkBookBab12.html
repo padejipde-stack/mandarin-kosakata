@@ -2968,6 +2968,11 @@
     color: #047857;
   }
 
+    body:not(.show-pinyin) .vocab-py { display: none !important; }
+    body:not(.show-arti) .vocab-arti { display: none !important; }
+    body.show-pinyin .vocab-py::before { content: "("; }
+    body.show-pinyin .vocab-py::after { content: ")"; }
+    body.show-arti .vocab-arti::before { content: "= "; }
   </style>
 </head>
 <body class="show-pinyin show-arti show-vocab">
@@ -5329,11 +5334,11 @@
 
               <!-- Analisis Kosakata Soal 17 -->
               <div class="vocab-pills-list">
-                <span class="vocab-pill"><strong>他</strong> (<span class="vocab-py">tā</span>) = Dia (laki-laki)</span>
-                <span class="vocab-pill"><strong>生病</strong> (<span class="vocab-py">shēngbìng</span>) = Sakit</span>
-                <span class="vocab-pill"><strong>没</strong> (<span class="vocab-py">méi</span>) = Tidak (lampau)</span>
-                <span class="vocab-pill"><strong>来</strong> (<span class="vocab-py">lái</span>) = Datang</span>
-                <span class="vocab-pill"><strong>上班</strong> (<span class="vocab-py">shàngbān</span>) = Masuk kerja</span>
+                <span class="vocab-pill"><strong>他</strong> <span class="vocab-py">tā</span> <span class="vocab-arti">Dia (laki-laki)</span></span>
+                <span class="vocab-pill"><strong>生病</strong> <span class="vocab-py">shēngbìng</span> <span class="vocab-arti">Sakit</span></span>
+                <span class="vocab-pill"><strong>没</strong> <span class="vocab-py">méi</span> <span class="vocab-arti">Tidak (lampau)</span></span>
+                <span class="vocab-pill"><strong>来</strong> <span class="vocab-py">lái</span> <span class="vocab-arti">Datang</span></span>
+                <span class="vocab-pill"><strong>上班</strong> <span class="vocab-py">shàngbān</span> <span class="vocab-arti">Masuk kerja</span></span>
               </div>
             </div>
           </div>
@@ -5386,12 +5391,12 @@
 
               <!-- Analisis Kosakata Soal 18 -->
               <div class="vocab-pills-list">
-                <span class="vocab-pill"><strong>外边</strong> (<span class="vocab-py">wàibian</span>) = Di luar</span>
-                <span class="vocab-pill"><strong>雨</strong> (<span class="vocab-py">yǔ</span>) = Hujan</span>
-                <span class="vocab-pill"><strong>大</strong> (<span class="vocab-py">dà</span>) = Besar / deras</span>
-                <span class="vocab-pill"><strong>觉得</strong> (<span class="vocab-py">juéde</span>) = Merasa</span>
-                <span class="vocab-pill"><strong>有点儿</strong> (<span class="vocab-py">yǒudiǎnr</span>) = Agak / sedikit</span>
-                <span class="vocab-pill"><strong>冷</strong> (<span class="vocab-py">lěng</span>) = Dingin</span>
+                <span class="vocab-pill"><strong>外边</strong> <span class="vocab-py">wàibian</span> <span class="vocab-arti">Di luar</span></span>
+                <span class="vocab-pill"><strong>雨</strong> <span class="vocab-py">yǔ</span> <span class="vocab-arti">Hujan</span></span>
+                <span class="vocab-pill"><strong>大</strong> <span class="vocab-py">dà</span> <span class="vocab-arti">Besar / deras</span></span>
+                <span class="vocab-pill"><strong>觉得</strong> <span class="vocab-py">juéde</span> <span class="vocab-arti">Merasa</span></span>
+                <span class="vocab-pill"><strong>有点儿</strong> <span class="vocab-py">yǒudiǎnr</span> <span class="vocab-arti">Agak / sedikit</span></span>
+                <span class="vocab-pill"><strong>冷</strong> <span class="vocab-py">lěng</span> <span class="vocab-arti">Dingin</span></span>
               </div>
             </div>
           </div>
@@ -5567,12 +5572,12 @@
 
               <!-- Analisis Kosakata Soal 19 -->
               <div class="vocab-pills-list">
-                <span class="vocab-pill"><strong>昨天</strong> (<span class="vocab-py">zuótiān</span>) = Kemarin</span>
-                <span class="vocab-pill"><strong>天气</strong> (<span class="vocab-py">tiānqì</span>) = Cuaca</span>
-                <span class="vocab-pill"><strong>很好</strong> (<span class="vocab-py">hěn hǎo</span>) = Sangat bagus</span>
-                <span class="vocab-pill"><strong>朋友们</strong> (<span class="vocab-py">péngyoumen</span>) = Teman-teman</span>
-                <span class="vocab-pill"><strong>外边</strong> (<span class="vocab-py">wàibian</span>) = Di luar</span>
-                <span class="vocab-pill"><strong>觉得</strong> (<span class="vocab-py">juéde</span>) = Merasa / berpendapat</span>
+                <span class="vocab-pill"><strong>昨天</strong> <span class="vocab-py">zuótiān</span> <span class="vocab-arti">Kemarin</span></span>
+                <span class="vocab-pill"><strong>天气</strong> <span class="vocab-py">tiānqì</span> <span class="vocab-arti">Cuaca</span></span>
+                <span class="vocab-pill"><strong>很好</strong> <span class="vocab-py">hěn hǎo</span> <span class="vocab-arti">Sangat bagus</span></span>
+                <span class="vocab-pill"><strong>朋友们</strong> <span class="vocab-py">péngyoumen</span> <span class="vocab-arti">Teman-teman</span></span>
+                <span class="vocab-pill"><strong>外边</strong> <span class="vocab-py">wàibian</span> <span class="vocab-arti">Di luar</span></span>
+                <span class="vocab-pill"><strong>觉得</strong> <span class="vocab-py">juéde</span> <span class="vocab-arti">Merasa / berpendapat</span></span>
               </div>
             </div>
           </div>
@@ -5636,12 +5641,12 @@
 
               <!-- Analisis Kosakata Soal 20 -->
               <div class="vocab-pills-list">
-                <span class="vocab-pill"><strong>老张</strong> (<span class="vocab-py">Lǎo Zhāng</span>) = Lao Zhang (Pak Zhang)</span>
-                <span class="vocab-pill"><strong>看病</strong> (<span class="vocab-py">kànbìng</span>) = Berobat / periksa ke dokter</span>
-                <span class="vocab-pill"><strong>医生</strong> (<span class="vocab-py">yīshēng</span>) = Dokter</span>
-                <span class="vocab-pill"><strong>要</strong> (<span class="vocab-py">yào</span>) = Harus / perlu</span>
-                <span class="vocab-pill"><strong>吃药</strong> (<span class="vocab-py">chī yào</span>) = Minum obat</span>
-                <span class="vocab-pill"><strong>三天</strong> (<span class="vocab-py">sān tiān</span>) = Tiga hari</span>
+                <span class="vocab-pill"><strong>老张</strong> <span class="vocab-py">Lǎo Zhāng</span> <span class="vocab-arti">Lao Zhang (Pak Zhang)</span></span>
+                <span class="vocab-pill"><strong>看病</strong> <span class="vocab-py">kànbìng</span> <span class="vocab-arti">Berobat / periksa ke dokter</span></span>
+                <span class="vocab-pill"><strong>医生</strong> <span class="vocab-py">yīshēng</span> <span class="vocab-arti">Dokter</span></span>
+                <span class="vocab-pill"><strong>要</strong> <span class="vocab-py">yào</span> <span class="vocab-arti">Harus / perlu</span></span>
+                <span class="vocab-pill"><strong>吃药</strong> <span class="vocab-py">chī yào</span> <span class="vocab-arti">Minum obat</span></span>
+                <span class="vocab-pill"><strong>三天</strong> <span class="vocab-py">sān tiān</span> <span class="vocab-arti">Tiga hari</span></span>
               </div>
             </div>
           </div>
@@ -5791,10 +5796,6 @@
       }
     }
 
-    function playSentence(text) {
-      playPinyin(text);
-    }
-
     // Palet warna cerah kontras untuk mode pewarnaan karakter per suku kata
     const COLOR_PALETTE = [
       '#e11d48', '#16a34a', '#2563eb', '#ea580c', '#7c3aed',
@@ -5802,14 +5803,14 @@
       '#d97706', '#db2777', '#0284c7', '#9333ea', '#65a30d'
     ];
 
-    const _A = '[aāáǎàĀÁǍÀ]', _O = '[oōóǒòŌÓǑÒ]', _E = '[eēéěèĒÉĚÈ]', _I = '[iīíǐìĪÍǏÌ]', _U = '[uūúǔùŪÚǓÙ]', _V = '[üǖǘǚǜǕǗǙǛv]';
+    const _A = '[aāáǎàĀÁǍÀɑ]', _O = '[oōóǒòŌÓǑÒ]', _E = '[eēéěèĒÉĚÈ]', _I = '[iīíǐìĪÍǏÌ]', _U = '[uūúǔùŪÚǓÙ]', _V = '[üǖǘǚǜǕǗǙǛv]';
     const _finals = [
       _I+_A+'ng', _I+_O+'ng', _U+_A+'ng', _U+_E+'ng',
       _I+_A+'n', _I+_A+_O, _I+'ng', _U+_A+'i', _U+_A+'n', _U+_E+'n',
       _A+'ng', _E+'ng', _O+'ng',
       _A+'i', _E+'i', _A+_O, _O+_U, _A+'n', _E+'n',
       _I+_A, _I+_E, _I+'n', _I+_U, _U+_A, _U+_O, _U+_E, _U+_I, _U+'n',
-      _V+_E, 'er',
+      '[üÜv]'+_E, 'er',
       _A, _O, _E, _I, _U, _V
     ].join('|');
     const PINYIN_SYLL_RE = new RegExp('^(?:zh|ch|sh|[bpmfdtnlgkhjqxzcsywr])?(?:' + _finals + ')(?:r(?![a-zA-ZāáǎàōóǒòēéěèīíǐìūúǔùüǖǘǚǜĀÁǍÀŌÓǑÒĒÉĚÈĪÍǏÌŪÚǓÙǕǗǙǛ]))?', 'i');
@@ -5830,8 +5831,13 @@
         if (nonLetterMatch) { remPy = remPy.substring(nonLetterMatch[0].length); continue; }
         const match = remPy.match(PINYIN_SYLL_RE);
         if (match) {
-          pySyllables.push(match[0]);
-          remPy = remPy.substring(match[0].length);
+          const syll = match[0];
+          if (/r$/i.test(syll) && !/^[eēéěè]r$/i.test(syll) && hanziText.includes('儿')) {
+            pySyllables.push(syll.slice(0, -1), 'r');
+          } else {
+            pySyllables.push(syll);
+          }
+          remPy = remPy.substring(syll.length);
         } else {
           remPy = remPy.substring(1);
         }
@@ -5929,15 +5935,27 @@
           const sylMatch = rem.match(PINYIN_SYLL_RE);
           if (sylMatch) {
             const syl = sylMatch[0];
-            let color = '#0284c7';
-            if (pyIdx < contentUnits.length) {
-              color = contentUnits[pyIdx].color;
-            } else if (contentUnits.length > 0) {
-              color = contentUnits[contentUnits.length - 1].color;
+            const isErhua = /r$/i.test(syl) &&
+                            !/^[eēéěè]r$/i.test(syl) &&
+                            pyIdx + 1 < contentUnits.length &&
+                            contentUnits[pyIdx + 1].text === '儿';
+            if (isErhua) {
+              const c1 = contentUnits[pyIdx].color;
+              const c2 = contentUnits[pyIdx + 1].color;
+              outPy += `<span style="color:${c1};font-weight:700;">${syl.slice(0, -1)}</span><span style="color:${c2};font-weight:700;">r</span>`;
+              k += syl.length - 1;
+              pyIdx += 2;
+            } else {
+              let color = '#15803d';
+              if (pyIdx < contentUnits.length) {
+                color = contentUnits[pyIdx].color;
+              } else if (contentUnits.length > 0) {
+                color = contentUnits[contentUnits.length - 1].color;
+              }
+              outPy += `<span style="color:${color};font-weight:700;">${syl}</span>`;
+              k += syl.length - 1;
+              pyIdx++;
             }
-            outPy += `<span style="color:${color};font-weight:700;">${syl}</span>`;
-            k += syl.length - 1;
-            pyIdx++;
           } else {
             outPy += ch;
           }
@@ -6210,19 +6228,118 @@
     });
 
     // Web Speech API
-    function playPinyin(text) {
-      if (!('speechSynthesis' in window)) return;
-      window.speechSynthesis.cancel();
-      const utter = new SpeechSynthesisUtterance(text);
-      utter.lang = 'zh-CN';
-      utter.rate = 0.85;
-      window.speechSynthesis.speak(utter);
-    }
-
-    function playWord(word, pinyin) {
-      playPinyin(word);
-    }
   
-  </script>
+  
+  // === Unified Mandarin Neural Voice & Hanzi Audio Engine ===
+  let chineseVoice = null;
+  function getChineseVoice() {
+    if (!('speechSynthesis' in window)) return null;
+    if (chineseVoice) return chineseVoice;
+    const voices = window.speechSynthesis.getVoices();
+    const isMainland = v => /^(zh[-_]CN|cmn[-_]Hans[-_]CN)$/i.test(v.lang);
+    chineseVoice = voices.find(v => isMainland(v) && /Natural|Online|Xiaoxiao|Yunxi|Xiaoyi|Yunjian|Yunyang/i.test(v.name))
+                || voices.find(v => isMainland(v) && /Google|Ting-?ting/i.test(v.name))
+                || voices.find(v => isMainland(v))
+                || voices.find(v => /^(zh|cmn)/i.test(v.lang));
+    return chineseVoice;
+  }
+  if ('speechSynthesis' in window) {
+    window.speechSynthesis.onvoiceschanged = () => {
+      chineseVoice = null;
+      getChineseVoice();
+    };
+  }
+
+  const PINYIN_HZ = {
+    'bā':'八','bái':'白','bān':'班','bāozi':'包子','běn':'本','biān':'边','bīn':'宾','bīng':'冰','bō':'玻','bù':'不',
+    'ca':'擦','cai':'猜','cài':'菜','can':'餐','cang':'仓','cao':'操','ce':'测','cen':'参','ceng':'层',
+    'cha':'茶','chá':'茶','chai':'拆','chan':'产','chǎn':'产','chang':'长','chàng':'唱','chǎng':'场','chao':'超','chǎo':'炒',
+    'che':'车','chē':'车','chen':'陈','cheng':'成','chi':'吃','chī':'吃','chong':'虫','chou':'抽',
+    'chu':'出','chua':'欻','chuan':'穿','chuān':'穿','chuang':'窗','chuáng':'床','chuàng':'创','chuǎng':'闯','chuāng':'窗',
+    'chui':'吹','chun':'春','chūn':'春','chuo':'戳','chūzūchē':'出租车','ci':'次','cong':'从','cóng':'从','cou':'凑',
+    'cu':'粗','cuan':'窜','cui':'催','cun':'村','cūn':'村','cuo':'错',
+    'dà':'大','dí':'笛','dì':'弟','dǐ':'底','dī':'低','diē':'爹','diū':'丢','dōng':'东','dōu':'都','duō':'多',
+    'fāng':'方','fángjiānhào':'房间号','fēi':'飞','fén':'坟','fēn':'分','fó':'佛','fō':'佛','fú':'福','fù':'父','fǔ':'府','fū':'夫',
+    'gāoxìng':'高兴','gè':'个','gē':'哥','gègè':'个个','gēge':'哥哥','gěi':'给','gén':'哏','gèn':'艮','gěn':'哏','gēn':'跟',
+    'gǒng':'拱','gōng':'工','gǒu':'狗','guó':'国',
+    'hán':'寒','hàn':'汉','hǎn':'喊','hān':'憨','hǎo':'好','hén':'痕','hěn':'很','hòu':'后','hún':'魂','huó':'活',
+    'jí':'急','jì':'记','jǐ':'几','jī':'机','jiǎ':'假','jiā':'家','jiàn':'见','jiān':'间','jiāng':'江','jiào':'叫','jiǎo':'饺','jiāo':'教',
+    'jié':'节','jiě':'姐','jiē':'接','jiějie':'姐姐','jīn':'今','jīng':'京','jiōng':'窘','jiù':'就','jiǔ':'九','jiū':'究',
+    'jú':'局','jù':'句','jǔ':'举','jū':'居','juān':'捐','juē':'撅','jūn':'军',
+    'kāi':'开','kàn':'看','kànjiàn':'看见','kànkan':'看看','kè':'课','kǒng':'孔','kuò':'阔',
+    'lǎo':'老','lǎoshī':'老师','lěng':'冷','li':'里','lǐ':'里','lián':'连','liè':'列','liǔ':'柳',
+    'lóu':'楼','lòu':'漏','lǒu':'搂','lōu':'搂','lüè':'略','luò':'落','lǚyóu':'旅游',
+    'mǎi':'买','máng':'忙','māo':'猫','mèimei':'妹妹','méiyǒu':'没有','miàntiáor':'面条儿','mǐfàn':'米饭','míngzi':'名字','miù':'谬',
+    'mō':'摸','mó':'磨','mǒ':'抹','mò':'墨',
+    'nàbiān':'那边','néng':'能','nǐ':'你','nián':'年','niú':'牛','niúnǎi':'牛奶','nǚ':'女','nuó':'挪',
+    'pán':'盘','páng':'旁','pàng':'胖','pǎng':'膀','pāng':'乓','péng':'朋','péngyou':'朋友','pō':'坡',
+    'qī':'七','qiā':'掐','qián':'钱','qiān':'千','qiāng':'枪','qiāo':'敲','qiē':'切','qīn':'亲','qǐng':'请','qīng':'清',
+    'qiōng':'穷','qiú':'球','qiū':'秋','qú':'渠','qù':'去','qǔ':'取','qū':'区','quán':'全','quān':'圈','quē':'缺','qún':'群','qūn':'群',
+    'ran':'然','rang':'让','rao':'绕','re':'热','rè':'热','ren':'人','rén':'人','rěn':'忍','reng':'扔','ri':'日','rì':'日',
+    'rong':'容','rou':'肉','ru':'如','rua':'挼','ruan':'软','rui':'瑞','run':'润','ruo':'弱',
+    'sa':'撒','sai':'赛','san':'三','sān':'三','sang':'桑','sao':'扫','se':'色','sen':'森','seng':'僧',
+    'sha':'沙','shai':'晒','shan':'山','shang':'上','shàng':'上','shao':'少','she':'蛇','shé':'蛇','shè':'设','shě':'舍','shē':'奢',
+    'shei':'谁','shéi':'谁','shen':'神','shěn':'审','sheng':'声','shēng':'生','shi':'是','shì':'是','shíjiān':'时间',
+    'shou':'手','shǒu':'手','shǒujī':'手机','shu':'书','shū':'书','shua':'刷','shuan':'栓','shuang':'双','shūdiàn':'书店',
+    'shui':'水','shuì':'睡','shuǐ':'水','shun':'顺','shuo':'说','si':'四','sì':'四','song':'送','sou':'搜','su':'苏','suan':'酸','sui':'岁','suì':'岁','sun':'孙','suo':'所',
+    'tā':'他','táo':'桃','tào':'套','tǎo':'讨','tāo':'涛','tiē':'贴','tīnglì':'听力','tīngting':'听听','tóng':'同','tuō':'脱',
+    'wā':'蛙','wá':'娃','wǎ':'瓦','wà':'袜','wàibian':'外边','wēi':'威','wéi':'围','wěi':'伟','wèi':'位','wǒ':'我',
+    'wū':'屋','wú':'无','wǔ':'五','wù':'物',
+    'xī':'西','xià':'下','xiā':'虾','xiān':'先','xiǎng':'想','xiāng':'香','xiǎngxiang':'想想','xiǎo':'小','xiāo':'消',
+    'xiè':'谢','xiě':'写','xiē':'些','xièxie':'谢谢','xīn':'新','xīng':'星','xīngqī':'星期','xiōng':'兄','xiǔ':'朽','xiū':'休','xiūxi':'休息',
+    'xū':'虚','xú':'徐','xǔ':'许','xù':'序','xuān':'宣','xué':'学','xuě':'雪','xuē':'薛','xūn':'熏',
+    'yī':'一','yí':'一','yǐ':'以','yì':'意','yīshēng':'医生','yīyuàn':'医院','yǐzi':'椅子',
+    'yōu':'优','yóu':'油','yǒu':'有','yòu':'又','yóuyǒng':'游泳','yū':'迂','yú':'鱼','yǔ':'雨','yù':'玉',
+    'za':'扎','zai':'在','zài':'在','zàijiàn':'再见','zan':'赞','zang':'脏','zao':'早','zǎo':'早','ze':'则','zei':'贼','zen':'怎','zěn':'怎','zeng':'增',
+    'zhā':'扎','zhá':'炸','zhǎ':'眨','zhà':'炸','zha':'扎','zhai':'摘','zhan':'站','zhang':'张','zhao':'找',
+    'zhe':'这','zhège':'这个','zhei':'这','zhen':'真','zhēn':'真','zheng':'正','zhèng':'正','zhi':'知','zhī':'知',
+    'zhong':'中','zhōng':'中','zhou':'周','zhu':'猪','zhua':'抓','zhuan':'转','zhuang':'装','zhui':'追','zhun':'准','zhuo':'桌','zhuō':'桌','zhuōzi':'桌子',
+    'zi':'资','zì':'字','zong':'总','zou':'走','zǒu':'走','zu':'租','zū':'租','zuan':'钻','zui':'嘴','zuǐ':'嘴','zun':'尊',
+    'zuo':'做','zuō':'作','zuó':'昨','zuǒ':'左','zuò':'坐'
+  };
+
+  function _resolveHanzi(text) {
+    if (!text) return '';
+    if (/[\u4e00-\u9fff]/.test(text)) return text;
+    try {
+      const el = window.event && window.event.currentTarget;
+      if (el && el.querySelector) {
+        const hzEl = el.querySelector('.bubble-hanzi, .dialog-hz, .pair-box-hz, .cloze-hz, .opt-hz, .hanzi');
+        if (hzEl && /[\u4e00-\u9fff]/.test(hzEl.textContent)) {
+          return hzEl.textContent.trim();
+        }
+      }
+    } catch (e) {}
+    const tokens = text.trim().split(/\s+/);
+    let mappedCount = 0;
+    const mapped = tokens.map(tok => {
+      const clean = tok.toLowerCase().replace(/[.,!?;:()"'。，！？]/g, '');
+      if (PINYIN_HZ[clean]) { mappedCount++; return PINYIN_HZ[clean]; }
+      return tok;
+    });
+    return mappedCount > 0 ? mapped.join('') : text;
+  }
+
+  function playWord(hanzi, pinyin) {
+    if (!('speechSynthesis' in window)) return;
+    window.speechSynthesis.cancel();
+    const textToSpeak = hanzi || _resolveHanzi(pinyin);
+    if (!textToSpeak) return;
+    const u = new SpeechSynthesisUtterance(textToSpeak);
+    u.lang = 'zh-CN';
+    u.rate = 0.75;
+    const v = getChineseVoice();
+    if (v) u.voice = v;
+    window.speechSynthesis.speak(u);
+  }
+
+  function playPinyin(text) {
+    playWord(_resolveHanzi(text), text);
+  }
+
+  function playSentence(text) {
+    playPinyin(text);
+  }
+</script>
 </body>
 </html>

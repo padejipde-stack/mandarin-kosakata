@@ -255,6 +255,7 @@
     .av-xiaoyu { background: linear-gradient(135deg, #f39c12, #d68910); }
     .av-hu     { background: linear-gradient(135deg, #0284c7, #0369a1); }
     .av-stu    { background: linear-gradient(135deg, #2980b9, #1a5276); }
+    .av-tata   { background: linear-gradient(135deg, #0d9488, #0f766e); }
 
     .bubble-wrap {
       display: flex;
@@ -992,6 +993,7 @@
       }
     }
 
+      .quiz-options em, .bubble-pinyin, .word-pinyin, .speaker-pinyin { font-style: normal !important; }
   </style>
 </head>
 <body class="show-pinyin show-arti show-vocab">
@@ -1063,7 +1065,7 @@
               <div style="background:#f0fdfa;border:1px solid #ccfbf1;border-radius:8px;padding:0.4rem 0.75rem;">
                 <code style="color:#0f766e;font-size:0.86rem;font-weight:700;font-family:inherit;">Subjek + 去 (qù) + (Keterangan Tempat) + Aktivitas / Kata Kerja</code>
               </div>
-              <div style="font-size:0.84rem;color:#475569;border-top:1px dashed #e2e8f0;padding-top:0.3rem;margin-top:0.15rem;">
+              <div class="bubble-arti" style="font-size:0.84rem;color:#475569;border-top:1px dashed #e2e8f0;padding-top:0.3rem;margin-top:0.15rem;">
                 <strong>Arti:</strong> Subjek pergi ke suatu tempat untuk melakukan kegiatan tertentu.
               </div>
             </div>
@@ -1076,7 +1078,7 @@
               <div style="background:#f0f9ff;border:1px solid #bae6fd;border-radius:8px;padding:0.4rem 0.75rem;">
                 <code style="color:#0369a1;font-size:0.86rem;font-weight:700;font-family:inherit;">Subjek + 在 (zài) + (Keterangan Tempat) + Kata Kerja</code>
               </div>
-              <div style="font-size:0.84rem;color:#475569;border-top:1px dashed #e2e8f0;padding-top:0.3rem;margin-top:0.15rem;">
+              <div class="bubble-arti" style="font-size:0.84rem;color:#475569;border-top:1px dashed #e2e8f0;padding-top:0.3rem;margin-top:0.15rem;">
                 <strong>Arti:</strong> Subjek berada di suatu tempat untuk melakukan suatu pekerjaan/kegiatan.
               </div>
             </div>
@@ -1098,7 +1100,7 @@
               <div style="background:#faf5ff;border:1px solid #e9d5ff;border-radius:8px;padding:0.4rem 0.75rem;">
                 <code style="color:#7e22ce;font-size:0.86rem;font-weight:700;font-family:inherit;">在 (zài) + Kata Kerja → Sedang…</code>
               </div>
-              <div style="font-size:0.84rem;color:#475569;line-height:1.5;">
+              <div class="bubble-arti" style="font-size:0.84rem;color:#475569;line-height:1.5;border-top:none;padding-top:0;margin-top:0.15rem;">
                 <strong>Arti:</strong> Ketika kata 在 (zài) diletakkan langsung di depan kata kerja (tanpa keterangan tempat di antaranya), maka maknanya adalah menyatakan kegiatan yang sedang berlangsung (sedang melakukan sesuatu).
               </div>
 
@@ -2650,17 +2652,17 @@
   ];
 
   // Regex Pinyin Suku Kata Mandarin
-  const _A = '[aāáǎàĀÁǍÀ]', _O = '[oōóǒòŌÓǑÒ]', _E = '[eēéěèĒÉĚÈ]', _I = '[iīíǐìĪÍǏÌ]', _U = '[uūúǔùŪÚǓÙ]', _V = '[üǖǘǚǜǕǗǙǛv]';
+  const _A = '[aāáǎàĀÁǍÀɑ]', _O = '[oōóǒòŌÓǑÒ]', _E = '[eēéěèĒÉĚÈ]', _I = '[iīíǐìĪÍǏÌ]', _U = '[uūúǔùŪÚǓÙ]', _V = '[üǖǘǚǜǕǗǙǛv]';
   const _finals = [
     _I+_A+'ng', _I+_O+'ng', _U+_A+'ng', _U+_E+'ng',
     _I+_A+'n', _I+_A+_O, _I+'ng', _U+_A+'i', _U+_A+'n', _U+_E+'n',
     _A+'ng', _E+'ng', _O+'ng',
     _A+'i', _E+'i', _A+_O, _O+_U, _A+'n', _E+'n',
     _I+_A, _I+_E, _I+'n', _I+_U, _U+_A, _U+_O, _U+_E, _U+_I, _U+'n',
-    _V+_E, 'er',
+    '[üÜv]'+_E, 'er',
     _A, _O, _E, _I, _U, _V
   ].join('|');
-  const PINYIN_SYLL_RE = new RegExp('^(?:zh|ch|sh|[bpmfdtnlgkhjqxzcsywr])?(?:' + _finals + ')r?', 'i');
+  const PINYIN_SYLL_RE = new RegExp('^(?:zh|ch|sh|[bpmfdtnlgkhjqxzcsywr])?(?:' + _finals + ')' + '(?:r(?![a-zA-ZāáǎàōóǒòēéěèīíǐìūúǔùüǖǘǚǜĀÁǍÀŌÓǑÒĒÉĚÈĪÍǏÌŪÚǓÙǕǗǙǛv]))?', 'i');
 
   function isHanziChar(ch) {
     return /[\u3007\u4e00-\u9fa5]/.test(ch);
@@ -2990,7 +2992,78 @@
       applyColors();
     }
     updateToggleUI();
+    initBab8Audio();
   });
+
+  // === Unified Mandarin Neural Voice & Hanzi Audio Engine ===
+  let chineseVoice = null;
+  function getChineseVoice() {
+    if (!('speechSynthesis' in window)) return null;
+    if (chineseVoice) return chineseVoice;
+    const voices = window.speechSynthesis.getVoices();
+    const isMainland = v => /^(zh[-_]CN|cmn[-_]Hans[-_]CN)$/i.test(v.lang);
+    chineseVoice = voices.find(v => isMainland(v) && /Natural|Online|Xiaoxiao|Yunxi|Xiaoyi|Yunjian|Yunyang/i.test(v.name))
+                || voices.find(v => isMainland(v) && /Google|Ting-?ting/i.test(v.name))
+                || voices.find(v => isMainland(v))
+                || voices.find(v => /^(zh|cmn)/i.test(v.lang));
+    return chineseVoice;
+  }
+  if ('speechSynthesis' in window) {
+    window.speechSynthesis.onvoiceschanged = () => {
+      chineseVoice = null;
+      getChineseVoice();
+    };
+  }
+
+  function playWord(hanzi, pinyin) {
+    if (!('speechSynthesis' in window)) return;
+    window.speechSynthesis.cancel();
+    const textToSpeak = (hanzi || pinyin || '').trim();
+    if (!textToSpeak) return;
+    const u = new SpeechSynthesisUtterance(textToSpeak);
+    u.lang = 'zh-CN';
+    u.rate = 0.75;
+    const v = getChineseVoice();
+    if (v) u.voice = v;
+    window.speechSynthesis.speak(u);
+  }
+
+  function playPinyin(text) {
+    playWord(text, text);
+  }
+
+  function initBab8Audio() {
+    const bind = (el, getText) => {
+      if (!el || el.dataset.audioBound) return;
+      const txt = getText();
+      if (!txt || !/[\u4e00-\u9fff]/.test(txt)) return;
+      el.dataset.audioBound = '1';
+      el.style.cursor = 'pointer';
+      if (!el.title) el.title = 'Klik untuk mendengar audio';
+      el.addEventListener('click', (e) => {
+        e.stopPropagation();
+        playWord(getText());
+      });
+    };
+
+    document.querySelectorAll('.bubble').forEach(el => {
+      const hz = el.querySelector('.bubble-hanzi');
+      if (hz) bind(el, () => hz.textContent.trim());
+    });
+    document.querySelectorAll('.word-card').forEach(el => {
+      const hz = el.querySelector('.word-char');
+      if (hz) bind(el, () => hz.textContent.trim());
+    });
+    document.querySelectorAll('.number-card').forEach(el => {
+      const hz = el.querySelector('.bubble-hanzi');
+      if (hz) bind(el, () => hz.textContent.trim());
+    });
+    document.querySelectorAll('.bubble-hanzi').forEach(el => {
+      if (!el.closest('.bubble') && !el.closest('.number-card')) {
+        bind(el, () => el.textContent.trim());
+      }
+    });
+  }
 </script>
 
 </body>

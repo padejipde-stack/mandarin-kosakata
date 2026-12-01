@@ -849,6 +849,21 @@
     body.show-vocab .sub-breakdown {
       display: block !important;
     }
+    body:not(.show-pinyin) .compare-py { display: none !important; }
+    body:not(.show-arti) .compare-arti { display: none !important; }
+    body.show-pinyin .compare-py::before { content: "("; font-style: normal; }
+    body.show-pinyin:not(.show-arti) .compare-py::after { content: ")"; font-style: normal; }
+    body.show-pinyin.show-arti .compare-arti::before { content: " = "; }
+    body:not(.show-pinyin).show-arti .compare-arti::before { content: "("; }
+    body.show-arti .compare-arti::after { content: ")"; }
+    body:not(.show-pinyin) .speaker-pinyin, body:not(.show-pinyin) .money-alt-py { display: none !important; }
+    body:not(.show-pinyin) .inline-py { display: none !important; }
+    body:not(.show-arti) .inline-arti { display: none !important; }
+    body.show-pinyin .inline-py::before { content: "("; font-style: normal; }
+    body.show-pinyin:not(.show-arti) .inline-py::after { content: ")"; font-style: normal; }
+    body.show-pinyin.show-arti .inline-arti::before { content: " = "; }
+    body:not(.show-pinyin).show-arti .inline-arti::before { content: "("; }
+    body.show-arti .inline-arti::after { content: ")"; }
 
     /* 🎨 COLOR MODE ADAPTATIONS ── */
     body.show-color .dialog-line.reverse .bubble {
@@ -932,6 +947,7 @@
         font-size: 1.05rem;
       }
     }
+      .compare-py, .inline-py, .quiz-options em, .comp-quiz-badge em, .bubble-pinyin, .word-pinyin, .speaker-pinyin, .badge-py, .selection-pinyin, .money-py, .money-alt-py { font-style: normal !important; }
   </style>
 </head>
 <body class="show-pinyin show-arti show-vocab">
@@ -1091,14 +1107,14 @@
 
         <!-- Komparasi & Contoh -->
         <div class="grammar-compare-box">
-          <div>
-            ✅ <strong>Contoh 1:</strong> 这儿的苹果 <strong>真便宜</strong>！ (<em>Zhèr de píngguǒ zhēn piányi!</em> = Apel di sini sungguh murah!)
+          <div class="compare-item">
+            ✅ <strong>Contoh 1:</strong> <span class="compare-hz">这儿的苹果 <strong>真便宜</strong>！</span> <span class="compare-py">Zhèr de píngguǒ zhēn piányi!</span> <span class="compare-arti">Apel di sini sungguh murah!</span>
           </div>
-          <div style="margin-top:0.35rem;">
-            ✅ <strong>Contoh 2:</strong> 这家商店的衣服 <strong>真多</strong>！ (<em>Zhè jiā shāngdiàn de yīfu zhēn duō!</em> = Pakaian toko ini sungguh banyak!)
+          <div class="compare-item" style="margin-top:0.35rem;">
+            ✅ <strong>Contoh 2:</strong> <span class="compare-hz">这家商店的衣服 <strong>真多</strong>！</span> <span class="compare-py">Zhè jiā shāngdiàn de yīfu zhēn duō!</span> <span class="compare-arti">Pakaian toko ini sungguh banyak!</span>
           </div>
-          <div style="margin-top:0.35rem;">
-            ✅ <strong>Contoh 3:</strong> 这个杯子 <strong>真好看</strong>！ (<em>Zhè gè bēizi zhēn hǎokàn!</em> = Cangkir ini sungguh bagus dilihat!)
+          <div class="compare-item" style="margin-top:0.35rem;">
+            ✅ <strong>Contoh 3:</strong> <span class="compare-hz">这个杯子 <strong>真好看</strong>！</span> <span class="compare-py">Zhè gè bēizi zhēn hǎokàn!</span> <span class="compare-arti">Cangkir ini sungguh bagus dilihat!</span>
           </div>
         </div>
       </div>
@@ -1148,10 +1164,10 @@
               <strong>Arti:</strong> Pakaian / baju
             </div>
             <div style="background:#fee2e2; border-radius:6px; padding:0.4rem 0.6rem; margin-top:0.4rem; font-size:0.78rem; color:#991b1b; cursor:pointer;" onclick="playPinyin('yí jiàn yīfu')" title="Klik dengar frasa">
-              📏 Kata Satuan: <strong class="bubble-hanzi">一件衣服</strong> (<em class="bubble-pinyin">yí jiàn yī fu</em>) = Sehelai baju
+              📏 Kata Satuan: <strong class="inline-hz">一件衣服</strong> <span class="inline-py">yí jiàn yī fu</span> <span class="inline-arti">Sehelai baju</span>
             </div>
             <div style="background:#f1f5f9; border-radius:6px; padding:0.35rem 0.6rem; margin-top:0.35rem; font-size:0.78rem; color:#334155; cursor:pointer; border:1px dashed #cbd5e1;" onclick="playPinyin('kùzi')" title="Klik dengar kùzi">
-              👖 <em>Kosakata Catatan Tambahan:</em> <strong class="bubble-hanzi" style="color:#0369a1;">裤子</strong> (<em class="bubble-pinyin" style="color:#0284c7;">kùzi</em>) = Celana
+              👖 <em>Kosakata Catatan Tambahan:</em> <strong class="inline-hz" style="color:#0369a1;">裤子</strong> <span class="inline-py">kùzi</span> <span class="inline-arti">Celana</span>
             </div>
           </div>
         </div>
@@ -1172,7 +1188,7 @@
               <strong>Arti:</strong> Murah / terjangkau (lawan kata dari 贵 <em>guì</em> = mahal)
             </div>
             <div style="background:#fef3c7; border-radius:6px; padding:0.4rem 0.6rem; margin-top:0.4rem; font-size:0.78rem; color:#92400e; cursor:pointer;" onclick="playPinyin('zhēn piányi')" title="Klik dengar frasa">
-              💡 Contoh Frasa: <strong class="bubble-hanzi">真便宜</strong> (<em class="bubble-pinyin">zhēn pián yi</em>) = Sungguh murah!
+              💡 Contoh Frasa: <strong class="inline-hz">真便宜</strong> <span class="inline-py">zhēn pián yi</span> <span class="inline-arti">Sungguh murah!</span>
             </div>
           </div>
         </div>
@@ -1193,7 +1209,7 @@
               <strong>Arti:</strong> Apel (buah)
             </div>
             <div style="background:#fee2e2; border-radius:6px; padding:0.4rem 0.6rem; margin-top:0.4rem; font-size:0.78rem; color:#991b1b; cursor:pointer;" onclick="playPinyin('liǎng jīn píngguǒ')" title="Klik dengar frasa">
-              ⚖️ Satuan Timbangan: <strong class="bubble-hanzi">两斤苹果</strong> (<em class="bubble-pinyin">liǎng jīn píng guǒ</em>) = 1 kg apel (2 jin)
+              ⚖️ Satuan Timbangan: <strong class="inline-hz">两斤苹果</strong> <span class="inline-py">liǎng jīn píng guǒ</span> <span class="inline-arti">1 kg apel (2 jin)</span>
             </div>
           </div>
         </div>
@@ -1214,7 +1230,7 @@
               <strong>Arti:</strong> Memakai / mengenakan (pakaian, sepatu)
             </div>
             <div style="background:#e0e7ff; border-radius:6px; padding:0.4rem 0.6rem; margin-top:0.4rem; font-size:0.78rem; color:#3730a3; cursor:pointer;" onclick="playPinyin('chuān yīfu')" title="Klik dengar frasa">
-              👔 Frasa Kerja: <strong class="bubble-hanzi">穿衣服</strong> (<em class="bubble-pinyin">chuān yī fu</em>) = Mengenakan pakaian
+              👔 Frasa Kerja: <strong class="inline-hz">穿衣服</strong> <span class="inline-py">chuān yī fu</span> <span class="inline-arti">Mengenakan pakaian</span>
             </div>
           </div>
         </div>
@@ -1235,10 +1251,10 @@
               <strong>Arti:</strong> Cangkir / gelas
             </div>
             <div style="background:#fee2e2; border-radius:6px; padding:0.4rem 0.6rem; margin-top:0.4rem; font-size:0.78rem; color:#991b1b; cursor:pointer;" onclick="playPinyin('yí gè bēizi')" title="Klik dengar frasa">
-              ☕ Satuan Benda: <strong class="bubble-hanzi">一个杯子</strong> (<em class="bubble-pinyin">yí gè bēi zi</em>) = Sebuah cangkir
+              ☕ Satuan Benda: <strong class="inline-hz">一个杯子</strong> <span class="inline-py">yí gè bēi zi</span> <span class="inline-arti">Sebuah cangkir</span>
             </div>
             <div style="background:#f1f5f9; border-radius:6px; padding:0.35rem 0.6rem; margin-top:0.35rem; font-size:0.78rem; color:#334155; cursor:pointer; border:1px dashed #cbd5e1;" onclick="playPinyin('zhuōzi')" title="Klik dengar zhuōzi">
-              🪑 <em>Kosakata Catatan Tambahan:</em> <strong class="bubble-hanzi" style="color:#0369a1;">桌子</strong> (<em class="bubble-pinyin" style="color:#0284c7;">zhuōzi</em>) = Meja
+              🪑 <em>Kosakata Catatan Tambahan:</em> <strong class="inline-hz" style="color:#0369a1;">桌子</strong> <span class="inline-py">zhuōzi</span> <span class="inline-arti">Meja</span>
             </div>
           </div>
         </div>
@@ -1259,10 +1275,10 @@
               <strong>Arti:</strong> Toko / kedai
             </div>
             <div style="background:#fee2e2; border-radius:6px; padding:0.4rem 0.6rem; margin-top:0.4rem; font-size:0.78rem; color:#991b1b; cursor:pointer;" onclick="playPinyin('zhè jiā shāngdiàn')" title="Klik dengar frasa">
-              🏬 Kata Satuan Tempat Usaha: <strong class="bubble-hanzi">这家商店</strong> (<em class="bubble-pinyin">zhè jiā shāng diàn</em>) = Toko ini
+              🏬 Kata Satuan Tempat Usaha: <strong class="inline-hz">这家商店</strong> <span class="inline-py">zhè jiā shāng diàn</span> <span class="inline-arti">Toko ini</span>
             </div>
             <div style="background:#f1f5f9; border-radius:6px; padding:0.35rem 0.6rem; margin-top:0.35rem; font-size:0.78rem; color:#334155; cursor:pointer; border:1px dashed #cbd5e1;" onclick="playPinyin('shūdiàn')" title="Klik dengar shūdiàn">
-              📚 <em>Kosakata Catatan Tambahan:</em> <strong class="bubble-hanzi" style="color:#0369a1;">书店</strong> (<em class="bubble-pinyin" style="color:#0284c7;">shūdiàn</em>) = Toko buku
+              📚 <em>Kosakata Catatan Tambahan:</em> <strong class="inline-hz" style="color:#0369a1;">书店</strong> <span class="inline-py">shūdiàn</span> <span class="inline-arti">Toko buku</span>
             </div>
           </div>
         </div>
@@ -1507,8 +1523,8 @@
               
               <!-- Row 1: 0.02元 -->
               <tr style="border-bottom:1px solid #fee2e2; cursor:pointer; transition:background 0.15s;" onmouseover="this.style.background='#fff7ed'" onmouseout="this.style.background='#ffffff'" onclick="playPinyin('liǎng fēn')" title="Klik dengar pelafalan 0.02元">
-                <td class="money-hz" style="padding:0.65rem 0.8rem; text-align:center; font-weight:700; color:#c2410c;">0.02元</td>
-                <td style="padding:0.65rem 0.8rem; text-align:center; font-family:'Noto Sans SC',sans-serif; font-weight:700; font-size:1.1rem;">两分</td>
+                <td style="padding:0.65rem 0.8rem; text-align:center; font-weight:700; color:#c2410c;">0.02元</td>
+                <td class="money-hz" style="padding:0.65rem 0.8rem; text-align:center; font-family:'Noto Sans SC',sans-serif; font-weight:700; font-size:1.1rem;">两分</td>
                 <td style="padding:0.65rem 0.8rem; font-weight:600;">
                   <span class="money-py" style="font-size:0.95rem;">liǎng fēn</span>
                   <div class="money-arti" style="font-size:0.75rem; color:#64748b; font-weight:400; margin-top:0.2rem;">2 fen (0.02 yuan)</div>
@@ -1517,8 +1533,8 @@
 
               <!-- Row 2: 0.2元 -->
               <tr style="border-bottom:1px solid #fee2e2; cursor:pointer; transition:background 0.15s;" onmouseover="this.style.background='#fff7ed'" onmouseout="this.style.background='#ffffff'" onclick="playPinyin('liǎng máo')" title="Klik dengar pelafalan 0.2元">
-                <td class="money-hz" style="padding:0.65rem 0.8rem; text-align:center; font-weight:700; color:#c2410c;">0.2元</td>
-                <td style="padding:0.65rem 0.8rem; text-align:center; font-family:'Noto Sans SC',sans-serif; font-weight:700; font-size:1.1rem;">两毛</td>
+                <td style="padding:0.65rem 0.8rem; text-align:center; font-weight:700; color:#c2410c;">0.2元</td>
+                <td class="money-hz" style="padding:0.65rem 0.8rem; text-align:center; font-family:'Noto Sans SC',sans-serif; font-weight:700; font-size:1.1rem;">两毛</td>
                 <td style="padding:0.65rem 0.8rem; font-weight:600;">
                   <span class="money-py" style="font-size:0.95rem;">liǎng máo</span>
                   <div class="money-arti" style="font-size:0.75rem; color:#64748b; font-weight:400; margin-top:0.2rem;">2 mao (0.2 yuan)</div>
@@ -1527,8 +1543,8 @@
 
               <!-- Row 3: 3元 -->
               <tr style="border-bottom:1px solid #fee2e2; cursor:pointer; transition:background 0.15s;" onmouseover="this.style.background='#fff7ed'" onmouseout="this.style.background='#ffffff'" onclick="playPinyin('sān kuài')" title="Klik dengar pelafalan 3元">
-                <td class="money-hz" style="padding:0.65rem 0.8rem; text-align:center; font-weight:700; color:#c2410c;">3元</td>
-                <td style="padding:0.65rem 0.8rem; text-align:center; font-family:'Noto Sans SC',sans-serif; font-weight:700; font-size:1.1rem;">三块</td>
+                <td style="padding:0.65rem 0.8rem; text-align:center; font-weight:700; color:#c2410c;">3元</td>
+                <td class="money-hz" style="padding:0.65rem 0.8rem; text-align:center; font-family:'Noto Sans SC',sans-serif; font-weight:700; font-size:1.1rem;">三块</td>
                 <td style="padding:0.65rem 0.8rem; font-weight:600;">
                   <span class="money-py" style="font-size:0.95rem;">sān kuài</span>
                   <div class="money-arti" style="font-size:0.75rem; color:#64748b; font-weight:400; margin-top:0.2rem;">3 kuai (3 yuan)</div>
@@ -1537,24 +1553,22 @@
 
               <!-- Row 4: 3.2元 -->
               <tr style="border-bottom:1px solid #fee2e2; cursor:pointer; transition:background 0.15s;" onmouseover="this.style.background='#fff7ed'" onmouseout="this.style.background='#ffffff'" onclick="playPinyin('sān kuài èr, sān diǎn èr kuài')" title="Klik dengar pelafalan 3.2元">
-                <td class="money-hz" style="padding:0.65rem 0.8rem; text-align:center; font-weight:700; color:#c2410c;">3.2元</td>
-                <td style="padding:0.65rem 0.8rem; text-align:center; font-family:'Noto Sans SC',sans-serif; font-weight:700; font-size:1.1rem;">三块二
+                <td style="padding:0.65rem 0.8rem; text-align:center; font-weight:700; color:#c2410c;">3.2元</td>
+                <td style="padding:0.65rem 0.8rem; text-align:center; font-family:'Noto Sans SC',sans-serif; font-weight:700; font-size:1.1rem;"><span class="money-hz">三块二</span>
                   <div style="font-size:0.75rem; color:#475569; font-weight:500; margin-top:0.15rem;">
-                    atau: <strong style="color:#2563eb;">三点二块</strong>
+                    atau: <strong class="money-alt-hz" style="color:#2563eb;">三点二块</strong>
                   </div></td>
                 <td style="padding:0.65rem 0.8rem; font-weight:600;">
-                  <span class="money-py" style="font-size:0.95rem;">sān kuài èr
-                  </span>
-                  <span style="display:inline-block; margin-left:0.4rem; font-size:0.85rem; color:#2563eb; font-weight:600;">
-                    / <span style="font-weight:700;">三点二块</span> (<em>sān diǎn èr kuài</em>)</span>
+                  <span class="money-py" style="font-size:0.95rem;">sān kuài èr</span>
+                  <span class="money-alt-py" style="display:inline-block; margin-left:0.35rem; font-size:0.88rem; color:#2563eb; font-weight:600;">/ sān diǎn èr kuài</span>
                   <div class="money-arti" style="font-size:0.75rem; color:#64748b; font-weight:400; margin-top:0.2rem;">3 kuai 2 mao (bisa juga dibaca <em>sān diǎn èr kuài</em> dengan titik desimal 点 diǎn)</div>
                 </td>
               </tr>
 
               <!-- Row 5: 6.02元 -->
               <tr style="border-bottom:1px solid #fee2e2; cursor:pointer; transition:background 0.15s;" onmouseover="this.style.background='#fff7ed'" onmouseout="this.style.background='#ffffff'" onclick="playPinyin('liù kuài líng liǎng fēn')" title="Klik dengar pelafalan 6.02元">
-                <td class="money-hz" style="padding:0.65rem 0.8rem; text-align:center; font-weight:700; color:#c2410c;">6.02元</td>
-                <td style="padding:0.65rem 0.8rem; text-align:center; font-family:'Noto Sans SC',sans-serif; font-weight:700; font-size:1.1rem;">六块零两分</td>
+                <td style="padding:0.65rem 0.8rem; text-align:center; font-weight:700; color:#c2410c;">6.02元</td>
+                <td class="money-hz" style="padding:0.65rem 0.8rem; text-align:center; font-family:'Noto Sans SC',sans-serif; font-weight:700; font-size:1.1rem;">六块零两分</td>
                 <td style="padding:0.65rem 0.8rem; font-weight:600;">
                   <span class="money-py" style="font-size:0.95rem;">liù kuài líng liǎng fēn</span>
                   <div class="money-arti" style="font-size:0.75rem; color:#64748b; font-weight:400; margin-top:0.2rem;">6 kuai nol dua fen (ada angka 0 di posisi mao)</div>
@@ -2525,7 +2539,7 @@
             <div style="cursor:pointer;" onclick="playPinyin('Qǐngwèn, zhè běn shū duōshao qián?')" title="Klik dengar kalimat lengkap">
               <div class="bubble-pinyin" style="font-size:0.86rem; font-weight:600; color:#e06055;">Qǐng wèn, zhè běn shū <span style="text-decoration:underline; font-weight:800; color:#059669;">duō shao</span> qián?</div>
               <div class="bubble-hanzi" style="font-size:1.15rem; font-weight:700; color:#1e293b;">
-                （1）请问，这本书______钱？
+                （1）请问，这本书多少钱？
               </div>
             </div>
             
@@ -2547,7 +2561,7 @@
             <div style="cursor:pointer;" onclick="playPinyin('Zhè gè bēizi bù piányi, liùshíwǔ kuài qián yí gè.')" title="Klik dengar kalimat lengkap">
               <div class="bubble-pinyin" style="font-size:0.86rem; font-weight:600; color:#e06055;">Zhè gè <span style="text-decoration:underline; font-weight:800; color:#059669;">bēi zi</span> bù pián yi, liù shí wǔ <span style="text-decoration:underline; font-weight:800; color:#059669;">kuài</span> qián yí gè.</div>
               <div class="bubble-hanzi" style="font-size:1.15rem; font-weight:700; color:#1e293b;">
-                （2）这个______不便宜，六十五______钱一个。
+                （2）这个杯子不便宜，六十五块钱一个。
               </div>
             </div>
             
@@ -2568,7 +2582,7 @@
           <div class="item-content">
             <div style="cursor:pointer;" onclick="playPinyin('Shòuhuòyuán: Zhèxiē píngguǒ hěn hǎochī, nǐ mǎi yìxiē ba. Wáng Yīxuě: Hǎo de, wǒ mǎi wǔ gè.')" title="Klik dengar dialog lengkap">
               <div class="bubble-hanzi" style="font-size:1.12rem; font-weight:700; color:#1e293b;">
-                （3）售货员：______苹果很好吃，你买一些吧。<br>
+                （3）售货员：这些苹果很好吃，你买一些吧。<br>
                 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;王一雪：好的，我买五个。
               </div>
               <div class="bubble-pinyin" style="font-size:0.84rem; font-weight:600; color:#e06055; margin-top:0.2rem;">
@@ -2597,7 +2611,7 @@
           <div class="item-content">
             <div style="cursor:pointer;" onclick="playPinyin('Ānnī: Zhè jiàn yīfu zěnmeyàng? Bái Jiāyuè: Hěn hǎokàn.')" title="Klik dengar dialog lengkap">
               <div class="bubble-hanzi" style="font-size:1.12rem; font-weight:700; color:#1e293b;">
-                （4）安&nbsp;&nbsp;&nbsp;&nbsp;妮：这件衣服______？<br>
+                （4）安&nbsp;&nbsp;&nbsp;&nbsp;妮：这件衣服怎么样？<br>
                 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;白家月：很好看。
               </div>
               <div class="bubble-pinyin" style="font-size:0.84rem; font-weight:600; color:#e06055; margin-top:0.2rem;">
@@ -2657,9 +2671,9 @@
           <div class="item-number">1</div>
           <div class="item-content">
             <div style="cursor:pointer;" onclick="playPinyin('Zhèr de píngguǒ zhēn piányi! Zhèr de píngguǒ zhēn bù shǎo!')" title="Klik dengar kalimat 1">
-              <div class="bubble-pinyin" style="font-size:0.86rem; font-weight:600; color:#e06055;">Zhèr de píng guǒ ______。</div>
+              <div class="bubble-pinyin" style="font-size:0.86rem; font-weight:600; color:#e06055;">Zhèr de píng guǒ zhēn piányi。</div>
               <div class="bubble-hanzi" style="font-size:1.15rem; font-weight:700; color:#1e293b;">
-                这儿的苹果______。
+                这儿的苹果真便宜。
               </div>
             </div>
 
@@ -2684,9 +2698,9 @@
           <div class="item-number">2</div>
           <div class="item-content">
             <div style="cursor:pointer;" onclick="playPinyin('Zhè gè diànyǐng zěnmeyàng?')" title="Klik dengar kalimat 2">
-              <div class="bubble-pinyin" style="font-size:0.86rem; font-weight:600; color:#e06055;">Zhè gè diàn yǐng ______？</div>
+              <div class="bubble-pinyin" style="font-size:0.86rem; font-weight:600; color:#e06055;">Zhè gè diàn yǐng zěnmeyàng？</div>
               <div class="bubble-hanzi" style="font-size:1.15rem; font-weight:700; color:#1e293b;">
-                这个电影______？
+                这个电影怎么样？
               </div>
             </div>
 
@@ -2712,9 +2726,9 @@
           <div class="item-number">3</div>
           <div class="item-content">
             <div style="cursor:pointer;" onclick="playPinyin('Nàxiē bēizi hěn hǎokàn, fēicháng piányi.')" title="Klik dengar kalimat 3">
-              <div class="bubble-pinyin" style="font-size:0.86rem; font-weight:600; color:#e06055;">Nà xiē bēi zi ______，fēi cháng ______。</div>
+              <div class="bubble-pinyin" style="font-size:0.86rem; font-weight:600; color:#e06055;">Nà xiē bēi zi hěn hǎokàn，fēi cháng piányi。</div>
               <div class="bubble-hanzi" style="font-size:1.15rem; font-weight:700; color:#1e293b;">
-                那些杯子______，非常______。
+                那些杯子很好看，非常便宜。
               </div>
             </div>
 
@@ -2740,9 +2754,9 @@
           <div class="item-number">4</div>
           <div class="item-content">
             <div style="cursor:pointer;" onclick="playPinyin('Zhè jiàn yīfu hěn hǎokàn, yí jiàn yìbǎi kuài.')" title="Klik dengar kalimat 4">
-              <div class="bubble-pinyin" style="font-size:0.86rem; font-weight:600; color:#e06055;">Zhè jiàn yī fu ______，yí jiàn ______ kuài。</div>
+              <div class="bubble-pinyin" style="font-size:0.86rem; font-weight:600; color:#e06055;">Zhè jiàn yī fu bú guì，yí jiàn yībǎi kuài。</div>
               <div class="bubble-hanzi" style="font-size:1.15rem; font-weight:700; color:#1e293b;">
-                这件衣服______，一件______块。
+                这件衣服不贵，一件一百块。
               </div>
             </div>
 
@@ -2793,17 +2807,17 @@
     '#d97706', '#db2777', '#0284c7', '#9333ea', '#65a30d'
   ];
 
-  const _A = '[aāáǎàĀÁǍÀ]', _O = '[oōóǒòŌÓǑÒ]', _E = '[eēéěèĒÉĚÈ]', _I = '[iīíǐìĪÍǏÌ]', _U = '[uūúǔùŪÚǓÙ]', _V = '[üǖǘǚǜǕǗǙǛv]';
+  const _A = '[aāáǎàĀÁǍÀɑ]', _O = '[oōóǒòŌÓǑÒ]', _E = '[eēéěèĒÉĚÈ]', _I = '[iīíǐìĪÍǏÌ]', _U = '[uūúǔùŪÚǓÙ]', _V = '[üǖǘǚǜǕǗǙǛv]';
   const _finals = [
     _I+_A+'ng', _I+_O+'ng', _U+_A+'ng', _U+_E+'ng',
     _I+_A+'n', _I+_A+_O, _I+'ng', _U+_A+'i', _U+_A+'n', _U+_E+'n',
     _A+'ng', _E+'ng', _O+'ng',
     _A+'i', _E+'i', _A+_O, _O+_U, _A+'n', _E+'n',
     _I+_A, _I+_E, _I+'n', _I+_U, _U+_A, _U+_O, _U+_E, _U+_I, _U+'n',
-    _V+_E, 'er',
+    '[üÜv]'+_E, 'er',
     _A, _O, _E, _I, _U, _V
   ].join('|');
-  const PINYIN_SYLL_RE = new RegExp('^(?:zh|ch|sh|[bpmfdtnlgkhjqxzcsywr])?(?:' + _finals + ')r?', 'i');
+  const PINYIN_SYLL_RE = new RegExp('^(?:zh|ch|sh|[bpmfdtnlgkhjqxzcsywr])?(?:' + _finals + ')' + '(?:r(?![a-zA-ZāáǎàōóǒòēéěèīíǐìūúǔùüǖǘǚǜĀÁǍÀŌÓǑÒĒÉĚÈĪÍǏÌŪÚǓÙǕǗǙǛv]))?', 'i');
 
   function isHanziChar(ch) {
     return /[〇一-龥]/.test(ch);
@@ -3001,6 +3015,15 @@
       const res = colorizePair(hzEl.dataset.origHtml, pyEl.dataset.origHtml, charColorMap);
       hzEl.innerHTML = res.hanzi;
       pyEl.innerHTML = res.pinyin;
+      const altHz = tr.querySelector('.money-alt-hz');
+      const altPy = tr.querySelector('.money-alt-py');
+      if (altHz && altPy) {
+        if (!altHz.dataset.origHtml) altHz.dataset.origHtml = altHz.innerHTML;
+        if (!altPy.dataset.origHtml) altPy.dataset.origHtml = altPy.innerHTML;
+        const altRes = colorizePair(altHz.dataset.origHtml, altPy.dataset.origHtml, charColorMap);
+        altHz.innerHTML = altRes.hanzi;
+        altPy.innerHTML = altRes.pinyin;
+      }
     });
 
     // 5c. Selection Bank (.selection-item) & Kunci Badges (.comp-quiz-badge)
@@ -3046,11 +3069,32 @@
     });
     });
 
+    // 5d. Grammar Compare Examples (.compare-item)
+    document.querySelectorAll('.compare-item').forEach(item => {
+      const hzEl = item.querySelector('.compare-hz');
+      const pyEl = item.querySelector('.compare-py');
+      if (!hzEl || !pyEl) return;
+      if (!hzEl.dataset.origHtml) hzEl.dataset.origHtml = hzEl.innerHTML;
+      if (!pyEl.dataset.origHtml) pyEl.dataset.origHtml = pyEl.innerHTML;
+      const res = colorizePair(hzEl.dataset.origHtml, pyEl.dataset.origHtml, charColorMap);
+      hzEl.innerHTML = res.hanzi;
+      pyEl.innerHTML = res.pinyin;
+    });
 
+    document.querySelectorAll('.inline-hz').forEach(hzEl => {
+      const parent = hzEl.parentElement;
+      const pyEl = parent ? parent.querySelector('.inline-py') : null;
+      if (!pyEl) return;
+      if (!hzEl.dataset.origHtml) hzEl.dataset.origHtml = hzEl.innerHTML;
+      if (!pyEl.dataset.origHtml) pyEl.dataset.origHtml = pyEl.innerHTML;
+      const res = colorizePair(hzEl.dataset.origHtml, pyEl.dataset.origHtml, charColorMap);
+      hzEl.innerHTML = res.hanzi;
+      pyEl.innerHTML = res.pinyin;
+    });
   }
 
   function removeColors() {
-    const selector = '.bubble-hanzi, .bubble-pinyin, .word-char, .word-pinyin, .speaker-hanzi, .speaker-pinyin, .grammar-banner-hanzi, .grammar-banner-pinyin, .breakdown-hz, .breakdown-py, .tw-hz, .tw-py, .classroom-box .bubble-hanzi, .classroom-box .bubble-pinyin, .money-hz, .money-py, .selection-item strong, .selection-pinyin, .badge-hz, .badge-py';
+    const selector = '.bubble-hanzi, .bubble-pinyin, .word-char, .word-pinyin, .speaker-hanzi, .speaker-pinyin, .grammar-banner-hanzi, .grammar-banner-pinyin, .breakdown-hz, .breakdown-py, .tw-hz, .tw-py, .classroom-box .bubble-hanzi, .classroom-box .bubble-pinyin, .money-hz, .money-py, .selection-item strong, .selection-pinyin, .badge-hz, .badge-py, .compare-hz, .compare-py, .inline-hz, .inline-py, .money-alt-hz, .money-alt-py';
     document.querySelectorAll(selector).forEach(el => {
       if (el.dataset.origHtml !== undefined) {
         el.innerHTML = el.dataset.origHtml;
@@ -3113,15 +3157,6 @@
     updateToggleUI();
   }
 
-  function playPinyin(text) {
-    if (!('speechSynthesis' in window)) return;
-    window.speechSynthesis.cancel();
-    const utter = new SpeechSynthesisUtterance(text);
-    utter.lang = 'zh-CN';
-    utter.rate = 0.85;
-    window.speechSynthesis.speak(utter);
-  }
-
   window.addEventListener('DOMContentLoaded', () => {
     if (localStorage.getItem('mandarin_show_pinyin') === '1' || localStorage.getItem('mandarin_show_pinyin') === null) {
       document.body.classList.add('show-pinyin');
@@ -3143,6 +3178,117 @@
     }
     updateToggleUI();
   });
+
+  // === Unified Mandarin Neural Voice & Hanzi Audio Engine ===
+  let chineseVoice = null;
+  function getChineseVoice() {
+    if (!('speechSynthesis' in window)) return null;
+    if (chineseVoice) return chineseVoice;
+    const voices = window.speechSynthesis.getVoices();
+    const isMainland = v => /^(zh[-_]CN|cmn[-_]Hans[-_]CN)$/i.test(v.lang);
+    chineseVoice = voices.find(v => isMainland(v) && /Natural|Online|Xiaoxiao|Yunxi|Xiaoyi|Yunjian|Yunyang/i.test(v.name))
+                || voices.find(v => isMainland(v) && /Google|Ting-?ting/i.test(v.name))
+                || voices.find(v => isMainland(v))
+                || voices.find(v => /^(zh|cmn)/i.test(v.lang));
+    return chineseVoice;
+  }
+  if ('speechSynthesis' in window) {
+    window.speechSynthesis.onvoiceschanged = () => {
+      chineseVoice = null;
+      getChineseVoice();
+    };
+  }
+
+  const PINYIN_HZ = {
+    'bā':'八','bái':'白','bān':'班','bāozi':'包子','běn':'本','biān':'边','bīn':'宾','bīng':'冰','bō':'玻','bù':'不',
+    'ca':'擦','cai':'猜','cài':'菜','can':'餐','cang':'仓','cao':'操','ce':'测','cen':'参','ceng':'层',
+    'cha':'茶','chá':'茶','chai':'拆','chan':'产','chǎn':'产','chang':'长','chàng':'唱','chǎng':'场','chao':'超','chǎo':'炒',
+    'che':'车','chē':'车','chen':'陈','cheng':'成','chi':'吃','chī':'吃','chong':'虫','chou':'抽',
+    'chu':'出','chua':'欻','chuan':'穿','chuān':'穿','chuang':'窗','chuáng':'床','chuàng':'创','chuǎng':'闯','chuāng':'窗',
+    'chui':'吹','chun':'春','chūn':'春','chuo':'戳','chūzūchē':'出租车','ci':'次','cong':'从','cóng':'从','cou':'凑',
+    'cu':'粗','cuan':'窜','cui':'催','cun':'村','cūn':'村','cuo':'错',
+    'dà':'大','dí':'笛','dì':'弟','dǐ':'底','dī':'低','diē':'爹','diū':'丢','dōng':'东','dōu':'都','duō':'多',
+    'fāng':'方','fángjiānhào':'房间号','fēi':'飞','fén':'坟','fēn':'分','fó':'佛','fō':'佛','fú':'福','fù':'父','fǔ':'府','fū':'夫',
+    'gāoxìng':'高兴','gè':'个','gē':'哥','gègè':'个个','gēge':'哥哥','gěi':'给','gén':'哏','gèn':'艮','gěn':'哏','gēn':'跟',
+    'gǒng':'拱','gōng':'工','gǒu':'狗','guó':'国',
+    'hán':'寒','hàn':'汉','hǎn':'喊','hān':'憨','hǎo':'好','hén':'痕','hěn':'很','hòu':'后','hún':'魂','huó':'活',
+    'jí':'急','jì':'记','jǐ':'几','jī':'机','jiǎ':'假','jiā':'家','jiàn':'见','jiān':'间','jiāng':'江','jiào':'叫','jiǎo':'饺','jiāo':'教',
+    'jié':'节','jiě':'姐','jiē':'接','jiějie':'姐姐','jīn':'今','jīng':'京','jiōng':'窘','jiù':'就','jiǔ':'九','jiū':'究',
+    'jú':'局','jù':'句','jǔ':'举','jū':'居','juān':'捐','juē':'撅','jūn':'军',
+    'kāi':'开','kàn':'看','kànjiàn':'看见','kànkan':'看看','kè':'课','kǒng':'孔','kuò':'阔',
+    'lǎo':'老','lǎoshī':'老师','lěng':'冷','li':'里','lǐ':'里','lián':'连','liè':'列','liǔ':'柳',
+    'lóu':'楼','lòu':'漏','lǒu':'搂','lōu':'搂','lüè':'略','luò':'落','lǚyóu':'旅游',
+    'mǎi':'买','máng':'忙','māo':'猫','mèimei':'妹妹','méiyǒu':'没有','miàntiáor':'面条儿','mǐfàn':'米饭','míngzi':'名字','miù':'谬',
+    'mō':'摸','mó':'磨','mǒ':'抹','mò':'墨',
+    'nàbiān':'那边','néng':'能','nǐ':'你','nián':'年','niú':'牛','niúnǎi':'牛奶','nǚ':'女','nuó':'挪',
+    'pán':'盘','páng':'旁','pàng':'胖','pǎng':'膀','pāng':'乓','péng':'朋','péngyou':'朋友','pō':'坡',
+    'qī':'七','qiā':'掐','qián':'钱','qiān':'千','qiāng':'枪','qiāo':'敲','qiē':'切','qīn':'亲','qǐng':'请','qīng':'清',
+    'qiōng':'穷','qiú':'球','qiū':'秋','qú':'渠','qù':'去','qǔ':'取','qū':'区','quán':'全','quān':'圈','quē':'缺','qún':'群','qūn':'群',
+    'ran':'然','rang':'让','rao':'绕','re':'热','rè':'热','ren':'人','rén':'人','rěn':'忍','reng':'扔','ri':'日','rì':'日',
+    'rong':'容','rou':'肉','ru':'如','rua':'挼','ruan':'软','rui':'瑞','run':'润','ruo':'弱',
+    'sa':'撒','sai':'赛','san':'三','sān':'三','sang':'桑','sao':'扫','se':'色','sen':'森','seng':'僧',
+    'sha':'沙','shai':'晒','shan':'山','shang':'上','shàng':'上','shao':'少','she':'蛇','shé':'蛇','shè':'设','shě':'舍','shē':'奢',
+    'shei':'谁','shéi':'谁','shen':'神','shěn':'审','sheng':'声','shēng':'生','shi':'是','shì':'是','shíjiān':'时间',
+    'shou':'手','shǒu':'手','shǒujī':'手机','shu':'书','shū':'书','shua':'刷','shuan':'栓','shuang':'双','shūdiàn':'书店',
+    'shui':'水','shuì':'睡','shuǐ':'水','shun':'顺','shuo':'说','si':'四','sì':'四','song':'送','sou':'搜','su':'苏','suan':'酸','sui':'岁','suì':'岁','sun':'孙','suo':'所',
+    'tā':'他','táo':'桃','tào':'套','tǎo':'讨','tāo':'涛','tiē':'贴','tīnglì':'听力','tīngting':'听听','tóng':'同','tuō':'脱',
+    'wā':'蛙','wá':'娃','wǎ':'瓦','wà':'袜','wàibian':'外边','wēi':'威','wéi':'围','wěi':'伟','wèi':'位','wǒ':'我',
+    'wū':'屋','wú':'无','wǔ':'五','wù':'物',
+    'xī':'西','xià':'下','xiā':'虾','xiān':'先','xiǎng':'想','xiāng':'香','xiǎngxiang':'想想','xiǎo':'小','xiāo':'消',
+    'xiè':'谢','xiě':'写','xiē':'些','xièxie':'谢谢','xīn':'新','xīng':'星','xīngqī':'星期','xiōng':'兄','xiǔ':'朽','xiū':'休','xiūxi':'休息',
+    'xū':'虚','xú':'徐','xǔ':'许','xù':'序','xuān':'宣','xué':'学','xuě':'雪','xuē':'薛','xūn':'熏',
+    'yī':'一','yí':'一','yǐ':'以','yì':'意','yīshēng':'医生','yīyuàn':'医院','yǐzi':'椅子',
+    'yōu':'优','yóu':'油','yǒu':'有','yòu':'又','yóuyǒng':'游泳','yū':'迂','yú':'鱼','yǔ':'雨','yù':'玉',
+    'za':'扎','zai':'在','zài':'在','zàijiàn':'再见','zan':'赞','zang':'脏','zao':'早','zǎo':'早','ze':'则','zei':'贼','zen':'怎','zěn':'怎','zeng':'增',
+    'zhā':'扎','zhá':'炸','zhǎ':'眨','zhà':'炸','zha':'扎','zhai':'摘','zhan':'站','zhang':'张','zhao':'找',
+    'zhe':'这','zhège':'这个','zhei':'这','zhen':'真','zhēn':'真','zheng':'正','zhèng':'正','zhi':'知','zhī':'知',
+    'zhong':'中','zhōng':'中','zhou':'周','zhu':'猪','zhua':'抓','zhuan':'转','zhuang':'装','zhui':'追','zhun':'准','zhuo':'桌','zhuō':'桌','zhuōzi':'桌子',
+    'zi':'资','zì':'字','zong':'总','zou':'走','zǒu':'走','zu':'租','zū':'租','zuan':'钻','zui':'嘴','zuǐ':'嘴','zun':'尊',
+    'zuo':'做','zuō':'作','zuó':'昨','zuǒ':'左','zuò':'坐'
+  };
+
+  function _resolveHanzi(text) {
+    if (!text) return '';
+    if (/[\u4e00-\u9fff]/.test(text)) return text;
+    try {
+      const el = window.event && window.event.currentTarget;
+      if (el && el.querySelector) {
+        const hzEl = el.querySelector('.bubble-hanzi, .dialog-hz, .pair-box-hz, .cloze-hz, .opt-hz, .hanzi');
+        if (hzEl && /[\u4e00-\u9fff]/.test(hzEl.textContent)) {
+          return hzEl.textContent.trim();
+        }
+      }
+    } catch (e) {}
+    const tokens = text.trim().split(/\s+/);
+    let mappedCount = 0;
+    const mapped = tokens.map(tok => {
+      const clean = tok.toLowerCase().replace(/[.,!?;:()"'。，！？]/g, '');
+      if (PINYIN_HZ[clean]) { mappedCount++; return PINYIN_HZ[clean]; }
+      return tok;
+    });
+    return mappedCount > 0 ? mapped.join('') : text;
+  }
+
+  function playWord(hanzi, pinyin) {
+    if (!('speechSynthesis' in window)) return;
+    window.speechSynthesis.cancel();
+    const textToSpeak = hanzi || _resolveHanzi(pinyin);
+    if (!textToSpeak) return;
+    const u = new SpeechSynthesisUtterance(textToSpeak);
+    u.lang = 'zh-CN';
+    u.rate = 0.75;
+    const v = getChineseVoice();
+    if (v) u.voice = v;
+    window.speechSynthesis.speak(u);
+  }
+
+  function playPinyin(text) {
+    playWord(_resolveHanzi(text), text);
+  }
+
+  function playSentence(text) {
+    playPinyin(text);
+  }
 </script>
 
 </body>

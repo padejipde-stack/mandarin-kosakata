@@ -1234,6 +1234,11 @@
       }
     }
 
+    body:not(.show-pinyin) .vocab-py { display: none !important; }
+    body:not(.show-arti) .vocab-arti { display: none !important; }
+    body.show-pinyin .vocab-py::before { content: "("; }
+    body.show-pinyin .vocab-py::after { content: ")"; }
+    body.show-arti .vocab-arti::before { content: "= "; }
   </style>
 </head>
 <body class="show-pinyin show-arti show-vocab">
@@ -1312,27 +1317,27 @@
             <strong>Berpasangan (Enam Kelompok):</strong> Inisial berhembus dan tidak berhembus selalu berpasangan dan membentuk total enam kelompok, yaitu:
             
             <div class="pair-badge-grid">
-              <div class="pair-badge-item" onclick="playPinyin('b p')" style="cursor:pointer;" title="Klik dengar b dan p">
+              <div class="pair-badge-item" onclick="playWord('玻，坡', 'bō, pō')" style="cursor:pointer;" title="Klik dengar b dan p">
                 <span class="pair-sub-tag">Kelompok 1</span>
                 <span class="pair-letters">b dan p</span>
               </div>
-              <div class="pair-badge-item" onclick="playPinyin('d t')" style="cursor:pointer;" title="Klik dengar d dan t">
+              <div class="pair-badge-item" onclick="playWord('得，特', 'dé, tè')" style="cursor:pointer;" title="Klik dengar d dan t">
                 <span class="pair-sub-tag">Kelompok 2</span>
                 <span class="pair-letters">d dan t</span>
               </div>
-              <div class="pair-badge-item" onclick="playPinyin('g k')" style="cursor:pointer;" title="Klik dengar g dan k">
+              <div class="pair-badge-item" onclick="playWord('哥，科', 'gē, kē')" style="cursor:pointer;" title="Klik dengar g dan k">
                 <span class="pair-sub-tag">Kelompok 3</span>
                 <span class="pair-letters">g dan k</span>
               </div>
-              <div class="pair-badge-item" onclick="playPinyin('j q')" style="cursor:pointer;" title="Klik dengar j dan q">
+              <div class="pair-badge-item" onclick="playWord('基，欺', 'jī, qī')" style="cursor:pointer;" title="Klik dengar j dan q">
                 <span class="pair-sub-tag">Kelompok 4</span>
                 <span class="pair-letters">j dan q</span>
               </div>
-              <div class="pair-badge-item" onclick="playPinyin('zh ch')" style="cursor:pointer;" title="Klik dengar zh dan ch">
+              <div class="pair-badge-item" onclick="playWord('知，吃', 'zhī, chī')" style="cursor:pointer;" title="Klik dengar zh dan ch">
                 <span class="pair-sub-tag">Kelompok 5</span>
                 <span class="pair-letters">zh dan ch</span>
               </div>
-              <div class="pair-badge-item" onclick="playPinyin('z c')" style="cursor:pointer;" title="Klik dengar z dan c">
+              <div class="pair-badge-item" onclick="playWord('资，雌', 'zī, cí')" style="cursor:pointer;" title="Klik dengar z dan c">
                 <span class="pair-sub-tag">Kelompok 6</span>
                 <span class="pair-letters">z dan c</span>
               </div>
@@ -2876,13 +2881,13 @@
       <div style="background:#fff1f2; border:1.5px solid #fecdd3; border-radius:12px; padding:1.1rem 1.25rem;">
         <div style="display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:0.5rem; margin-bottom:0.75rem;">
           <span style="background:#be123c; color:#fff; font-size:0.78rem; font-weight:800; padding:0.2rem 0.6rem; border-radius:6px; text-transform:uppercase;">例如 (Contoh Soal)</span>
-          <button onclick="playPinyin('Wǒ hěn xǐhuan zhè běn shū.')" style="cursor:pointer; background:#ffe4e6; border:1px solid #fecdd3; color:#be123c; font-size:0.8rem; font-weight:700; border-radius:6px; padding:0.25rem 0.65rem; display:inline-flex; align-items:center; gap:0.35rem;">
+          <button onclick="playWord('我很喜欢这本书。', 'Wǒ hěn xǐhuan zhè běn shū.')" style="cursor:pointer; background:#ffe4e6; border:1px solid #fecdd3; color:#be123c; font-size:0.8rem; font-weight:700; border-radius:6px; padding:0.25rem 0.65rem; display:inline-flex; align-items:center; gap:0.35rem;">
             <span>🔊 Putar Audio Kalimat</span>
           </button>
         </div>
 
         <!-- Kalimat Contoh (Pinyin di Atas, Hanzi di Bawah, Rata Tengah) -->
-        <div class="sentence-display-box" onclick="playPinyin('Wǒ hěn xǐhuan zhè běn shū.')" title="Klik dengar audio kalimat">
+        <div class="sentence-display-box" onclick="playWord('我很喜欢这本书。', 'Wǒ hěn xǐhuan zhè běn shū.')" title="Klik dengar audio kalimat">
           <div class="sentence-display-label">Kalimat:</div>
           <div class="bubble-pinyin" style="font-size:1.05rem; font-weight:600; margin-bottom:0.25rem;">Wǒ hěn xǐhuan zhè běn shū.</div>
           <div class="bubble-hanzi" style="font-size:1.55rem; font-weight:700; letter-spacing:0.05em; margin-bottom:0.45rem;">我很喜欢这本书。</div>
@@ -2913,13 +2918,13 @@
               <span style="background:#be123c; color:#fff; font-size:0.78rem; font-weight:800; padding:0.2rem 0.6rem; border-radius:6px;">Nomor 11</span>
               <span style="font-weight:700; color:#1e293b; font-size:0.95rem;">Mencocokkan Kalimat &amp; Gambar</span>
             </div>
-            <button onclick="playPinyin('Wǒ zài shàngkè ne.')" style="cursor:pointer; background:#fff1f2; border:1px solid #fecdd3; color:#be123c; font-size:0.78rem; font-weight:700; border-radius:6px; padding:0.25rem 0.65rem; display:inline-flex; align-items:center; gap:0.35rem;">
+            <button onclick="playWord('我在上课呢。', 'Wǒ zài shàngkè ne.')" style="cursor:pointer; background:#fff1f2; border:1px solid #fecdd3; color:#be123c; font-size:0.78rem; font-weight:700; border-radius:6px; padding:0.25rem 0.65rem; display:inline-flex; align-items:center; gap:0.35rem;">
               <span>🔊 Putar Kalimat</span>
             </button>
           </div>
 
           <!-- Kotak Kalimat (Pinyin di Atas, Hanzi di Bawah, Rata Tengah) -->
-          <div class="sentence-display-box" onclick="playPinyin('Wǒ zài shàngkè ne.')" title="Klik dengar audio kalimat">
+          <div class="sentence-display-box" onclick="playWord('我在上课呢。', 'Wǒ zài shàngkè ne.')" title="Klik dengar audio kalimat">
             <div class="sentence-display-label">Kalimat:</div>
             <div class="bubble-pinyin" style="font-size:1.05rem; font-weight:600; margin-bottom:0.25rem;">Wǒ zài shàngkè ne.</div>
             <div class="bubble-hanzi" style="font-size:1.55rem; font-weight:700; letter-spacing:0.05em; margin-bottom:0.45rem;">我在上课呢。</div>
@@ -2940,10 +2945,10 @@
 
             <!-- Analisis Kosakata -->
             <div class="vocab-pills-list">
-              <span class="vocab-pill"><strong>我</strong> (<span class="vocab-py">wǒ</span>) = Saya</span>
-              <span class="vocab-pill"><strong>在</strong> (<span class="vocab-py">zài</span>) = Sedang (menunjukkan aktivitas berlangsung)</span>
-              <span class="vocab-pill"><strong>上课</strong> (<span class="vocab-py">shàngkè</span>) = Mengikuti kelas / pelajaran</span>
-              <span class="vocab-pill"><strong>呢</strong> (<span class="vocab-py">ne</span>) = Partikel di akhir kalimat menyatakan proses sedang berlangsung</span>
+              <span class="vocab-pill"><strong>我</strong> <span class="vocab-py">wǒ</span> <span class="vocab-arti">Saya</span></span>
+              <span class="vocab-pill"><strong>在</strong> <span class="vocab-py">zài</span> <span class="vocab-arti">Sedang (menunjukkan aktivitas berlangsung)</span></span>
+              <span class="vocab-pill"><strong>上课</strong> <span class="vocab-py">shàngkè</span> <span class="vocab-arti">Mengikuti kelas / pelajaran</span></span>
+              <span class="vocab-pill"><strong>呢</strong> <span class="vocab-py">ne</span> <span class="vocab-arti">Partikel di akhir kalimat menyatakan proses sedang berlangsung</span></span>
             </div>
           </div>
         </div>
@@ -2955,13 +2960,13 @@
               <span style="background:#be123c; color:#fff; font-size:0.78rem; font-weight:800; padding:0.2rem 0.6rem; border-radius:6px;">Nomor 12</span>
               <span style="font-weight:700; color:#1e293b; font-size:0.95rem;">Mencocokkan Kalimat &amp; Gambar</span>
             </div>
-            <button onclick="playPinyin('Wǒ xiàwǔ yǒu shì, wǎnshang qī diǎn jiàn ba.')" style="cursor:pointer; background:#fff1f2; border:1px solid #fecdd3; color:#be123c; font-size:0.78rem; font-weight:700; border-radius:6px; padding:0.25rem 0.65rem; display:inline-flex; align-items:center; gap:0.35rem;">
+            <button onclick="playWord('我下午有事，晚上七点见吧。', 'Wǒ xiàwǔ yǒu shì, wǎnshang qī diǎn jiàn ba.')" style="cursor:pointer; background:#fff1f2; border:1px solid #fecdd3; color:#be123c; font-size:0.78rem; font-weight:700; border-radius:6px; padding:0.25rem 0.65rem; display:inline-flex; align-items:center; gap:0.35rem;">
               <span>🔊 Putar Kalimat</span>
             </button>
           </div>
 
           <!-- Kotak Kalimat (Pinyin di Atas, Hanzi di Bawah, Rata Tengah) -->
-          <div class="sentence-display-box" onclick="playPinyin('Wǒ xiàwǔ yǒu shì, wǎnshang qī diǎn jiàn ba.')" title="Klik dengar audio kalimat">
+          <div class="sentence-display-box" onclick="playWord('我下午有事，晚上七点见吧。', 'Wǒ xiàwǔ yǒu shì, wǎnshang qī diǎn jiàn ba.')" title="Klik dengar audio kalimat">
             <div class="sentence-display-label">Kalimat:</div>
             <div class="bubble-pinyin" style="font-size:1.05rem; font-weight:600; margin-bottom:0.25rem;">Wǒ xiàwǔ yǒu shì, wǎnshang qī diǎn jiàn ba.</div>
             <div class="bubble-hanzi" style="font-size:1.55rem; font-weight:700; letter-spacing:0.05em; margin-bottom:0.45rem;">我下午有事，晚上 7:00 见吧。</div>
@@ -2982,13 +2987,13 @@
 
             <!-- Analisis Kosakata -->
             <div class="vocab-pills-list">
-              <span class="vocab-pill"><strong>我</strong> (<span class="vocab-py">wǒ</span>) = Saya</span>
-              <span class="vocab-pill"><strong>下午</strong> (<span class="vocab-py">xiàwǔ</span>) = Sore hari</span>
-              <span class="vocab-pill"><strong>有事</strong> (<span class="vocab-py">yǒu shì</span>) = Ada urusan / kesibukan</span>
-              <span class="vocab-pill"><strong>晚上</strong> (<span class="vocab-py">wǎnshang</span>) = Malam hari</span>
-              <span class="vocab-pill"><strong>7:00</strong> (<span class="vocab-py">qī diǎn</span>) = Pukul tujuh</span>
-              <span class="vocab-pill"><strong>见</strong> (<span class="vocab-py">jiàn</span>) = Bertemu / berjumpa</span>
-              <span class="vocab-pill"><strong>吧</strong> (<span class="vocab-py">ba</span>) = Partikel ajakan / saran ("ayo / mari")</span>
+              <span class="vocab-pill"><strong>我</strong> <span class="vocab-py">wǒ</span> <span class="vocab-arti">Saya</span></span>
+              <span class="vocab-pill"><strong>下午</strong> <span class="vocab-py">xiàwǔ</span> <span class="vocab-arti">Sore hari</span></span>
+              <span class="vocab-pill"><strong>有事</strong> <span class="vocab-py">yǒu shì</span> <span class="vocab-arti">Ada urusan / kesibukan</span></span>
+              <span class="vocab-pill"><strong>晚上</strong> <span class="vocab-py">wǎnshang</span> <span class="vocab-arti">Malam hari</span></span>
+              <span class="vocab-pill"><strong>7:00</strong> <span class="vocab-py">qī diǎn</span> <span class="vocab-arti">Pukul tujuh</span></span>
+              <span class="vocab-pill"><strong>见</strong> <span class="vocab-py">jiàn</span> <span class="vocab-arti">Bertemu / berjumpa</span></span>
+              <span class="vocab-pill"><strong>吧</strong> <span class="vocab-py">ba</span> <span class="vocab-arti">Partikel ajakan / saran ("ayo / mari")</span></span>
             </div>
           </div>
         </div>
@@ -3000,13 +3005,13 @@
               <span style="background:#be123c; color:#fff; font-size:0.78rem; font-weight:800; padding:0.2rem 0.6rem; border-radius:6px;">Nomor 13</span>
               <span style="font-weight:700; color:#1e293b; font-size:0.95rem;">Mencocokkan Kalimat &amp; Gambar</span>
             </div>
-            <button onclick="playPinyin('Jīntiān bù shàngbān, wǒ qù chāoshì mǎi dōngxi.')" style="cursor:pointer; background:#fff1f2; border:1px solid #fecdd3; color:#be123c; font-size:0.78rem; font-weight:700; border-radius:6px; padding:0.25rem 0.65rem; display:inline-flex; align-items:center; gap:0.35rem;">
+            <button onclick="playWord('今天不上班，我去超市买东西。', 'Jīntiān bù shàngbān, wǒ qù chāoshì mǎi dōngxi.')" style="cursor:pointer; background:#fff1f2; border:1px solid #fecdd3; color:#be123c; font-size:0.78rem; font-weight:700; border-radius:6px; padding:0.25rem 0.65rem; display:inline-flex; align-items:center; gap:0.35rem;">
               <span>🔊 Putar Kalimat</span>
             </button>
           </div>
 
           <!-- Kotak Kalimat (Pinyin di Atas, Hanzi di Bawah, Rata Tengah) -->
-          <div class="sentence-display-box" onclick="playPinyin('Jīntiān bù shàngbān, wǒ qù chāoshì mǎi dōngxi.')" title="Klik dengar audio kalimat">
+          <div class="sentence-display-box" onclick="playWord('今天不上班，我去超市买东西。', 'Jīntiān bù shàngbān, wǒ qù chāoshì mǎi dōngxi.')" title="Klik dengar audio kalimat">
             <div class="sentence-display-label">Kalimat:</div>
             <div class="bubble-pinyin" style="font-size:1.05rem; font-weight:600; margin-bottom:0.25rem;">Jīntiān bù shàngbān, wǒ qù chāoshì mǎi dōngxi.</div>
             <div class="bubble-hanzi" style="font-size:1.55rem; font-weight:700; letter-spacing:0.05em; margin-bottom:0.45rem;">今天不上班，我去超市买东西。</div>
@@ -3027,13 +3032,13 @@
 
             <!-- Analisis Kosakata -->
             <div class="vocab-pills-list">
-              <span class="vocab-pill"><strong>今天</strong> (<span class="vocab-py">jīntiān</span>) = Hari ini</span>
-              <span class="vocab-pill"><strong>不上班</strong> (<span class="vocab-py">bù shàngbān</span>) = Tidak bekerja / libur kerja</span>
-              <span class="vocab-pill"><strong>我</strong> (<span class="vocab-py">wǒ</span>) = Saya</span>
-              <span class="vocab-pill"><strong>去</strong> (<span class="vocab-py">qù</span>) = Pergi</span>
-              <span class="vocab-pill"><strong>超市</strong> (<span class="vocab-py">chāoshì</span>) = Supermarket</span>
-              <span class="vocab-pill"><strong>买</strong> (<span class="vocab-py">mǎi</span>) = Membeli</span>
-              <span class="vocab-pill"><strong>东西</strong> (<span class="vocab-py">dōngxi</span>) = Barang / kebutuhan belanja</span>
+              <span class="vocab-pill"><strong>今天</strong> <span class="vocab-py">jīntiān</span> <span class="vocab-arti">Hari ini</span></span>
+              <span class="vocab-pill"><strong>不上班</strong> <span class="vocab-py">bù shàngbān</span> <span class="vocab-arti">Tidak bekerja / libur kerja</span></span>
+              <span class="vocab-pill"><strong>我</strong> <span class="vocab-py">wǒ</span> <span class="vocab-arti">Saya</span></span>
+              <span class="vocab-pill"><strong>去</strong> <span class="vocab-py">qù</span> <span class="vocab-arti">Pergi</span></span>
+              <span class="vocab-pill"><strong>超市</strong> <span class="vocab-py">chāoshì</span> <span class="vocab-arti">Supermarket</span></span>
+              <span class="vocab-pill"><strong>买</strong> <span class="vocab-py">mǎi</span> <span class="vocab-arti">Membeli</span></span>
+              <span class="vocab-pill"><strong>东西</strong> <span class="vocab-py">dōngxi</span> <span class="vocab-arti">Barang / kebutuhan belanja</span></span>
             </div>
           </div>
         </div>
@@ -3082,7 +3087,7 @@
         </div>
         <div class="pair-choice-grid">
           <!-- A: 早上七点半 -->
-          <div class="pair-choice-card" onclick="playPinyin('Zǎoshang qī diǎn bàn.')" title="Klik dengar opsi A">
+          <div class="pair-choice-card" onclick="playWord('早上七点半。', 'Zǎoshang qī diǎn bàn.')" title="Klik dengar opsi A">
             <div style="display:flex; align-items:center; gap:0.4rem; margin-bottom:0.15rem;">
               <span style="font-weight:800; color:#be123c; font-size:0.88rem;">A:</span>
               <span class="opt-hz" style="font-size:1.05rem; font-weight:700; font-family:'Noto Sans SC',sans-serif;">早上七点半</span>
@@ -3092,7 +3097,7 @@
           </div>
 
           <!-- B: 对不起，我有课 -->
-          <div class="pair-choice-card" onclick="playPinyin('Duìbuqǐ, wǒ yǒu kè.')" title="Klik dengar opsi B">
+          <div class="pair-choice-card" onclick="playWord('对不起，我有课。', 'Duìbuqǐ, wǒ yǒu kè.')" title="Klik dengar opsi B">
             <div style="display:flex; align-items:center; gap:0.4rem; margin-bottom:0.15rem;">
               <span style="font-weight:800; color:#be123c; font-size:0.88rem;">B:</span>
               <span class="opt-hz" style="font-size:1.05rem; font-weight:700; font-family:'Noto Sans SC',sans-serif;">对不起，我有课</span>
@@ -3102,7 +3107,7 @@
           </div>
 
           <!-- C: 电影院 -->
-          <div class="pair-choice-card" onclick="playPinyin('Diànyǐngyuàn.')" title="Klik dengar opsi C">
+          <div class="pair-choice-card" onclick="playWord('电影院。', 'Diànyǐngyuàn.')" title="Klik dengar opsi C">
             <div style="display:flex; align-items:center; gap:0.4rem; margin-bottom:0.15rem;">
               <span style="font-weight:800; color:#be123c; font-size:0.88rem;">C:</span>
               <span class="opt-hz" style="font-size:1.05rem; font-weight:700; font-family:'Noto Sans SC',sans-serif;">电影院</span>
@@ -3112,7 +3117,7 @@
           </div>
 
           <!-- D: 好的，谢谢！ -->
-          <div class="pair-choice-card" onclick="playPinyin('Hǎo de, xièxie!')" title="Klik dengar opsi D">
+          <div class="pair-choice-card" onclick="playWord('好的，谢谢！', 'Hǎo de, xièxie!')" title="Klik dengar opsi D">
             <div style="display:flex; align-items:center; gap:0.4rem; margin-bottom:0.15rem;">
               <span style="font-weight:800; color:#be123c; font-size:0.88rem;">D:</span>
               <span class="opt-hz" style="font-size:1.05rem; font-weight:700; font-family:'Noto Sans SC',sans-serif;">好的，谢谢！</span>
@@ -3127,13 +3132,13 @@
       <div style="background:#fff1f2; border:1.5px solid #fecdd3; border-radius:12px; padding:1.1rem 1.25rem; margin-top:0.85rem;">
         <div style="display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:0.5rem; margin-bottom:0.75rem;">
           <span style="background:#be123c; color:#fff; font-size:0.78rem; font-weight:800; padding:0.2rem 0.6rem; border-radius:6px; text-transform:uppercase;">例如 (Contoh Soal)</span>
-          <button onclick="playPinyin('Nǐ hē shuǐ ma?')" style="cursor:pointer; background:#ffe4e6; border:1px solid #fecdd3; color:#be123c; font-size:0.8rem; font-weight:700; border-radius:6px; padding:0.25rem 0.65rem; display:inline-flex; align-items:center; gap:0.35rem;">
+          <button onclick="playWord('你喝水吗？', 'Nǐ hē shuǐ ma?')" style="cursor:pointer; background:#ffe4e6; border:1px solid #fecdd3; color:#be123c; font-size:0.8rem; font-weight:700; border-radius:6px; padding:0.25rem 0.65rem; display:inline-flex; align-items:center; gap:0.35rem;">
             <span>🔊 Putar Pertanyaan</span>
           </button>
         </div>
 
         <!-- Kotak Pertanyaan Contoh -->
-        <div class="pair-sentence-box" onclick="playPinyin('Nǐ hē shuǐ ma?')" title="Klik dengar audio pertanyaan">
+        <div class="pair-sentence-box" onclick="playWord('你喝水吗？', 'Nǐ hē shuǐ ma?')" title="Klik dengar audio pertanyaan">
           <div style="font-size:0.75rem; font-weight:700; color:#be123c; text-transform:uppercase; margin-bottom:0.35rem; letter-spacing:0.3px;">Pertanyaan:</div>
           <div class="pair-box-py">Nǐ hē shuǐ ma?</div>
           <div class="pair-box-hz">你喝水吗？</div>
@@ -3164,13 +3169,13 @@
               <span style="background:#be123c; color:#fff; font-size:0.78rem; font-weight:800; padding:0.2rem 0.6rem; border-radius:6px;">Nomor 14</span>
               <span style="font-weight:700; color:#1e293b; font-size:0.95rem;">Pencocokan Tanya-Jawab</span>
             </div>
-            <button onclick="playPinyin('Wǒmen zài nǎr jiàn?')" style="cursor:pointer; background:#fff1f2; border:1px solid #fecdd3; color:#be123c; font-size:0.78rem; font-weight:700; border-radius:6px; padding:0.25rem 0.65rem; display:inline-flex; align-items:center; gap:0.35rem;">
+            <button onclick="playWord('我们在哪儿见？', 'Wǒmen zài nǎr jiàn?')" style="cursor:pointer; background:#fff1f2; border:1px solid #fecdd3; color:#be123c; font-size:0.78rem; font-weight:700; border-radius:6px; padding:0.25rem 0.65rem; display:inline-flex; align-items:center; gap:0.35rem;">
               <span>🔊 Putar Pertanyaan</span>
             </button>
           </div>
 
           <!-- Kotak Pertanyaan -->
-          <div class="pair-sentence-box" onclick="playPinyin('Wǒmen zài nǎr jiàn?')" title="Klik dengar audio pertanyaan">
+          <div class="pair-sentence-box" onclick="playWord('我们在哪儿见？', 'Wǒmen zài nǎr jiàn?')" title="Klik dengar audio pertanyaan">
             <div style="font-size:0.75rem; font-weight:700; color:#be123c; text-transform:uppercase; margin-bottom:0.35rem; letter-spacing:0.3px;">Pertanyaan:</div>
             <div class="pair-box-py">Wǒmen zài nǎr jiàn?</div>
             <div class="pair-box-hz">我们在哪儿见？</div>
@@ -3191,11 +3196,11 @@
 
             <!-- Analisis Kosakata -->
             <div class="vocab-pills-list">
-              <span class="vocab-pill"><strong>我们</strong> (<span class="vocab-py">wǒmen</span>) = Kita / kami</span>
-              <span class="vocab-pill"><strong>在</strong> (<span class="vocab-py">zài</span>) = Di</span>
-              <span class="vocab-pill"><strong>哪儿</strong> (<span class="vocab-py">nǎr</span>) = Mana</span>
-              <span class="vocab-pill"><strong>见</strong> (<span class="vocab-py">jiàn</span>) = Bertemu / berjumpa</span>
-              <span class="vocab-pill"><strong>电影院</strong> (<span class="vocab-py">diànyǐngyuàn</span>) = Bioskop</span>
+              <span class="vocab-pill"><strong>我们</strong> <span class="vocab-py">wǒmen</span> <span class="vocab-arti">Kita / kami</span></span>
+              <span class="vocab-pill"><strong>在</strong> <span class="vocab-py">zài</span> <span class="vocab-arti">Di</span></span>
+              <span class="vocab-pill"><strong>哪儿</strong> <span class="vocab-py">nǎr</span> <span class="vocab-arti">Mana</span></span>
+              <span class="vocab-pill"><strong>见</strong> <span class="vocab-py">jiàn</span> <span class="vocab-arti">Bertemu / berjumpa</span></span>
+              <span class="vocab-pill"><strong>电影院</strong> <span class="vocab-py">diànyǐngyuàn</span> <span class="vocab-arti">Bioskop</span></span>
             </div>
           </div>
         </div>
@@ -3207,13 +3212,13 @@
               <span style="background:#be123c; color:#fff; font-size:0.78rem; font-weight:800; padding:0.2rem 0.6rem; border-radius:6px;">Nomor 15</span>
               <span style="font-weight:700; color:#1e293b; font-size:0.95rem;">Pencocokan Tanya-Jawab</span>
             </div>
-            <button onclick="playPinyin('Xiànzài jǐ diǎn?')" style="cursor:pointer; background:#fff1f2; border:1px solid #fecdd3; color:#be123c; font-size:0.78rem; font-weight:700; border-radius:6px; padding:0.25rem 0.65rem; display:inline-flex; align-items:center; gap:0.35rem;">
+            <button onclick="playWord('现在几点？', 'Xiànzài jǐ diǎn?')" style="cursor:pointer; background:#fff1f2; border:1px solid #fecdd3; color:#be123c; font-size:0.78rem; font-weight:700; border-radius:6px; padding:0.25rem 0.65rem; display:inline-flex; align-items:center; gap:0.35rem;">
               <span>🔊 Putar Pertanyaan</span>
             </button>
           </div>
 
           <!-- Kotak Pertanyaan -->
-          <div class="pair-sentence-box" onclick="playPinyin('Xiànzài jǐ diǎn?')" title="Klik dengar audio pertanyaan">
+          <div class="pair-sentence-box" onclick="playWord('现在几点？', 'Xiànzài jǐ diǎn?')" title="Klik dengar audio pertanyaan">
             <div style="font-size:0.75rem; font-weight:700; color:#be123c; text-transform:uppercase; margin-bottom:0.35rem; letter-spacing:0.3px;">Pertanyaan:</div>
             <div class="pair-box-py">Xiànzài jǐ diǎn?</div>
             <div class="pair-box-hz">现在几点？</div>
@@ -3234,10 +3239,10 @@
 
             <!-- Analisis Kosakata -->
             <div class="vocab-pills-list">
-              <span class="vocab-pill"><strong>现在</strong> (<span class="vocab-py">xiànzài</span>) = Sekarang</span>
-              <span class="vocab-pill"><strong>几点</strong> (<span class="vocab-py">jǐ diǎn</span>) = Jam berapa</span>
-              <span class="vocab-pill"><strong>早上</strong> (<span class="vocab-py">zǎoshang</span>) = Pagi hari</span>
-              <span class="vocab-pill"><strong>七点半</strong> (<span class="vocab-py">qī diǎn bàn</span>) = Pukul 07.30 / setengah delapan</span>
+              <span class="vocab-pill"><strong>现在</strong> <span class="vocab-py">xiànzài</span> <span class="vocab-arti">Sekarang</span></span>
+              <span class="vocab-pill"><strong>几点</strong> <span class="vocab-py">jǐ diǎn</span> <span class="vocab-arti">Jam berapa</span></span>
+              <span class="vocab-pill"><strong>早上</strong> <span class="vocab-py">zǎoshang</span> <span class="vocab-arti">Pagi hari</span></span>
+              <span class="vocab-pill"><strong>七点半</strong> <span class="vocab-py">qī diǎn bàn</span> <span class="vocab-arti">Pukul 07.30 / setengah delapan</span></span>
             </div>
           </div>
         </div>
@@ -3249,13 +3254,13 @@
               <span style="background:#be123c; color:#fff; font-size:0.78rem; font-weight:800; padding:0.2rem 0.6rem; border-radius:6px;">Nomor 16</span>
               <span style="font-weight:700; color:#1e293b; font-size:0.95rem;">Pencocokan Ajakan &amp; Tanggapan</span>
             </div>
-            <button onclick="playPinyin('Wǒmen xiàwǔ qù chāoshì ba.')" style="cursor:pointer; background:#fff1f2; border:1px solid #fecdd3; color:#be123c; font-size:0.78rem; font-weight:700; border-radius:6px; padding:0.25rem 0.65rem; display:inline-flex; align-items:center; gap:0.35rem;">
+            <button onclick="playWord('我们下午去超市吧。', 'Wǒmen xiàwǔ qù chāoshì ba.')" style="cursor:pointer; background:#fff1f2; border:1px solid #fecdd3; color:#be123c; font-size:0.78rem; font-weight:700; border-radius:6px; padding:0.25rem 0.65rem; display:inline-flex; align-items:center; gap:0.35rem;">
               <span>🔊 Putar Kalimat Ajakan</span>
             </button>
           </div>
 
           <!-- Kotak Pernyataan / Ajakan -->
-          <div class="pair-sentence-box" onclick="playPinyin('Wǒmen xiàwǔ qù chāoshì ba.')" title="Klik dengar audio kalimat">
+          <div class="pair-sentence-box" onclick="playWord('我们下午去超市吧。', 'Wǒmen xiàwǔ qù chāoshì ba.')" title="Klik dengar audio kalimat">
             <div style="font-size:0.75rem; font-weight:700; color:#be123c; text-transform:uppercase; margin-bottom:0.35rem; letter-spacing:0.3px;">Kalimat Ajakan:</div>
             <div class="pair-box-py">Wǒmen xiàwǔ qù chāoshì ba.</div>
             <div class="pair-box-hz">我们下午去超市吧。</div>
@@ -3276,13 +3281,13 @@
 
             <!-- Analisis Kosakata -->
             <div class="vocab-pills-list">
-              <span class="vocab-pill"><strong>我们</strong> (<span class="vocab-py">wǒmen</span>) = Kita / kami</span>
-              <span class="vocab-pill"><strong>下午</strong> (<span class="vocab-py">xiàwǔ</span>) = Sore hari</span>
-              <span class="vocab-pill"><strong>去</strong> (<span class="vocab-py">qù</span>) = Pergi</span>
-              <span class="vocab-pill"><strong>超市</strong> (<span class="vocab-py">chāoshì</span>) = Supermarket</span>
-              <span class="vocab-pill"><strong>吧</strong> (<span class="vocab-py">ba</span>) = Partikel ajakan / saran</span>
-              <span class="vocab-pill"><strong>对不起</strong> (<span class="vocab-py">duìbuqǐ</span>) = Maaf</span>
-              <span class="vocab-pill"><strong>有课</strong> (<span class="vocab-py">yǒu kè</span>) = Ada kelas / kuliah</span>
+              <span class="vocab-pill"><strong>我们</strong> <span class="vocab-py">wǒmen</span> <span class="vocab-arti">Kita / kami</span></span>
+              <span class="vocab-pill"><strong>下午</strong> <span class="vocab-py">xiàwǔ</span> <span class="vocab-arti">Sore hari</span></span>
+              <span class="vocab-pill"><strong>去</strong> <span class="vocab-py">qù</span> <span class="vocab-arti">Pergi</span></span>
+              <span class="vocab-pill"><strong>超市</strong> <span class="vocab-py">chāoshì</span> <span class="vocab-arti">Supermarket</span></span>
+              <span class="vocab-pill"><strong>吧</strong> <span class="vocab-py">ba</span> <span class="vocab-arti">Partikel ajakan / saran</span></span>
+              <span class="vocab-pill"><strong>对不起</strong> <span class="vocab-py">duìbuqǐ</span> <span class="vocab-arti">Maaf</span></span>
+              <span class="vocab-pill"><strong>有课</strong> <span class="vocab-py">yǒu kè</span> <span class="vocab-arti">Ada kelas / kuliah</span></span>
             </div>
           </div>
         </div>
@@ -3379,7 +3384,7 @@
         </div>
 
         <!-- Kalimat Soal Contoh (Susunan Vertikal Rata Tengah) -->
-        <div class="cloze-sentence-display" style="background:#ffffff; border-color:#fecdd3;" onclick="playPinyin('Nǐ jiào shénme míngzi?')" title="Klik dengar kalimat lengkap">
+        <div class="cloze-sentence-display" style="background:#ffffff; border-color:#fecdd3;" onclick="playWord('你叫什么名字？', 'Nǐ jiào shénme míngzi?')" title="Klik dengar kalimat lengkap">
           <div class="cloze-py">Nǐ jiào shénme míngzi?</div>
           <div class="cloze-hz">你叫什么<span class="cloze-blank-tag">名字</span>？</div>
           <div class="cloze-arti">
@@ -3408,7 +3413,7 @@
           </div>
 
           <!-- Kalimat Soal 17 (Vertikal Rata Tengah) -->
-          <div class="cloze-sentence-display" onclick="playPinyin('Wǒmen zhōngwǔ shí\'èr diǎn xiàkè.')" title="Klik dengar kalimat lengkap">
+          <div class="cloze-sentence-display" onclick="playWord('我们中午十二点下课。', 'Wǒmen zhōngwǔ shí\'èr diǎn xiàkè.')" title="Klik dengar kalimat lengkap">
             <div class="cloze-py">Wǒmen zhōngwǔ shí'èr diǎn xiàkè.</div>
             <div class="cloze-hz">我们<span class="cloze-blank-tag">中午</span>十二点下课。</div>
             <div class="cloze-arti">
@@ -3424,10 +3429,10 @@
 
           <!-- Analisis Kosakata -->
           <div class="vocab-pills-list">
-            <span class="vocab-pill"><strong>我们</strong> (<span class="vocab-py">wǒmen</span>) = Kami / kita</span>
-            <span class="vocab-pill"><strong>中午</strong> (<span class="vocab-py">zhōngwǔ</span>) = Siang hari</span>
-            <span class="vocab-pill"><strong>12:00</strong> (<span class="vocab-py">shí'èr diǎn</span>) = Pukul dua belas</span>
-            <span class="vocab-pill"><strong>下课</strong> (<span class="vocab-py">xiàkè</span>) = Selesai kelas / bubar kelas</span>
+            <span class="vocab-pill"><strong>我们</strong> <span class="vocab-py">wǒmen</span> <span class="vocab-arti">Kami / kita</span></span>
+            <span class="vocab-pill"><strong>中午</strong> <span class="vocab-py">zhōngwǔ</span> <span class="vocab-arti">Siang hari</span></span>
+            <span class="vocab-pill"><strong>12:00</strong> <span class="vocab-py">shí'èr diǎn</span> <span class="vocab-arti">Pukul dua belas</span></span>
+            <span class="vocab-pill"><strong>下课</strong> <span class="vocab-py">xiàkè</span> <span class="vocab-arti">Selesai kelas / bubar kelas</span></span>
           </div>
         </div>
 
@@ -3445,7 +3450,7 @@
           <div style="background:#fff1f2; border-radius:10px; border:1px solid #fecdd3; padding:0.85rem 0.5rem; margin-bottom:0.75rem;">
             
             <!-- Laki-laki (男): 你现在在哪儿？ -->
-            <div style="text-align:center; padding-bottom:0.7rem; margin-bottom:0.7rem; border-bottom:1px dashed #fecdd3; cursor:pointer;" onclick="playPinyin('Nǐ xiànzài zài nǎr?')" title="Klik dengar kalimat laki-laki">
+            <div style="text-align:center; padding-bottom:0.7rem; margin-bottom:0.7rem; border-bottom:1px dashed #fecdd3; cursor:pointer;" onclick="playWord('你现在在哪儿？', 'Nǐ xiànzài zài nǎr?')" title="Klik dengar kalimat laki-laki">
               <div style="display:inline-block; font-size:0.75rem; font-weight:700; background:#2563eb; color:#fff; border-radius:4px; padding:1px 6px; margin-bottom:0.4rem;">
                 男 (Laki-laki)
               </div>
@@ -3457,7 +3462,7 @@
             </div>
 
             <!-- Perempuan (女): 我在（医院）呢。 -->
-            <div style="text-align:center; cursor:pointer;" onclick="playPinyin('Wǒ zài yīyuàn ne.')" title="Klik dengar kalimat perempuan">
+            <div style="text-align:center; cursor:pointer;" onclick="playWord('我在医院呢。', 'Wǒ zài yīyuàn ne.')" title="Klik dengar kalimat perempuan">
               <div style="display:inline-block; font-size:0.75rem; font-weight:700; background:#be123c; color:#fff; border-radius:4px; padding:1px 6px; margin-bottom:0.4rem;">
                 女 (Perempuan)
               </div>
@@ -3477,13 +3482,13 @@
 
           <!-- Analisis Kosakata -->
           <div class="vocab-pills-list">
-            <span class="vocab-pill"><strong>你</strong> (<span class="vocab-py">nǐ</span>) = Kamu</span>
-            <span class="vocab-pill"><strong>现在</strong> (<span class="vocab-py">xiànzài</span>) = Sekarang</span>
-            <span class="vocab-pill"><strong>在哪儿</strong> (<span class="vocab-py">zài nǎr</span>) = Di mana</span>
-            <span class="vocab-pill"><strong>我</strong> (<span class="vocab-py">wǒ</span>) = Saya</span>
-            <span class="vocab-pill"><strong>在</strong> (<span class="vocab-py">zài</span>) = Berada di</span>
-            <span class="vocab-pill"><strong>医院</strong> (<span class="vocab-py">yīyuàn</span>) = Rumah sakit</span>
-            <span class="vocab-pill"><strong>呢</strong> (<span class="vocab-py">ne</span>) = Partikel menyatakan keadaan sedang berlangsung</span>
+            <span class="vocab-pill"><strong>你</strong> <span class="vocab-py">nǐ</span> <span class="vocab-arti">Kamu</span></span>
+            <span class="vocab-pill"><strong>现在</strong> <span class="vocab-py">xiànzài</span> <span class="vocab-arti">Sekarang</span></span>
+            <span class="vocab-pill"><strong>在哪儿</strong> <span class="vocab-py">zài nǎr</span> <span class="vocab-arti">Di mana</span></span>
+            <span class="vocab-pill"><strong>我</strong> <span class="vocab-py">wǒ</span> <span class="vocab-arti">Saya</span></span>
+            <span class="vocab-pill"><strong>在</strong> <span class="vocab-py">zài</span> <span class="vocab-arti">Berada di</span></span>
+            <span class="vocab-pill"><strong>医院</strong> <span class="vocab-py">yīyuàn</span> <span class="vocab-arti">Rumah sakit</span></span>
+            <span class="vocab-pill"><strong>呢</strong> <span class="vocab-py">ne</span> <span class="vocab-arti">Partikel menyatakan keadaan sedang berlangsung</span></span>
           </div>
         </div>
 
@@ -3536,7 +3541,7 @@
             </div>
 
             <!-- Pernyataan -->
-            <div class="dialog-line-row" style="background:#ffffff; border-left:3px solid #be123c; border-radius:6px; padding:0.5rem 0.75rem; margin-bottom:0.4rem; cursor:pointer;" onclick="playPinyin('Qǐngwèn, xiànzài jǐ diǎn le?')" title="Klik dengar pernyataan contoh">
+            <div class="dialog-line-row" style="background:#ffffff; border-left:3px solid #be123c; border-radius:6px; padding:0.5rem 0.75rem; margin-bottom:0.4rem; cursor:pointer;" onclick="playWord('请问，现在几点了？', 'Qǐngwèn, xiànzài jǐ diǎn le?')" title="Klik dengar pernyataan contoh">
               <div style="font-size:0.72rem; font-weight:700; color:#be123c; text-transform:uppercase; margin-bottom:0.15rem;">Pernyataan · 句子</div>
               <div style="font-size:1.15rem; font-weight:700; color:#1e293b;"><span class="dialog-hz">请问，现在几点了？</span></div>
               <div class="dialog-py" style="font-size:0.86rem; color:#be123c;">Qǐngwèn, xiànzài jǐ diǎn le?</div>
@@ -3544,7 +3549,7 @@
             </div>
 
             <!-- Pertanyaan -->
-            <div class="dialog-line-row" style="background:#f8fafc; border-left:3px solid #16a34a; border-radius:6px; padding:0.5rem 0.75rem; margin-bottom:0.4rem; cursor:pointer;" onclick="playPinyin('Shuōhuàrén xiǎng zhīdào shénme?')" title="Klik dengar pertanyaan">
+            <div class="dialog-line-row" style="background:#f8fafc; border-left:3px solid #16a34a; border-radius:6px; padding:0.5rem 0.75rem; margin-bottom:0.4rem; cursor:pointer;" onclick="playWord('说话人想知道什么？', 'Shuōhuàrén xiǎng zhīdào shénme?')" title="Klik dengar pertanyaan">
               <div style="font-size:0.72rem; font-weight:700; color:#16a34a; text-transform:uppercase; margin-bottom:0.15rem;">Pertanyaan · 问</div>
               <div style="font-size:1.12rem; font-weight:700; color:#1e293b;"><span class="dialog-hz">★ 说话人想知道什么？</span></div>
               <div class="dialog-py" style="font-size:0.86rem; color:#16a34a;">★ Shuōhuàrén xiǎng zhīdào shénme?</div>
@@ -3553,13 +3558,13 @@
 
             <!-- Opsi Pilihan Jawaban -->
             <div class="quiz-options">
-              <span class="quiz-option-btn correct" onclick="playPinyin('shíjiān')" title="Klik dengar 时间">
+              <span class="quiz-option-btn correct" onclick="playWord('时间', 'shíjiān')" title="Klik dengar 时间">
                 A. <span class="opt-hz">时间</span> <em class="opt-py">(shíjiān)</em> <span class="opt-trans">= Waktu</span> <span class="quiz-check">✓</span>
               </span>
-              <span class="quiz-option-btn" onclick="playPinyin('míngzi')" title="Klik dengar 名字">
+              <span class="quiz-option-btn" onclick="playWord('名字', 'míngzi')" title="Klik dengar 名字">
                 B. <span class="opt-hz">名字</span> <em class="opt-py">(míngzi)</em> <span class="opt-trans">= Nama</span>
               </span>
-              <span class="quiz-option-btn" onclick="playPinyin('fángjiānhào')" title="Klik dengar 房间号">
+              <span class="quiz-option-btn" onclick="playWord('房间号', 'fángjiānhào')" title="Klik dengar 房间号">
                 C. <span class="opt-hz">房间号</span> <em class="opt-py">(fángjiānhào)</em> <span class="opt-trans">= Nomor kamar</span>
               </span>
             </div>
@@ -3581,7 +3586,7 @@
             </div>
 
             <!-- Pernyataan -->
-            <div class="dialog-line-row" style="background:#fff1f2; border-left:3px solid #be123c; border-radius:6px; padding:0.5rem 0.75rem; margin-bottom:0.4rem; cursor:pointer;" onclick="playPinyin('Wǒ jīntiān zǎoshang bā diǎn bàn shàngkè, shí diǎn shí fēn xiàkè.')" title="Klik dengar pernyataan Soal 19">
+            <div class="dialog-line-row" style="background:#fff1f2; border-left:3px solid #be123c; border-radius:6px; padding:0.5rem 0.75rem; margin-bottom:0.4rem; cursor:pointer;" onclick="playWord('我今天早上八点半上课，十点十分下课。', 'Wǒ jīntiān zǎoshang bā diǎn bàn shàngkè, shí diǎn shí fēn xiàkè.')" title="Klik dengar pernyataan Soal 19">
               <div style="font-size:0.72rem; font-weight:700; color:#be123c; text-transform:uppercase; margin-bottom:0.15rem;">Pernyataan · 句子</div>
               <div style="font-size:1.15rem; font-weight:700; color:#1e293b;"><span class="dialog-hz">我今天早上八点半上课，十点十分下课。</span></div>
               <div class="dialog-py" style="font-size:0.86rem; color:#be123c;">Wǒ jīntiān zǎoshang bā diǎn bàn shàngkè, shí diǎn shí fēn xiàkè.</div>
@@ -3589,7 +3594,7 @@
             </div>
 
             <!-- Pertanyaan -->
-            <div class="dialog-line-row" style="background:#f8fafc; border-left:3px solid #16a34a; border-radius:6px; padding:0.5rem 0.75rem; margin-bottom:0.4rem; cursor:pointer;" onclick="playPinyin('Shuōhuàrén jīntiān jǐ diǎn xiàkè?')" title="Klik dengar pertanyaan">
+            <div class="dialog-line-row" style="background:#f8fafc; border-left:3px solid #16a34a; border-radius:6px; padding:0.5rem 0.75rem; margin-bottom:0.4rem; cursor:pointer;" onclick="playWord('说话人今天几点下课？', 'Shuōhuàrén jīntiān jǐ diǎn xiàkè?')" title="Klik dengar pertanyaan">
               <div style="font-size:0.72rem; font-weight:700; color:#16a34a; text-transform:uppercase; margin-bottom:0.15rem;">Pertanyaan · 问</div>
               <div style="font-size:1.12rem; font-weight:700; color:#1e293b;"><span class="dialog-hz">★ 说话人今天几点下课？</span></div>
               <div class="dialog-py" style="font-size:0.86rem; color:#16a34a;">★ Shuōhuàrén jīntiān jǐ diǎn xiàkè?</div>
@@ -3598,13 +3603,13 @@
 
             <!-- Opsi Pilihan Jawaban -->
             <div class="quiz-options">
-              <span class="quiz-option-btn" onclick="playPinyin('bā diǎn bàn')" title="Klik dengar 8:30">
+              <span class="quiz-option-btn" onclick="playWord('八点半', 'bā diǎn bàn')" title="Klik dengar 8:30">
                 A. <span class="opt-hz">8:30</span> <em class="opt-py">(bā diǎn bàn)</em> <span class="opt-trans">= Pukul 08.30 (mulai kelas)</span>
               </span>
-              <span class="quiz-option-btn correct" onclick="playPinyin('shí diǎn shí fēn')" title="Klik dengar 10:10">
+              <span class="quiz-option-btn correct" onclick="playWord('十点十分', 'shí diǎn shí fēn')" title="Klik dengar 10:10">
                 B. <span class="opt-hz">10:10</span> <em class="opt-py">(shí diǎn shí fēn)</em> <span class="opt-trans">= Pukul 10.10 (selesai kelas)</span> <span class="quiz-check">✓</span>
               </span>
-              <span class="quiz-option-btn" onclick="playPinyin('shí diǎn èrshí fēn')" title="Klik dengar 10:20">
+              <span class="quiz-option-btn" onclick="playWord('十点二十分', 'shí diǎn èrshí fēn')" title="Klik dengar 10:20">
                 C. <span class="opt-hz">10:20</span> <em class="opt-py">(shí diǎn èrshí fēn)</em> <span class="opt-trans">= Pukul 10.20</span>
               </span>
             </div>
@@ -3616,12 +3621,12 @@
 
             <!-- Analisis Kosakata -->
             <div class="vocab-pills-list">
-              <span class="vocab-pill"><strong>今天</strong> (<span class="vocab-py">jīntiān</span>) = Hari ini</span>
-              <span class="vocab-pill"><strong>早上</strong> (<span class="vocab-py">zǎoshang</span>) = Pagi hari</span>
-              <span class="vocab-pill"><strong>八点半</strong> (<span class="vocab-py">bā diǎn bàn</span>) = Pukul 08.30</span>
-              <span class="vocab-pill"><strong>上课</strong> (<span class="vocab-py">shàngkè</span>) = Masuk / mulai kelas</span>
-              <span class="vocab-pill"><strong>十点十分</strong> (<span class="vocab-py">shí diǎn shí fēn</span>) = Pukul 10.10</span>
-              <span class="vocab-pill"><strong>下课</strong> (<span class="vocab-py">xiàkè</span>) = Selesai / bubar kelas</span>
+              <span class="vocab-pill"><strong>今天</strong> <span class="vocab-py">jīntiān</span> <span class="vocab-arti">Hari ini</span></span>
+              <span class="vocab-pill"><strong>早上</strong> <span class="vocab-py">zǎoshang</span> <span class="vocab-arti">Pagi hari</span></span>
+              <span class="vocab-pill"><strong>八点半</strong> <span class="vocab-py">bā diǎn bàn</span> <span class="vocab-arti">Pukul 08.30</span></span>
+              <span class="vocab-pill"><strong>上课</strong> <span class="vocab-py">shàngkè</span> <span class="vocab-arti">Masuk / mulai kelas</span></span>
+              <span class="vocab-pill"><strong>十点十分</strong> <span class="vocab-py">shí diǎn shí fēn</span> <span class="vocab-arti">Pukul 10.10</span></span>
+              <span class="vocab-pill"><strong>下课</strong> <span class="vocab-py">xiàkè</span> <span class="vocab-arti">Selesai / bubar kelas</span></span>
             </div>
           </div>
         </div>
@@ -3636,7 +3641,7 @@
             </div>
 
             <!-- Pernyataan -->
-            <div class="dialog-line-row" style="background:#fff1f2; border-left:3px solid #be123c; border-radius:6px; padding:0.5rem 0.75rem; margin-bottom:0.4rem; cursor:pointer;" onclick="playPinyin('Māma jīntiān xiūxi, xiàwǔ xiǎng qù càidiàn mǎi xiē cài.')" title="Klik dengar pernyataan Soal 20">
+            <div class="dialog-line-row" style="background:#fff1f2; border-left:3px solid #be123c; border-radius:6px; padding:0.5rem 0.75rem; margin-bottom:0.4rem; cursor:pointer;" onclick="playWord('妈妈今天休息，下午想去菜店买些菜。', 'Māma jīntiān xiūxi, xiàwǔ xiǎng qù càidiàn mǎi xiē cài.')" title="Klik dengar pernyataan Soal 20">
               <div style="font-size:0.72rem; font-weight:700; color:#be123c; text-transform:uppercase; margin-bottom:0.15rem;">Pernyataan · 句子</div>
               <div style="font-size:1.15rem; font-weight:700; color:#1e293b;"><span class="dialog-hz">妈妈今天休息，下午想去菜店买些菜。</span></div>
               <div class="dialog-py" style="font-size:0.86rem; color:#be123c;">Māma jīntiān xiūxi, xiàwǔ xiǎng qù càidiàn mǎi xiē cài.</div>
@@ -3644,7 +3649,7 @@
             </div>
 
             <!-- Pertanyaan -->
-            <div class="dialog-line-row" style="background:#f8fafc; border-left:3px solid #16a34a; border-radius:6px; padding:0.5rem 0.75rem; margin-bottom:0.4rem; cursor:pointer;" onclick="playPinyin('Māma xiàwǔ xiǎng qù càidiàn mǎi:')" title="Klik dengar pertanyaan">
+            <div class="dialog-line-row" style="background:#f8fafc; border-left:3px solid #16a34a; border-radius:6px; padding:0.5rem 0.75rem; margin-bottom:0.4rem; cursor:pointer;" onclick="playWord('妈妈下午想去菜店买：', 'Māma xiàwǔ xiǎng qù càidiàn mǎi:')" title="Klik dengar pertanyaan">
               <div style="font-size:0.72rem; font-weight:700; color:#16a34a; text-transform:uppercase; margin-bottom:0.15rem;">Pertanyaan · 问</div>
               <div style="font-size:1.12rem; font-weight:700; color:#1e293b;"><span class="dialog-hz">★ 妈妈下午想去菜店买：</span></div>
               <div class="dialog-py" style="font-size:0.86rem; color:#16a34a;">★ Māma xiàwǔ xiǎng qù càidiàn mǎi:</div>
@@ -3653,13 +3658,13 @@
 
             <!-- Opsi Pilihan Jawaban -->
             <div class="quiz-options">
-              <span class="quiz-option-btn correct" onclick="playPinyin('cài')" title="Klik dengar 菜">
+              <span class="quiz-option-btn correct" onclick="playWord('菜', 'cài')" title="Klik dengar 菜">
                 A. <span class="opt-hz">菜</span> <em class="opt-py">(cài)</em> <span class="opt-trans">= Sayur</span> <span class="quiz-check">✓</span>
               </span>
-              <span class="quiz-option-btn" onclick="playPinyin('jiǎozi')" title="Klik dengar 饺子">
+              <span class="quiz-option-btn" onclick="playWord('饺子', 'jiǎozi')" title="Klik dengar 饺子">
                 B. <span class="opt-hz">饺子</span> <em class="opt-py">(jiǎozi)</em> <span class="opt-trans">= Dumpling / pangsit</span>
               </span>
-              <span class="quiz-option-btn" onclick="playPinyin('niúnǎi')" title="Klik dengar 牛奶">
+              <span class="quiz-option-btn" onclick="playWord('牛奶', 'niúnǎi')" title="Klik dengar 牛奶">
                 C. <span class="opt-hz">牛奶</span> <em class="opt-py">(niúnǎi)</em> <span class="opt-trans">= Susu</span>
               </span>
             </div>
@@ -3671,13 +3676,13 @@
 
             <!-- Analisis Kosakata -->
             <div class="vocab-pills-list">
-              <span class="vocab-pill"><strong>妈妈</strong> (<span class="vocab-py">māma</span>) = Ibu</span>
-              <span class="vocab-pill"><strong>今天</strong> (<span class="vocab-py">jīntiān</span>) = Hari ini</span>
-              <span class="vocab-pill"><strong>休息</strong> (<span class="vocab-py">xiūxi</span>) = Libur / beristirahat</span>
-              <span class="vocab-pill"><strong>下午</strong> (<span class="vocab-py">xiàwǔ</span>) = Sore hari</span>
-              <span class="vocab-pill"><strong>菜店</strong> (<span class="vocab-py">càidiàn</span>) = Toko sayur</span>
-              <span class="vocab-pill"><strong>买</strong> (<span class="vocab-py">mǎi</span>) = Membeli</span>
-              <span class="vocab-pill"><strong>菜</strong> (<span class="vocab-py">cài</span>) = Sayur / hidangan</span>
+              <span class="vocab-pill"><strong>妈妈</strong> <span class="vocab-py">māma</span> <span class="vocab-arti">Ibu</span></span>
+              <span class="vocab-pill"><strong>今天</strong> <span class="vocab-py">jīntiān</span> <span class="vocab-arti">Hari ini</span></span>
+              <span class="vocab-pill"><strong>休息</strong> <span class="vocab-py">xiūxi</span> <span class="vocab-arti">Libur / beristirahat</span></span>
+              <span class="vocab-pill"><strong>下午</strong> <span class="vocab-py">xiàwǔ</span> <span class="vocab-arti">Sore hari</span></span>
+              <span class="vocab-pill"><strong>菜店</strong> <span class="vocab-py">càidiàn</span> <span class="vocab-arti">Toko sayur</span></span>
+              <span class="vocab-pill"><strong>买</strong> <span class="vocab-py">mǎi</span> <span class="vocab-arti">Membeli</span></span>
+              <span class="vocab-pill"><strong>菜</strong> <span class="vocab-py">cài</span> <span class="vocab-arti">Sayur / hidangan</span></span>
             </div>
           </div>
         </div>
@@ -3711,14 +3716,14 @@
     '#d97706', '#db2777', '#0284c7', '#9333ea', '#65a30d'
   ];
 
-  const _A = '[aāáǎàĀÁǍÀ]', _O = '[oōóǒòŌÓǑÒ]', _E = '[eēéěèĒÉĚÈ]', _I = '[iīíǐìĪÍǏÌ]', _U = '[uūúǔùŪÚǓÙ]', _V = '[üǖǘǚǜǕǗǙǛv]';
+  const _A = '[aāáǎàĀÁǍÀɑ]', _O = '[oōóǒòŌÓǑÒ]', _E = '[eēéěèĒÉĚÈ]', _I = '[iīíǐìĪÍǏÌ]', _U = '[uūúǔùŪÚǓÙ]', _V = '[üǖǘǚǜǕǗǙǛv]';
   const _finals = [
     _I+_A+'ng', _I+_O+'ng', _U+_A+'ng', _U+_E+'ng',
     _I+_A+'n', _I+_A+_O, _I+'ng', _U+_A+'i', _U+_A+'n', _U+_E+'n',
     _A+'ng', _E+'ng', _O+'ng',
     _A+'i', _E+'i', _A+_O, _O+_U, _A+'n', _E+'n',
     _I+_A, _I+_E, _I+'n', _I+_U, _U+_A, _U+_O, _U+_E, _U+_I, _U+'n',
-    _V+_E, 'er',
+    '[üÜv]'+_E, 'er',
     _A, _O, _E, _I, _U, _V
   ].join('|');
   const PINYIN_SYLL_RE = new RegExp('^(?:zh|ch|sh|[bpmfdtnlgkhjqxzcsywr])?(?:' + _finals + ')(?:r(?![a-zA-ZāáǎàōóǒòēéěèīíǐìūúǔùüǖǘǚǜĀÁǍÀŌÓǑÒĒÉĚÈĪÍǏÌŪÚǓÙǕǗǙǛ]))?', 'i');
@@ -3740,8 +3745,13 @@
       if (nonLetterMatch) { remPy = remPy.substring(nonLetterMatch[0].length); continue; }
       const match = remPy.match(PINYIN_SYLL_RE);
       if (match) {
-        pySyllables.push(match[0]);
-        remPy = remPy.substring(match[0].length);
+        const syll = match[0];
+        if (/r$/i.test(syll) && !/^[eēéěè]r$/i.test(syll) && hanziText.includes('儿')) {
+          pySyllables.push(syll.slice(0, -1), 'r');
+        } else {
+          pySyllables.push(syll);
+        }
+        remPy = remPy.substring(syll.length);
       } else {
         remPy = remPy.substring(1);
       }
@@ -3843,12 +3853,20 @@
       const match = remaining.match(PINYIN_SYLL_RE);
       if (match) {
         const syll = match[0];
-        const color = syllColors[sIdx] || syllColors[syllColors.length - 1];
-        if (color) {
-          outPy += '<span style="color:' + color + ';font-weight:700;">' + syll + '</span>';
-          sIdx++;
+        if (/r$/i.test(syll) && !/^[eēéěè]r$/i.test(syll) && hanziText.includes('儿')) {
+          const c1 = syllColors[sIdx] || syllColors[syllColors.length - 1];
+          const c2 = syllColors[sIdx + 1] || c1;
+          outPy += '<span style="color:' + c1 + ';font-weight:700;">' + syll.slice(0, -1) + '</span>' +
+                   '<span style="color:' + c2 + ';font-weight:700;">r</span>';
+          sIdx += 2;
         } else {
-          outPy += syll;
+          const color = syllColors[sIdx] || syllColors[syllColors.length - 1];
+          if (color) {
+            outPy += '<span style="color:' + color + ';font-weight:700;">' + syll + '</span>';
+            sIdx++;
+          } else {
+            outPy += syll;
+          }
         }
         remaining = remaining.substring(syll.length);
       } else {
@@ -4114,16 +4132,17 @@
     updateToggleUI();
   });
 
-  // Cache voice penutur asli bahasa Mandarin (Putonghua mainland china)
+  // === Unified Mandarin Neural Voice & Hanzi Audio Engine ===
   let chineseVoice = null;
   function getChineseVoice() {
     if (!('speechSynthesis' in window)) return null;
     if (chineseVoice) return chineseVoice;
     const voices = window.speechSynthesis.getVoices();
-    // Prioritaskan voice penutur asli berkualitas tinggi (Xiaoxiao, Yunyang, Huihui, Yaoyao, Google, dsb)
-    chineseVoice = voices.find(v => v.lang === 'zh-CN' && (v.name.includes('Xiaoxiao') || v.name.includes('Yunyang') || v.name.includes('Natural') || v.name.includes('Google')))
-                || voices.find(v => v.lang === 'zh-CN' || v.lang === 'zh_CN')
-                || voices.find(v => v.lang.startsWith('zh'));
+    const isMainland = v => /^(zh[-_]CN|cmn[-_]Hans[-_]CN)$/i.test(v.lang);
+    chineseVoice = voices.find(v => isMainland(v) && /Natural|Online|Xiaoxiao|Yunxi|Xiaoyi|Yunjian|Yunyang/i.test(v.name))
+                || voices.find(v => isMainland(v) && /Google|Ting-?ting/i.test(v.name))
+                || voices.find(v => isMainland(v))
+                || voices.find(v => /^(zh|cmn)/i.test(v.lang));
     return chineseVoice;
   }
   if ('speechSynthesis' in window) {
@@ -4133,23 +4152,95 @@
     };
   }
 
-  // Audio Playback: Prioritaskan pengucapan karakter Hanzi asli agar nada dan inisial/final akurat
+  const PINYIN_HZ = {
+    'bā':'八','bái':'白','bān':'班','bāozi':'包子','běn':'本','biān':'边','bīn':'宾','bīng':'冰','bō':'玻','bù':'不',
+    'ca':'擦','cai':'猜','cài':'菜','can':'餐','cang':'仓','cao':'操','ce':'测','cen':'参','ceng':'层',
+    'cha':'茶','chá':'茶','chai':'拆','chan':'产','chǎn':'产','chang':'长','chàng':'唱','chǎng':'场','chao':'超','chǎo':'炒',
+    'che':'车','chē':'车','chen':'陈','cheng':'成','chi':'吃','chī':'吃','chong':'虫','chou':'抽',
+    'chu':'出','chua':'欻','chuan':'穿','chuān':'穿','chuang':'窗','chuáng':'床','chuàng':'创','chuǎng':'闯','chuāng':'窗',
+    'chui':'吹','chun':'春','chūn':'春','chuo':'戳','chūzūchē':'出租车','ci':'次','cong':'从','cóng':'从','cou':'凑',
+    'cu':'粗','cuan':'窜','cui':'催','cun':'村','cūn':'村','cuo':'错',
+    'dà':'大','dí':'笛','dì':'弟','dǐ':'底','dī':'低','diē':'爹','diū':'丢','dōng':'东','dōu':'都','duō':'多',
+    'fāng':'方','fángjiānhào':'房间号','fēi':'飞','fén':'坟','fēn':'分','fó':'佛','fō':'佛','fú':'福','fù':'父','fǔ':'府','fū':'夫',
+    'gāoxìng':'高兴','gè':'个','gē':'哥','gègè':'个个','gēge':'哥哥','gěi':'给','gén':'哏','gèn':'艮','gěn':'哏','gēn':'跟',
+    'gǒng':'拱','gōng':'工','gǒu':'狗','guó':'国',
+    'hán':'寒','hàn':'汉','hǎn':'喊','hān':'憨','hǎo':'好','hén':'痕','hěn':'很','hòu':'后','hún':'魂','huó':'活',
+    'jí':'急','jì':'记','jǐ':'几','jī':'机','jiǎ':'假','jiā':'家','jiàn':'见','jiān':'间','jiāng':'江','jiào':'叫','jiǎo':'饺','jiāo':'教',
+    'jié':'节','jiě':'姐','jiē':'接','jiějie':'姐姐','jīn':'今','jīng':'京','jiōng':'窘','jiù':'就','jiǔ':'九','jiū':'究',
+    'jú':'局','jù':'句','jǔ':'举','jū':'居','juān':'捐','juē':'撅','jūn':'军',
+    'kāi':'开','kàn':'看','kànjiàn':'看见','kànkan':'看看','kè':'课','kǒng':'孔','kuò':'阔',
+    'lǎo':'老','lǎoshī':'老师','lěng':'冷','li':'里','lǐ':'里','lián':'连','liè':'列','liǔ':'柳',
+    'lóu':'楼','lòu':'漏','lǒu':'搂','lōu':'搂','lüè':'略','luò':'落','lǚyóu':'旅游',
+    'mǎi':'买','máng':'忙','māo':'猫','mèimei':'妹妹','méiyǒu':'没有','miàntiáor':'面条儿','mǐfàn':'米饭','míngzi':'名字','miù':'谬',
+    'mō':'摸','mó':'磨','mǒ':'抹','mò':'墨',
+    'nàbiān':'那边','néng':'能','nǐ':'你','nián':'年','niú':'牛','niúnǎi':'牛奶','nǚ':'女','nuó':'挪',
+    'pán':'盘','páng':'旁','pàng':'胖','pǎng':'膀','pāng':'乓','péng':'朋','péngyou':'朋友','pō':'坡',
+    'qī':'七','qiā':'掐','qián':'钱','qiān':'千','qiāng':'枪','qiāo':'敲','qiē':'切','qīn':'亲','qǐng':'请','qīng':'清',
+    'qiōng':'穷','qiú':'球','qiū':'秋','qú':'渠','qù':'去','qǔ':'取','qū':'区','quán':'全','quān':'圈','quē':'缺','qún':'群','qūn':'群',
+    'ran':'然','rang':'让','rao':'绕','re':'热','rè':'热','ren':'人','rén':'人','rěn':'忍','reng':'扔','ri':'日','rì':'日',
+    'rong':'容','rou':'肉','ru':'如','rua':'挼','ruan':'软','rui':'瑞','run':'润','ruo':'弱',
+    'sa':'撒','sai':'赛','san':'三','sān':'三','sang':'桑','sao':'扫','se':'色','sen':'森','seng':'僧',
+    'sha':'沙','shai':'晒','shan':'山','shang':'上','shàng':'上','shao':'少','she':'蛇','shé':'蛇','shè':'设','shě':'舍','shē':'奢',
+    'shei':'谁','shéi':'谁','shen':'神','shěn':'审','sheng':'声','shēng':'生','shi':'是','shì':'是','shíjiān':'时间',
+    'shou':'手','shǒu':'手','shǒujī':'手机','shu':'书','shū':'书','shua':'刷','shuan':'栓','shuang':'双','shūdiàn':'书店',
+    'shui':'水','shuì':'睡','shuǐ':'水','shun':'顺','shuo':'说','si':'四','sì':'四','song':'送','sou':'搜','su':'苏','suan':'酸','sui':'岁','suì':'岁','sun':'孙','suo':'所',
+    'tā':'他','táo':'桃','tào':'套','tǎo':'讨','tāo':'涛','tiē':'贴','tīnglì':'听力','tīngting':'听听','tóng':'同','tuō':'脱',
+    'wā':'蛙','wá':'娃','wǎ':'瓦','wà':'袜','wàibian':'外边','wēi':'威','wéi':'围','wěi':'伟','wèi':'位','wǒ':'我',
+    'wū':'屋','wú':'无','wǔ':'五','wù':'物',
+    'xī':'西','xià':'下','xiā':'虾','xiān':'先','xiǎng':'想','xiāng':'香','xiǎngxiang':'想想','xiǎo':'小','xiāo':'消',
+    'xiè':'谢','xiě':'写','xiē':'些','xièxie':'谢谢','xīn':'新','xīng':'星','xīngqī':'星期','xiōng':'兄','xiǔ':'朽','xiū':'休','xiūxi':'休息',
+    'xū':'虚','xú':'徐','xǔ':'许','xù':'序','xuān':'宣','xué':'学','xuě':'雪','xuē':'薛','xūn':'熏',
+    'yī':'一','yí':'一','yǐ':'以','yì':'意','yīshēng':'医生','yīyuàn':'医院','yǐzi':'椅子',
+    'yōu':'优','yóu':'油','yǒu':'有','yòu':'又','yóuyǒng':'游泳','yū':'迂','yú':'鱼','yǔ':'雨','yù':'玉',
+    'za':'扎','zai':'在','zài':'在','zàijiàn':'再见','zan':'赞','zang':'脏','zao':'早','zǎo':'早','ze':'则','zei':'贼','zen':'怎','zěn':'怎','zeng':'增',
+    'zhā':'扎','zhá':'炸','zhǎ':'眨','zhà':'炸','zha':'扎','zhai':'摘','zhan':'站','zhang':'张','zhao':'找',
+    'zhe':'这','zhège':'这个','zhei':'这','zhen':'真','zhēn':'真','zheng':'正','zhèng':'正','zhi':'知','zhī':'知',
+    'zhong':'中','zhōng':'中','zhou':'周','zhu':'猪','zhua':'抓','zhuan':'转','zhuang':'装','zhui':'追','zhun':'准','zhuo':'桌','zhuō':'桌','zhuōzi':'桌子',
+    'zi':'资','zì':'字','zong':'总','zou':'走','zǒu':'走','zu':'租','zū':'租','zuan':'钻','zui':'嘴','zuǐ':'嘴','zun':'尊',
+    'zuo':'做','zuō':'作','zuó':'昨','zuǒ':'左','zuò':'坐'
+  };
+
+  function _resolveHanzi(text) {
+    if (!text) return '';
+    if (/[\u4e00-\u9fff]/.test(text)) return text;
+    try {
+      const el = window.event && window.event.currentTarget;
+      if (el && el.querySelector) {
+        const hzEl = el.querySelector('.bubble-hanzi, .dialog-hz, .pair-box-hz, .cloze-hz, .opt-hz, .hanzi');
+        if (hzEl && /[\u4e00-\u9fff]/.test(hzEl.textContent)) {
+          return hzEl.textContent.trim();
+        }
+      }
+    } catch (e) {}
+    const tokens = text.trim().split(/\s+/);
+    let mappedCount = 0;
+    const mapped = tokens.map(tok => {
+      const clean = tok.toLowerCase().replace(/[.,!?;:()"'。，！？]/g, '');
+      if (PINYIN_HZ[clean]) { mappedCount++; return PINYIN_HZ[clean]; }
+      return tok;
+    });
+    return mappedCount > 0 ? mapped.join('') : text;
+  }
+
   function playWord(hanzi, pinyin) {
-    if ('speechSynthesis' in window) {
-      window.speechSynthesis.cancel();
-      // Lebih akurat membaca karakter Hanzi aslinya agar sistem mengenali nada dan fonem standar Mandarin
-      const textToSpeak = hanzi || pinyin;
-      const u = new SpeechSynthesisUtterance(textToSpeak);
-      u.lang = 'zh-CN';
-      u.rate = 0.82; // Kecepatan pelafalan jernih untuk bahan belajar fonetik
-      const v = getChineseVoice();
-      if (v) u.voice = v;
-      window.speechSynthesis.speak(u);
-    }
+    if (!('speechSynthesis' in window)) return;
+    window.speechSynthesis.cancel();
+    const textToSpeak = hanzi || _resolveHanzi(pinyin);
+    if (!textToSpeak) return;
+    const u = new SpeechSynthesisUtterance(textToSpeak);
+    u.lang = 'zh-CN';
+    u.rate = 0.75;
+    const v = getChineseVoice();
+    if (v) u.voice = v;
+    window.speechSynthesis.speak(u);
   }
 
   function playPinyin(text) {
-    playWord(text, text);
+    playWord(_resolveHanzi(text), text);
+  }
+
+  function playSentence(text) {
+    playPinyin(text);
   }
 </script>
 
