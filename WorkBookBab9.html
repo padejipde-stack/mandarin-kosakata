@@ -511,6 +511,7 @@
     body:not(.show-arti) .reading-pic-arti,
     body:not(.show-arti) .pair-box-arti,
     body:not(.show-arti) .cloze-arti,
+    body:not(.show-arti) .phonetic-arti,
     body:not(.show-arti) .dialog-arti { display: none !important; }
 
     body:not(.show-vocab) .match-badge,
@@ -1179,6 +1180,7 @@
     body.show-pinyin .vocab-py::before { content: "("; }
     body.show-pinyin .vocab-py::after { content: ")"; }
     body.show-arti .vocab-arti::before { content: "= "; }
+      .bubble-pinyin, .speaker-pinyin, .word-pinyin, .twister-pinyin, .selection-pinyin, .obj-py, .inline-py, .inline-pinyin, .opt-py, .vocab-py, .dialog-py, .dialog5-pinyin, .soal-py, .dialog-soal-py, .soal-option-py, .erhua-py, .pair-py, .match-py, .cloze-py, .pair-box-py, .phonetic-pinyin, .phonetic-pinyin-toned, .tone-opt-pinyin, .quiz-options em, .comp-quiz-badge em { font-style: normal !important; }
   </style>
 
 <style>
@@ -1231,6 +1233,7 @@
     body.show-pinyin .vocab-py::before { content: "("; }
     body.show-pinyin .vocab-py::after { content: ")"; }
     body.show-arti .vocab-arti::before { content: "= "; }
+      .bubble-pinyin, .speaker-pinyin, .word-pinyin, .twister-pinyin, .selection-pinyin, .obj-py, .inline-py, .inline-pinyin, .opt-py, .vocab-py, .dialog-py, .dialog5-pinyin, .soal-py, .dialog-soal-py, .soal-option-py, .erhua-py, .pair-py, .match-py, .cloze-py, .pair-box-py, .phonetic-pinyin, .phonetic-pinyin-toned, .tone-opt-pinyin, .quiz-options em, .comp-quiz-badge em { font-style: normal !important; }
   </style>
 
 <style>
@@ -1408,7 +1411,8 @@
     color: #1e293b;
     background: #ffffff;
   }
-</style>
+    .bubble-pinyin, .speaker-pinyin, .word-pinyin, .twister-pinyin, .selection-pinyin, .obj-py, .inline-py, .inline-pinyin, .opt-py, .vocab-py, .dialog-py, .dialog5-pinyin, .soal-py, .dialog-soal-py, .soal-option-py, .erhua-py, .pair-py, .match-py, .cloze-py, .pair-box-py, .phonetic-pinyin, .phonetic-pinyin-toned, .tone-opt-pinyin, .quiz-options em, .comp-quiz-badge em { font-style: normal !important; }
+  </style>
 </head>
 <body class="show-pinyin show-arti show-vocab">
 
@@ -1663,7 +1667,8 @@
     border-radius: 10px;
     font-family: 'Poppins', sans-serif;
   }
-</style>
+    .bubble-pinyin, .speaker-pinyin, .word-pinyin, .twister-pinyin, .selection-pinyin, .obj-py, .inline-py, .inline-pinyin, .opt-py, .vocab-py, .dialog-py, .dialog5-pinyin, .soal-py, .dialog-soal-py, .soal-option-py, .erhua-py, .pair-py, .match-py, .cloze-py, .pair-box-py, .phonetic-pinyin, .phonetic-pinyin-toned, .tone-opt-pinyin, .quiz-options em, .comp-quiz-badge em { font-style: normal !important; }
+  </style>
 
   <!-- ══════════════════════════════════════════════════
        BAGIAN 1: 一、语音 Pronunciation · 1 声调标写 Tone Marking
@@ -2851,13 +2856,13 @@
             <!-- Pilihan Jawaban Contoh A, B, C -->
             <div class="quiz-options" style="display:flex; flex-wrap:wrap; gap:0.65rem;">
               <span class="quiz-option-btn correct" onclick="playWord('超市', 'chāoshì')" title="Klik dengar: chāoshì (KUNCI CONTOH)" style="background:#f0fdf4; border:1.5px solid #86efac; border-radius:8px; padding:0.5rem 0.85rem; font-weight:600; cursor:pointer;">
-                A. <span class="opt-hz" style="font-weight:700; color:#15803d;">超市</span> <em class="opt-py" style="color:#16a34a;">(chāoshì)</em> <span class="opt-trans" style="color:#334155;">= Supermarket</span> <span class="quiz-check" style="color:#16a34a; font-weight:800;">✓</span>
+                A. <span class="opt-hz" style="font-weight:700; color:#15803d;">超市</span> <span class="opt-py" style="color:#16a34a;">(chāoshì)</span> <span class="opt-trans" style="color:#334155;">= Supermarket</span> <span class="quiz-check" style="color:#16a34a; font-weight:800;">✓</span>
               </span>
               <span class="quiz-option-btn" onclick="playWord('医院', 'yīyuàn')" title="Klik dengar: yīyuàn" style="background:#ffffff; border:1.5px solid #e2e8f0; border-radius:8px; padding:0.5rem 0.85rem; font-weight:600; cursor:pointer;">
-                B. <span class="opt-hz">医院</span> <em class="opt-py">(yīyuàn)</em> <span class="opt-trans">= Rumah sakit (hospital)</span>
+                B. <span class="opt-hz">医院</span> <span class="opt-py">(yīyuàn)</span> <span class="opt-trans">= Rumah sakit (hospital)</span>
               </span>
               <span class="quiz-option-btn" onclick="playWord('学校', 'xuéxiào')" title="Klik dengar: xuéxiào" style="background:#ffffff; border:1.5px solid #e2e8f0; border-radius:8px; padding:0.5rem 0.85rem; font-weight:600; cursor:pointer;">
-                C. <span class="opt-hz">学校</span> <em class="opt-py">(xuéxiào)</em> <span class="opt-trans">= Sekolah (school)</span>
+                C. <span class="opt-hz">学校</span> <span class="opt-py">(xuéxiào)</span> <span class="opt-trans">= Sekolah (school)</span>
               </span>
             </div>
 
@@ -2898,13 +2903,13 @@
             <!-- Pilihan Jawaban Soal 9 A, B, C -->
             <div class="quiz-options" style="display:flex; flex-wrap:wrap; gap:0.65rem;">
               <span class="quiz-option-btn correct" onclick="playWord('上午八点', 'shàngwǔ bā diǎn')" title="Klik dengar: shàngwǔ 8:00 (KUNCI JAWABAN)" style="background:#f0fdf4; border:1.5px solid #86efac; border-radius:8px; padding:0.5rem 0.85rem; font-weight:600; cursor:pointer;">
-                A. <span class="opt-hz" style="font-weight:700; color:#15803d;">上午 8:00</span> <em class="opt-py" style="color:#16a34a;">(shàngwǔ)</em> <span class="opt-trans" style="color:#334155;">= Pagi jam 08:00</span> <span class="quiz-check" style="color:#16a34a; font-weight:800;">✓</span>
+                A. <span class="opt-hz" style="font-weight:700; color:#15803d;">上午 8:00</span> <span class="opt-py" style="color:#16a34a;">(shàngwǔ)</span> <span class="opt-trans" style="color:#334155;">= Pagi jam 08:00</span> <span class="quiz-check" style="color:#16a34a; font-weight:800;">✓</span>
               </span>
               <span class="quiz-option-btn" onclick="playWord('上午十点', 'shàngwǔ shí diǎn')" title="Klik dengar: shàngwǔ 10:00" style="background:#ffffff; border:1.5px solid #e2e8f0; border-radius:8px; padding:0.5rem 0.85rem; font-weight:600; cursor:pointer;">
-                B. <span class="opt-hz">上午 10:00</span> <em class="opt-py">(shàngwǔ)</em> <span class="opt-trans">= Pagi jam 10:00 (Kakak perempuan / 姐姐)</span>
+                B. <span class="opt-hz">上午 10:00</span> <span class="opt-py">(shàngwǔ)</span> <span class="opt-trans">= Pagi jam 10:00 (Kakak perempuan / 姐姐)</span>
               </span>
               <span class="quiz-option-btn" onclick="playWord('晚上八点', 'wǎnshang bā diǎn')" title="Klik dengar: wǎnshang 8:00" style="background:#ffffff; border:1.5px solid #e2e8f0; border-radius:8px; padding:0.5rem 0.85rem; font-weight:600; cursor:pointer;">
-                C. <span class="opt-hz">晚上 8:00</span> <em class="opt-py">(wǎnshang)</em> <span class="opt-trans">= Malam jam 08:00 (20:00)</span>
+                C. <span class="opt-hz">晚上 8:00</span> <span class="opt-py">(wǎnshang)</span> <span class="opt-trans">= Malam jam 08:00 (20:00)</span>
               </span>
             </div>
 
@@ -2945,13 +2950,13 @@
             <!-- Pilihan Jawaban Soal 10 A, B, C -->
             <div class="quiz-options" style="display:flex; flex-wrap:wrap; gap:0.65rem;">
               <span class="quiz-option-btn" onclick="playWord('菜店', 'càidiàn')" title="Klik dengar: càidiàn" style="background:#ffffff; border:1.5px solid #e2e8f0; border-radius:8px; padding:0.5rem 0.85rem; font-weight:600; cursor:pointer;">
-                A. <span class="opt-hz">菜店</span> <em class="opt-py">(càidiàn)</em> <span class="opt-trans">= Toko sayur / warung sayur</span>
+                A. <span class="opt-hz">菜店</span> <span class="opt-py">(càidiàn)</span> <span class="opt-trans">= Toko sayur / warung sayur</span>
               </span>
               <span class="quiz-option-btn correct" onclick="playWord('书店', 'shūdiàn')" title="Klik dengar: shūdiàn (KUNCI JAWABAN)" style="background:#f0fdf4; border:1.5px solid #86efac; border-radius:8px; padding:0.5rem 0.85rem; font-weight:600; cursor:pointer;">
-                B. <span class="opt-hz" style="font-weight:700; color:#15803d;">书店</span> <em class="opt-py" style="color:#16a34a;">(shūdiàn)</em> <span class="opt-trans" style="color:#334155;">= Toko buku (bookstore)</span> <span class="quiz-check" style="color:#16a34a; font-weight:800;">✓</span>
+                B. <span class="opt-hz" style="font-weight:700; color:#15803d;">书店</span> <span class="opt-py" style="color:#16a34a;">(shūdiàn)</span> <span class="opt-trans" style="color:#334155;">= Toko buku (bookstore)</span> <span class="quiz-check" style="color:#16a34a; font-weight:800;">✓</span>
               </span>
               <span class="quiz-option-btn" onclick="playWord('超市', 'chāoshì')" title="Klik dengar: chāoshì" style="background:#ffffff; border:1.5px solid #e2e8f0; border-radius:8px; padding:0.5rem 0.85rem; font-weight:600; cursor:pointer;">
-                C. <span class="opt-hz">超市</span> <em class="opt-py">(chāoshì)</em> <span class="opt-trans">= Supermarket / pasar swalayan</span>
+                C. <span class="opt-hz">超市</span> <span class="opt-py">(chāoshì)</span> <span class="opt-trans">= Supermarket / pasar swalayan</span>
               </span>
             </div>
 
@@ -3766,13 +3771,13 @@
             <!-- Opsi Pilihan Jawaban Contoh -->
             <div class="quiz-options" style="display:flex; flex-wrap:wrap; gap:0.65rem;">
               <span class="quiz-option-btn correct" onclick="playWord('时间', 'shíjiān')" title="Klik dengar: shíjiān (KUNCI CONTOH)" style="background:#f0fdf4; border:1.5px solid #86efac; border-radius:8px; padding:0.5rem 0.85rem; font-weight:600; cursor:pointer;">
-                A. <span class="opt-hz" style="font-weight:700; color:#15803d;">时间</span> <em class="opt-py" style="color:#16a34a;">(shíjiān)</em> <span class="opt-trans" style="color:#334155;">= Waktu (time)</span> <span class="quiz-check" style="color:#16a34a; font-weight:800;">✓</span>
+                A. <span class="opt-hz" style="font-weight:700; color:#15803d;">时间</span> <span class="opt-py" style="color:#16a34a;">(shíjiān)</span> <span class="opt-trans" style="color:#334155;">= Waktu (time)</span> <span class="quiz-check" style="color:#16a34a; font-weight:800;">✓</span>
               </span>
               <span class="quiz-option-btn" onclick="playWord('名字', 'míngzi')" title="Klik dengar: míngzi" style="background:#ffffff; border:1.5px solid #e2e8f0; border-radius:8px; padding:0.5rem 0.85rem; font-weight:600; cursor:pointer;">
-                B. <span class="opt-hz">名字</span> <em class="opt-py">(míngzi)</em> <span class="opt-trans">= Nama (name)</span>
+                B. <span class="opt-hz">名字</span> <span class="opt-py">(míngzi)</span> <span class="opt-trans">= Nama (name)</span>
               </span>
               <span class="quiz-option-btn" onclick="playWord('房间号', 'fángjiānhào')" title="Klik dengar: fángjiānhào" style="background:#ffffff; border:1.5px solid #e2e8f0; border-radius:8px; padding:0.5rem 0.85rem; font-weight:600; cursor:pointer;">
-                C. <span class="opt-hz">房间号</span> <em class="opt-py">(fángjiānhào)</em> <span class="opt-trans">= Nomor kamar (room number)</span>
+                C. <span class="opt-hz">房间号</span> <span class="opt-py">(fángjiānhào)</span> <span class="opt-trans">= Nomor kamar (room number)</span>
               </span>
             </div>
 
@@ -3813,13 +3818,13 @@
             <!-- Opsi Pilihan Jawaban Soal 19 -->
             <div class="quiz-options" style="display:flex; flex-wrap:wrap; gap:0.65rem;">
               <span class="quiz-option-btn correct" onclick="playWord('一', 'yī')" title="Klik dengar: yī (KUNCI JAWABAN)" style="background:#f0fdf4; border:1.5px solid #86efac; border-radius:8px; padding:0.5rem 0.85rem; font-weight:600; cursor:pointer;">
-                A. <span class="opt-hz" style="font-weight:700; color:#15803d;">一</span> <em class="opt-py" style="color:#16a34a;">(yī)</em> <span class="opt-trans" style="color:#334155;">= 1 (Satu ekor)</span> <span class="quiz-check" style="color:#16a34a; font-weight:800;">✓</span>
+                A. <span class="opt-hz" style="font-weight:700; color:#15803d;">一</span> <span class="opt-py" style="color:#16a34a;">(yī)</span> <span class="opt-trans" style="color:#334155;">= 1 (Satu ekor)</span> <span class="quiz-check" style="color:#16a34a; font-weight:800;">✓</span>
               </span>
               <span class="quiz-option-btn" onclick="playWord('四', 'sì')" title="Klik dengar: sì" style="background:#ffffff; border:1.5px solid #e2e8f0; border-radius:8px; padding:0.5rem 0.85rem; font-weight:600; cursor:pointer;">
-                B. <span class="opt-hz">四</span> <em class="opt-py">(sì)</em> <span class="opt-trans">= 4 (Empat)</span>
+                B. <span class="opt-hz">四</span> <span class="opt-py">(sì)</span> <span class="opt-trans">= 4 (Empat)</span>
               </span>
               <span class="quiz-option-btn" onclick="playWord('十一', 'shíyī')" title="Klik dengar: shíyī" style="background:#ffffff; border:1.5px solid #e2e8f0; border-radius:8px; padding:0.5rem 0.85rem; font-weight:600; cursor:pointer;">
-                C. <span class="opt-hz">十一</span> <em class="opt-py">(shíyī)</em> <span class="opt-trans">= 11 (Sebelas)</span>
+                C. <span class="opt-hz">十一</span> <span class="opt-py">(shíyī)</span> <span class="opt-trans">= 11 (Sebelas)</span>
               </span>
             </div>
 
@@ -3869,13 +3874,13 @@
             <!-- Opsi Pilihan Jawaban Soal 20 -->
             <div class="quiz-options" style="display:flex; flex-wrap:wrap; gap:0.65rem;">
               <span class="quiz-option-btn" onclick="playWord('外边', 'wàibian')" title="Klik dengar: wàibian" style="background:#ffffff; border:1.5px solid #e2e8f0; border-radius:8px; padding:0.5rem 0.85rem; font-weight:600; cursor:pointer;">
-                A. <span class="opt-hz">外边</span> <em class="opt-py">(wàibian)</em> <span class="opt-trans">= Di luar (outside)</span>
+                A. <span class="opt-hz">外边</span> <span class="opt-py">(wàibian)</span> <span class="opt-trans">= Di luar (outside)</span>
               </span>
               <span class="quiz-option-btn correct" onclick="playWord('房间里', 'fángjiān li')" title="Klik dengar: fángjiān li (KUNCI JAWABAN)" style="background:#f0fdf4; border:1.5px solid #86efac; border-radius:8px; padding:0.5rem 0.85rem; font-weight:600; cursor:pointer;">
-                B. <span class="opt-hz" style="font-weight:700; color:#15803d;">房间里</span> <em class="opt-py" style="color:#16a34a;">(fángjiān li)</em> <span class="opt-trans" style="color:#334155;">= Di dalam kamar (in the room)</span> <span class="quiz-check" style="color:#16a34a; font-weight:800;">✓</span>
+                B. <span class="opt-hz" style="font-weight:700; color:#15803d;">房间里</span> <span class="opt-py" style="color:#16a34a;">(fángjiān li)</span> <span class="opt-trans" style="color:#334155;">= Di dalam kamar (in the room)</span> <span class="quiz-check" style="color:#16a34a; font-weight:800;">✓</span>
               </span>
               <span class="quiz-option-btn" onclick="playWord('超市里', 'chāoshì li')" title="Klik dengar: chāoshì li" style="background:#ffffff; border:1.5px solid #e2e8f0; border-radius:8px; padding:0.5rem 0.85rem; font-weight:600; cursor:pointer;">
-                C. <span class="opt-hz">超市里</span> <em class="opt-py">(chāoshì li)</em> <span class="opt-trans">= Di dalam supermarket</span>
+                C. <span class="opt-hz">超市里</span> <span class="opt-py">(chāoshì li)</span> <span class="opt-trans">= Di dalam supermarket</span>
               </span>
             </div>
 

@@ -1,0 +1,2883 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dialog Bahasa Mandarin - Bab 16: 她请我们吃了北京烤鸭 (Tā qǐng wǒmen chīle Běijīng Kǎoyā)</title>
+  <link rel="icon" type="image/x-icon" href="favicon.ico" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🈶</text></svg>" />
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500;700&family=Poppins:wght@300;400;500;600;700&display=swap');
+
+    :root {
+      --primary:      #d97706; /* Imperial Amber Gold (HSK 2 Lesson 1) */
+      --primary-dark: #b45309;
+      --primary-soft: rgba(217, 119, 6, 0.08);
+      --gold:         #f59e0b;
+      --bg:           #f4f6f9;
+      --card-bg:      #ffffff;
+      --text:         #2d3436;
+      --sub:          #636e72;
+      --border:       #e2e8f0;
+      --radius:       16px;
+      --shadow:       0 4px 20px rgba(0, 0, 0, 0.06);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      min-height: 100vh;
+      padding-bottom: 3rem;
+    }
+
+    /* ── HEADER RESMI ── */
+    header {
+      background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%);
+      color: #fff;
+      text-align: center;
+      padding: 2.5rem 1rem 2rem;
+      position: relative;
+      overflow: hidden;
+    }
+    header::before {
+      content: '对话';
+      position: absolute;
+      font-size: 11rem;
+      font-family: 'Noto Sans SC', sans-serif;
+      font-weight: 700;
+      color: rgba(255, 255, 255, 0.06);
+      top: 50%; left: 50%;
+      transform: translate(-50%, -50%);
+      pointer-events: none;
+      user-select: none;
+      line-height: 1;
+    }
+    header h1 {
+      font-size: 1.9rem;
+      font-weight: 700;
+      letter-spacing: -0.3px;
+      position: relative;
+    }
+    header p {
+      margin-top: 0.35rem;
+      font-size: 0.88rem;
+      opacity: 0.92;
+      position: relative;
+    }
+    header .bab {
+      display: inline-block;
+      background: var(--gold);
+      color: #fff;
+      border-radius: 20px;
+      padding: 0.25rem 1rem;
+      font-size: 0.82rem;
+      font-weight: 700;
+      margin-top: 0.65rem;
+      position: relative;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+    }
+
+    /* ── MODERN STICKY NAVBAR ── */
+    .nav-bar {
+      background: rgba(255, 255, 255, 0.95);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+      position: -webkit-sticky;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.03);
+    }
+    .nav {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 0.65rem 1rem;
+      display: grid !important;
+      grid-template-columns: 1fr auto 1fr !important;
+      align-items: center;
+      gap: 0.6rem;
+    }
+    .nav-side-left {
+      display: flex;
+      justify-content: flex-start;
+      align-items: center;
+    }
+    .nav-center {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+    .nav-side-right {
+      display: flex;
+      justify-content: flex-end;
+      align-items: center;
+    }
+    .nav-home-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      text-decoration: none;
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: #475569;
+      background: #f1f5f9;
+      padding: 0.45rem 0.85rem;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      transition: all 0.2s ease;
+    }
+    .nav-home-btn:hover {
+      background: #e2e8f0;
+      color: #0f172a;
+    }
+    .nav-pager-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      text-decoration: none;
+      font-size: 0.82rem;
+      font-weight: 600;
+      padding: 0.45rem 0.95rem;
+      border-radius: 10px;
+      transition: all 0.2s ease;
+    }
+    .nav-pager-btn.prev {
+      background: #f1f5f9;
+      color: #475569;
+      border: 1px solid var(--border);
+    }
+    .nav-pager-btn.prev:hover {
+      background: #e2e8f0;
+      color: #0f172a;
+      transform: translateX(-2px);
+    }
+
+    /* ── LAYOUT WRAP ── */
+    .wrap {
+      max-width: 860px;
+      margin: 1.5rem auto 2.5rem;
+      padding: 0 1rem;
+      display: flex;
+      flex-direction: column;
+      gap: 1.8rem;
+    }
+
+    .section-title {
+      font-size: 0.92rem;
+      font-weight: 700;
+      color: var(--primary-dark);
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
+      margin-bottom: 0.85rem;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    /* ── DIALOG BOX ── */
+    .dialog-box {
+      background: var(--card-bg);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      padding: 1.5rem;
+      display: flex;
+      flex-direction: column;
+      gap: 1.25rem;
+      border: 1px solid rgba(0, 0, 0, 0.04);
+    }
+    .dialog-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      border-bottom: 1.5px dashed var(--border);
+      padding-bottom: 0.85rem;
+      margin-bottom: 0.2rem;
+    }
+    .dialog-title {
+      font-size: 0.95rem;
+      font-weight: 700;
+      color: var(--primary-dark);
+      display: flex;
+      align-items: center;
+      gap: 0.4rem;
+    }
+    .dialog-body {
+      display: flex;
+      flex-direction: column;
+      gap: 1.25rem;
+    }
+    .dialog-line {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.9rem;
+    }
+    .dialog-line.reverse {
+      flex-direction: row-reverse;
+    }
+
+    /* ── AVATARS ── */
+    .avatar {
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 700;
+      font-size: 1rem;
+      color: #fff;
+      flex-shrink: 0;
+      box-shadow: 0 3px 8px rgba(0, 0, 0, 0.12);
+      font-family: 'Noto Sans SC', sans-serif;
+    }
+    .av-liwen { background: linear-gradient(135deg, #c2410c, #9a3412); }
+    .av-wang { background: linear-gradient(135deg, #2563eb, #1e40af); }
+    .av-xiaoxue { background: linear-gradient(135deg, #0284c7, #0369a1); }
+    .av-anni { background: linear-gradient(135deg, #db2777, #9d174d); }
+    .av-bai { background: linear-gradient(135deg, #16a085, #0e6655); }
+    .av-bai-anni { background: linear-gradient(135deg, #0d9488, #be185d); font-size: 0.78rem; }
+    .av-chen { background: linear-gradient(135deg, #8e44ad, #5b2c6f); }
+    .av-xiaoyu { background: linear-gradient(135deg, #f59e0b, #b45309); }
+
+    .bubble-wrap {
+      display: flex;
+      flex-direction: column;
+      gap: 0.25rem;
+      max-width: 82%;
+    }
+    .speaker-name {
+      font-size: 0.75rem;
+      font-weight: 600;
+      color: #64748b;
+      margin-bottom: 0.1rem;
+      display: flex;
+      align-items: center;
+      gap: 0.35rem;
+    }
+    .speaker-hanzi {
+      font-family: 'Noto Sans SC', sans-serif;
+      font-weight: 700;
+      color: #334155;
+    }
+    .speaker-pinyin {
+      font-size: 0.72rem;
+      color: #94a3b8;
+    }
+    .dialog-line.reverse .speaker-name {
+      justify-content: flex-end;
+    }
+    .bubble {
+      padding: 0.75rem 1.05rem;
+      border-radius: 0 16px 16px 16px;
+      position: relative;
+      background: #f8fafc;
+      border: 1px solid var(--border);
+      cursor: pointer;
+    }
+    .dialog-line.reverse .bubble {
+      border-radius: 16px 0 16px 16px;
+      background: #fffbeb;
+      border-color: #fde68a;
+    }
+    .bubble-hanzi {
+      font-family: 'Noto Sans SC', sans-serif;
+      font-size: 1.25rem;
+      font-weight: 600;
+      color: #1e293b;
+      line-height: 1.45;
+    }
+    .bubble-pinyin {
+      font-family: 'Poppins', sans-serif;
+      font-size: 0.85rem;
+      font-weight: 500;
+      color: #64748b;
+      margin-top: 0.25rem;
+      line-height: 1.35;
+      display: none;
+    }
+    body.show-pinyin .bubble-pinyin { display: block; }
+    .inline-pinyin { display: none; }
+    body.show-pinyin .inline-pinyin { display: inline; }
+    .inline-arti { display: none; }
+    body.show-arti .inline-arti { display: inline; }
+    .bubble-arti {
+      font-size: 0.82rem;
+      color: #475569;
+      margin-top: 0.35rem;
+      padding-top: 0.35rem;
+      border-top: 1px dashed rgba(0, 0, 0, 0.08);
+      line-height: 1.4;
+      display: none;
+    }
+    body.show-arti .bubble-arti { display: block; }
+
+    .obj-hz {
+      font-family: 'Noto Sans SC', sans-serif;
+      font-weight: 700;
+    }
+    .obj-py {
+      font-size: 0.86em;
+      color: #64748b;
+      font-weight: 600;
+    }
+
+    /* ── SUB-BREAKDOWN KOSAKATA ── */
+    .sub-breakdown {
+      margin-top: 0.5rem;
+      padding-top: 1rem;
+      border-top: 1.5px dashed var(--border);
+      display: none;
+    }
+    body.show-vocab .sub-breakdown { display: block; }
+    .sub-title {
+      font-size: 0.85rem;
+      font-weight: 700;
+      color: var(--primary-dark);
+      margin-bottom: 0.85rem;
+      display: flex;
+      align-items: center;
+      gap: 0.4rem;
+    }
+    .breakdown-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(155px, 1fr));
+      gap: 0.85rem;
+    }
+    .word-card {
+      background: #f8fafc;
+      border: 1px solid var(--border);
+      border-top: 4px solid var(--primary);
+      border-radius: 12px;
+      padding: 0.95rem 0.75rem;
+      text-align: center;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      cursor: pointer;
+    }
+    .word-card:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+      background: #ffffff;
+    }
+    .word-char {
+      font-family: 'Noto Sans SC', sans-serif;
+      font-size: 1.65rem;
+      font-weight: 700;
+      color: var(--primary-dark);
+      line-height: 1.2;
+    }
+    .word-pinyin {
+      font-size: 0.78rem;
+      color: #64748b;
+      font-weight: 600;
+      margin-top: 0.25rem;
+      display: none;
+    }
+    body.show-pinyin .word-pinyin { display: block; }
+    .word-arti {
+      font-size: 0.79rem;
+      color: var(--text);
+      margin-top: 0.35rem;
+      line-height: 1.35;
+      display: none;
+    }
+    body.show-arti .word-arti { display: block; }
+
+    /* ── CLASSROOM BOX ── */
+    .classroom-box {
+      background: var(--card-bg);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      padding: 1.5rem;
+      display: flex;
+      flex-direction: column;
+      gap: 1.25rem;
+      border: 1px solid rgba(0, 0, 0, 0.04);
+      border-left: 5px solid var(--gold);
+    }
+    .classroom-header {
+      display: flex;
+      align-items: center;
+      gap: 0.85rem;
+      border-bottom: 1.5px dashed var(--border);
+      padding-bottom: 0.85rem;
+    }
+    .classroom-intro {
+      display: flex;
+      flex-direction: column;
+      gap: 0.2rem;
+    }
+    .classroom-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      background: #fef3c7;
+      color: #92400e;
+      font-size: 0.75rem;
+      font-weight: 700;
+      padding: 0.2rem 0.6rem;
+      border-radius: 6px;
+      align-self: flex-start;
+      letter-spacing: 0.3px;
+    }
+    .classroom-desc {
+      font-size: 0.84rem;
+      color: var(--sub);
+      line-height: 1.5;
+    }
+    .classroom-list {
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+    }
+    .classroom-item {
+      background: #f8fafc;
+      border-radius: 12px;
+      padding: 1rem 1.15rem;
+      border: 1.5px solid var(--border);
+      display: flex;
+      flex-direction: column;
+      gap: 0.65rem;
+      transition: transform 0.2s ease, border-color 0.2s ease;
+    }
+    .classroom-item:hover {
+      border-color: #cbd5e1;
+      transform: translateX(3px);
+    }
+    .item-number {
+      width: 26px;
+      height: 26px;
+      border-radius: 50%;
+      background: var(--primary);
+      color: #fff;
+      font-size: 0.78rem;
+      font-weight: 700;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      margin-right: 0.5rem;
+      flex-shrink: 0;
+    }
+    .item-title {
+      font-size: 0.92rem;
+      font-weight: 700;
+      color: var(--text);
+      display: flex;
+      align-items: center;
+    }
+    .item-body {
+      font-size: 0.85rem;
+      color: #475569;
+      line-height: 1.55;
+    }
+
+    /* ── SELECTION BOX (WARM UP & EXERCISES) ── */
+    .selection-box {
+      background: #fffbeb;
+      border: 1.5px dashed #fcd34d;
+      border-radius: 14px;
+      padding: 1.1rem 1.25rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.85rem;
+      box-shadow: 0 2px 10px rgba(217, 119, 6, 0.04);
+    }
+    .selection-box-title {
+      font-size: 0.92rem;
+      font-weight: 700;
+      color: #92400e;
+      display: flex;
+      align-items: center;
+      gap: 0.45rem;
+      letter-spacing: 0.2px;
+    }
+    .selection-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 0.75rem;
+    }
+    .selection-item {
+      background: #ffffff;
+      padding: 0.7rem 0.95rem;
+      border-radius: 10px;
+      border: 1.5px solid #fde68a;
+      font-size: 0.88rem;
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+      cursor: pointer;
+      transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.03);
+    }
+    .selection-item:hover {
+      border-color: #d97706;
+      background: #fffbeb;
+      box-shadow: 0 4px 12px rgba(217, 119, 6, 0.12);
+      transform: translateY(-2px);
+    }
+    .selection-letter {
+      width: 24px;
+      height: 24px;
+      border-radius: 6px;
+      background: #fef3c7;
+      color: #92400e;
+      font-weight: 800;
+      font-size: 0.82rem;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+    .selection-pinyin {
+      font-size: 0.82rem;
+      color: #64748b;
+    }
+
+    /* ── SURVEY TABLE (WARM-UP PART 2) ── */
+    .survey-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.85rem;
+      background: #ffffff;
+      border-radius: 12px;
+      overflow: hidden;
+      border: 1px solid #fde68a;
+    }
+    .survey-table th {
+      background: linear-gradient(135deg, #d97706, #b45309);
+      color: #fff;
+      font-weight: 700;
+      padding: 0.7rem 0.85rem;
+      text-align: left;
+    }
+    .survey-table td {
+      padding: 0.75rem 0.85rem;
+      border-top: 1px solid #fef3c7;
+      vertical-align: top;
+    }
+    .survey-table tr:nth-child(even) td {
+      background: #fffdf5;
+    }
+
+    /* ── DIALOG TOOLBAR (FIXED FLOATING DOCK) ── */
+    .dialog-toolbar {
+      position: fixed;
+      bottom: 1.2rem;
+      left: 50%;
+      transform: translateX(-50%);
+      width: calc(100% - 2rem);
+      max-width: 720px;
+      z-index: 999;
+      background: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-radius: 16px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.14), 0 2px 8px rgba(0, 0, 0, 0.04);
+      padding: 0.65rem 1rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.6rem;
+      border: 1px solid rgba(226, 232, 240, 0.95);
+    }
+    .toolbar-title {
+      display: flex;
+      align-items: center;
+      gap: 0.45rem;
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: var(--text);
+      white-space: nowrap;
+    }
+    .toolbar-buttons {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      flex: 1;
+      justify-content: flex-end;
+    }
+
+    /* ── TOGGLE BUTTONS (SYMBOLS ONLY) ── */
+    .toggle-switch-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background: #f1f5f9;
+      color: #475569;
+      border: 1.5px solid #cbd5e1;
+      padding: 0.45rem 0.75rem;
+      border-radius: 12px;
+      font-size: 1.15rem;
+      line-height: 1;
+      cursor: pointer;
+      transition: all 0.2s ease;
+      user-select: none;
+    }
+    .toggle-switch-btn:hover {
+      background: #e2e8f0;
+      color: #0f172a;
+      border-color: #94a3b8;
+      transform: translateY(-1px);
+    }
+    .toggle-switch-btn.active {
+      background: #ecfdf5;
+      color: #047857;
+      border-color: #10b981;
+      box-shadow: 0 2px 8px rgba(16, 185, 129, 0.25);
+    }
+    .toggle-switch-btn#btnColor.active {
+      background: #fef3c7;
+      color: #b45309;
+      border-color: #f59e0b;
+      box-shadow: 0 2px 8px rgba(245, 158, 11, 0.3);
+    }
+
+    /* ── RESPONSIVE ── */
+    @media (max-width: 640px) {
+      header h1 { font-size: 1.4rem; }
+      .bubble-wrap { max-width: 86%; }
+      .wrap { margin: 1.2rem auto 2rem; }
+      .selection-grid { grid-template-columns: 1fr !important; }
+      .survey-table th, .survey-table td { padding: 0.55rem 0.6rem; font-size: 0.78rem; }
+      .dialog-toolbar {
+        bottom: 0.8rem;
+        width: calc(100% - 1.2rem);
+        padding: 0.5rem 0.6rem;
+      }
+      .toolbar-title { display: none; }
+      .toolbar-buttons {
+        width: 100%;
+        justify-content: space-between;
+        gap: 0.35rem;
+      }
+      .toggle-switch-btn {
+        flex: 1;
+        padding: 0.45rem 0.35rem;
+        font-size: 1.05rem;
+      }
+    }
+
+    body:not(.show-pinyin) .bubble-pinyin,
+    body:not(.show-pinyin) .speaker-pinyin,
+    body:not(.show-pinyin) .selection-pinyin,
+    body:not(.show-pinyin) .obj-py,
+    body:not(.show-pinyin) .inline-pinyin,
+    body:not(.show-pinyin) .inline-py { display: none !important; }
+
+    body:not(.show-arti) .bubble-arti,
+    body:not(.show-arti) .opt-arti,
+    body:not(.show-arti) .selection-arti,
+    body:not(.show-arti) .inline-arti { display: none !important; }
+
+    body.show-pinyin .obj-py::before { content: "("; font-style: normal; }
+    body.show-pinyin .obj-py::after { content: ")"; font-style: normal; }
+
+    .bubble-pinyin, .speaker-pinyin, .selection-pinyin, .obj-py, .inline-pinyin, .inline-py, .word-pinyin {
+      font-style: normal !important;
+    }
+  </style>
+</head>
+<body class="show-pinyin show-arti show-vocab">
+
+  <!-- ══ HEADER RESMI ══ -->
+  <header>
+    <h1>🈶 Dialog Bahasa Mandarin</h1>
+    <p>Latihan percakapan · 对话练习 · New HSK Course 2 (Lesson 1)</p>
+    <div class="bab">Bab 16 — 她请我们吃了北京烤鸭 (Tā qǐng wǒmen chīle Běijīng Kǎoyā) · Dia mentraktir kami makan Bebek Panggang Beijing</div>
+  </header>
+
+  <!-- ══ MODERN STICKY NAVBAR ══ -->
+  <nav class="nav-bar">
+    <div class="nav">
+      <div class="nav-side-left">
+        <a href="Bab15.html" class="nav-pager-btn prev" title="Kembali ke Bab 15">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"></polyline></svg>
+          <span>Bab 15</span>
+        </a>
+      </div>
+
+      <div class="nav-center">
+        <a href="index.html" class="nav-home-btn" title="Kembali ke Menu Utama">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path><polyline points="9 22 9 12 15 12 15 22"></polyline></svg>
+          <span class="label">Menu Utama</span>
+        </a>
+      </div>
+
+      <div class="nav-side-right">
+        <!-- Bab 16 saat ini adalah bab terbaru (HSK 2 Pelajaran 1) -->
+      </div>
+    </div>
+  </nav>
+
+  <!-- ══ KONTEN PEMBELAJARAN ══ -->
+  <div class="wrap">
+
+    <!-- ── PENGANTAR & TUJUAN BAB 16 (OBJECTIVES) ── -->
+    <div>
+      <div class="section-title">🎯 Pengantar &amp; Judul Bab · 学习目标 (HSK 2 · Lesson 1)</div>
+      <div class="classroom-box" style="border-left: 5px solid var(--primary);">
+
+        <!-- Banner Header Materi Bab 16 -->
+        <div style="text-align: center;">
+          <img src="images/bab16-title.png" alt="Materi Header Bab 16 - 她请我们吃了北京烤鸭" style="max-width: 100%; border-radius: 12px; box-shadow: 0 3px 12px rgba(0,0,0,0.08);" />
+        </div>
+
+        <!-- Penjelasan Judul & Pengantar -->
+        <div style="background: linear-gradient(135deg, #fffbeb 0%, #fef3c7 100%); border: 1px solid #fcd34d; border-radius: 12px; padding: 1.2rem; cursor: pointer;" onclick="playPinyin('Tā qǐng wǒmen chīle Běijīng Kǎoyā')" title="Klik dengar judul Bab 16">
+          <div style="display: flex; align-items: center; gap: 0.75rem; margin-bottom: 0.6rem; flex-wrap: wrap;">
+            <span style="background: #b45309; color: #fff; font-size: 0.82rem; font-weight: 700; padding: 0.22rem 0.75rem; border-radius: 20px;">Judul Bab 16 · HSK 2 Lesson 1</span>
+            <div>
+              <div class="bubble-pinyin" style="margin-top:0; font-size:0.9rem; font-weight:600; color:#b45309;">Tā qǐng wǒmen chīle Běijīng Kǎoyā</div>
+              <div class="bubble-hanzi" style="font-size:1.3rem; font-weight:700; color:#1e293b;">她请我们吃了北京烤鸭</div>
+            </div>
+          </div>
+
+          <div class="bubble-arti" style="margin-top:0; padding-top:0.45rem; border-top:1px dashed #fcd34d; font-size:0.92rem; color:#334155;">
+            <strong>Arti Judul:</strong> "She treated us to Peking Duck" / "Dia mentraktir kami makan Bebek Panggang Beijing."
+          </div>
+
+          <div style="margin-top: 0.75rem; padding-top: 0.65rem; border-top: 1px dashed #fcd34d; font-size: 0.87rem; color: #475569; line-height: 1.6; display:flex; flex-wrap:wrap; gap:0.55rem 0.9rem; align-items:center;">
+            <strong>💡 Bedah Kata Judul:</strong>
+            <span style="cursor:pointer; text-decoration:underline dotted #b45309;" onclick="event.stopPropagation(); playWord('她','tā')">
+              <span class="color-pair"><strong class="obj-hz">她</strong> <span class="obj-py">tā</span></span> <span class="opt-arti">= dia (pr.)</span>
+            </span>
+            <span style="cursor:pointer; text-decoration:underline dotted #b45309;" onclick="event.stopPropagation(); playWord('请','qǐng')">
+              <span class="color-pair"><strong class="obj-hz">请</strong> <span class="obj-py">qǐng</span></span> <span class="opt-arti">= mentraktir / mengundang</span>
+            </span>
+            <span style="cursor:pointer; text-decoration:underline dotted #b45309;" onclick="event.stopPropagation(); playWord('我们','wǒmen')">
+              <span class="color-pair"><strong class="obj-hz">我们</strong> <span class="obj-py">wǒmen</span></span> <span class="opt-arti">= kami</span>
+            </span>
+            <span style="cursor:pointer; text-decoration:underline dotted #b45309;" onclick="event.stopPropagation(); playWord('吃了','chīle')">
+              <span class="color-pair"><strong class="obj-hz">吃了</strong> <span class="obj-py">chīle</span></span> <span class="opt-arti">= sudah makan</span>
+            </span>
+            <span style="cursor:pointer; text-decoration:underline dotted #b45309;" onclick="event.stopPropagation(); playWord('北京烤鸭','Běijīng Kǎoyā')">
+              <span class="color-pair"><strong class="obj-hz">北京烤鸭</strong> <span class="obj-py">Běijīng Kǎoyā</span></span> <span class="opt-arti">= Bebek Panggang Beijing</span>
+            </span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- ── SECTION 1: WARM-UP (热身) ── -->
+    <div>
+      <div class="section-title">🔥 Pemanasan · 热身 Warm-Up</div>
+      <div class="classroom-box" style="border-left: 5px solid var(--primary); background: #fff;">
+        <div class="classroom-header">
+          <div class="avatar" style="background:linear-gradient(135deg,#d97706,#b45309); color:#fff;">热</div>
+          <div class="classroom-intro">
+            <div class="classroom-badge">热身 · Warm-Up</div>
+            <div class="classroom-desc">
+              1️⃣ <strong>给下面的词语选择对应的图片。</strong> Match the words/phrases with the pictures (Pasangkan kata/frasa di bawah ini dengan gambar yang sesuai).<br/>
+              2️⃣ <strong>回忆自己上次出行的经历，完成下面的调查表。</strong> Recall your last travel experience and complete the survey (Lengkapi tabel survei pengalaman perjalanan terakhir).
+            </div>
+          </div>
+        </div>
+
+        <!-- Gambar Warm-Up -->
+        <div style="text-align:center; margin:0.25rem 0;">
+          <img src="images/bab16-warmup.png" alt="Warm-Up Bab 16 - 热身" style="max-width:100%; height:auto; border-radius:12px; border:1px solid var(--border); box-shadow:0 4px 12px rgba(0,0,0,0.06);" />
+        </div>
+
+        <!-- Bank Kosakata Warm-Up Pilihan A - D -->
+        <div class="selection-box">
+          <div class="selection-box-title">
+            <span>📚</span>
+            <span>Pilihan Kata &amp; Gambar · Bagian 1 (Vocabulary Bank A – D):</span>
+          </div>
+          <div class="selection-grid">
+            <div class="selection-item" onclick="playWord('不好意思','bù hǎoyìsi')" title="Klik dengar: 不好意思 (bù hǎoyìsi)">
+              <span class="selection-letter">A</span>
+              <div>
+                <span class="color-pair"><strong class="obj-hz">不好意思</strong> <span class="obj-py">bù hǎo yì si</span></span>
+                <span class="opt-arti" style="color:#475569; font-size:0.82rem; margin-left:0.25rem;">= merasa sungkan / maaf (Gambar 2)</span>
+              </div>
+            </div>
+            <div class="selection-item" onclick="playWord('旅游','lǚyóu')" title="Klik dengar: 旅游 (lǚyóu)">
+              <span class="selection-letter">B</span>
+              <div>
+                <span class="color-pair"><strong class="obj-hz">旅游</strong> <span class="obj-py">lǚ yóu</span></span>
+                <span class="opt-arti" style="color:#475569; font-size:0.82rem; margin-left:0.25rem;">= berwisata / berlibur (Gambar 3)</span>
+              </div>
+            </div>
+            <div class="selection-item" onclick="playWord('介绍','jièshào')" title="Klik dengar: 介绍 (jièshào)">
+              <span class="selection-letter">C</span>
+              <div>
+                <span class="color-pair"><strong class="obj-hz">介绍</strong> <span class="obj-py">jiè shào</span></span>
+                <span class="opt-arti" style="color:#475569; font-size:0.82rem; margin-left:0.25rem;">= memperkenalkan (Gambar 4)</span>
+              </div>
+            </div>
+            <div class="selection-item" onclick="playWord('帮忙','bāngmáng')" title="Klik dengar: 帮忙 (bāngmáng)">
+              <span class="selection-letter">D</span>
+              <div>
+                <span class="color-pair"><strong class="obj-hz">帮忙</strong> <span class="obj-py">bāng máng</span></span>
+                <span class="opt-arti" style="color:#475569; font-size:0.82rem; margin-left:0.25rem;">= membantu / menolong (Gambar 1)</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Kunci Jawaban Pencocokan Gambar -->
+        <div style="background:#f8fafc; border:1px solid var(--border); border-radius:12px; padding:1rem 1.15rem;">
+          <div style="font-size:0.86rem; font-weight:700; color:#92400e; margin-bottom:0.55rem;">✅ Kunci Jawaban Pencocokan Gambar (Kiri → Kanan):</div>
+          <div style="font-size:0.84rem; color:#334155; line-height:1.75; display:grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap:0.4rem 1rem;">
+            <div style="cursor:pointer;" onclick="playWord('帮忙','bāngmáng')"><strong>Gambar 1</strong> <span class="opt-arti">(Pria membantu kakek membawa barang)</span> → <strong>D.</strong> <span class="color-pair"><strong class="obj-hz">帮忙</strong> <span class="obj-py">bāng máng</span></span></div>
+            <div style="cursor:pointer;" onclick="playWord('不好意思','bù hǎoyìsi')"><strong>Gambar 2</strong> <span class="opt-arti">(Ekspresi sungkan saat berbincang)</span> → <strong>A.</strong> <span class="color-pair"><strong class="obj-hz">不好意思</strong> <span class="obj-py">bù hǎo yì si</span></span></div>
+            <div style="cursor:pointer;" onclick="playWord('旅游','lǚyóu')"><strong>Gambar 3</strong> <span class="opt-arti">(Wisatawan berfoto selfie di istana)</span> → <strong>B.</strong> <span class="color-pair"><strong class="obj-hz">旅游</strong> <span class="obj-py">lǚ yóu</span></span></div>
+            <div style="cursor:pointer;" onclick="playWord('介绍','jièshào')"><strong>Gambar 4</strong> <span class="opt-arti">(Mahasiswi saling memperkenalkan diri)</span> → <strong>C.</strong> <span class="color-pair"><strong class="obj-hz">介绍</strong> <span class="obj-py">jiè shào</span></span></div>
+          </div>
+        </div>
+
+        <!-- Bagian 2: Tabel Survei Pengalaman Perjalanan -->
+        <div style="border-top:1.5px dashed var(--border); padding-top:1rem;">
+          <div style="font-size:0.88rem; font-weight:700; color:#92400e; margin-bottom:0.65rem;">📝 Bagian 2 · Contoh Pengisian Tabel Survei Perjalanan (使用 “是……的” 句型):</div>
+          <table class="survey-table">
+            <thead>
+              <tr>
+                <th>项目 Items</th>
+                <th>关键词 Key Words</th>
+                <th>回答 Contoh Jawaban Lengkap</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>
+                  <span class="color-pair"><strong class="obj-hz">出发时间</strong> <span class="obj-py">chū fā shí jiān</span></span><br/>
+                  <span class="opt-arti" style="font-size:0.78rem; color:#64748b;">Waktu Berangkat (Departure Time)</span>
+                </td>
+                <td style="cursor:pointer;" onclick="playWord('什么时候去的','shénme shíhou qù de')">
+                  <div class="bubble-pinyin" style="font-size:0.8rem; margin-top:0; color:#b45309;">shénme shíhou qù de</div>
+                  <div class="bubble-hanzi" style="font-size:1.02rem; font-weight:700;">什么时候去的</div>
+                  <div class="bubble-arti" style="font-size:0.76rem;">Pergi kapan?</div>
+                </td>
+                <td style="cursor:pointer;" onclick="playWord('我是去年五月去的。','Wǒ shì qùnián wǔyuè qù de.')">
+                  <div class="bubble-pinyin" style="font-size:0.8rem; margin-top:0; color:#b45309;">Wǒ shì qùnián wǔyuè qù de.</div>
+                  <div class="bubble-hanzi" style="font-size:1.02rem; font-weight:700;">我是去年五月去的。</div>
+                  <div class="bubble-arti" style="font-size:0.76rem;">Saya pergi pada bulan Mei tahun lalu.</div>
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <span class="color-pair"><strong class="obj-hz">同伴</strong> <span class="obj-py">tóng bàn</span></span><br/>
+                  <span class="opt-arti" style="font-size:0.78rem; color:#64748b;">Teman Pergi (Companions)</span>
+                </td>
+                <td style="cursor:pointer;" onclick="playWord('和谁去的','hé shéi qù de')">
+                  <div class="bubble-pinyin" style="font-size:0.8rem; margin-top:0; color:#b45309;">hé shéi qù de</div>
+                  <div class="bubble-hanzi" style="font-size:1.02rem; font-weight:700;">和谁去的</div>
+                  <div class="bubble-arti" style="font-size:0.76rem;">Pergi bersama siapa?</div>
+                </td>
+                <td style="cursor:pointer;" onclick="playWord('我是和朋友一起去的。','Wǒ shì hé péngyou yìqǐ qù de.')">
+                  <div class="bubble-pinyin" style="font-size:0.8rem; margin-top:0; color:#b45309;">Wǒ shì hé péngyou yìqǐ qù de.</div>
+                  <div class="bubble-hanzi" style="font-size:1.02rem; font-weight:700;">我是和朋友一起去的。</div>
+                  <div class="bubble-arti" style="font-size:0.76rem;">Saya pergi bersama teman.</div>
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <span class="color-pair"><strong class="obj-hz">旅行方式</strong> <span class="obj-py">lǚ xíng fāng shì</span></span><br/>
+                  <span class="opt-arti" style="font-size:0.78rem; color:#64748b;">Cara Perjalanan (Travel Method)</span>
+                </td>
+                <td style="cursor:pointer;" onclick="playWord('怎么去的','zěnme qù de')">
+                  <div class="bubble-pinyin" style="font-size:0.8rem; margin-top:0; color:#b45309;">zěnme qù de</div>
+                  <div class="bubble-hanzi" style="font-size:1.02rem; font-weight:700;">怎么去的</div>
+                  <div class="bubble-arti" style="font-size:0.76rem;">Pergi naik apa / bagaimana?</div>
+                </td>
+                <td style="cursor:pointer;" onclick="playWord('我是坐飞机去的。','Wǒ shì zuò fēijī qù de.')">
+                  <div class="bubble-pinyin" style="font-size:0.8rem; margin-top:0; color:#b45309;">Wǒ shì zuò fēijī qù de.</div>
+                  <div class="bubble-hanzi" style="font-size:1.02rem; font-weight:700;">我是坐飞机去的。</div>
+                  <div class="bubble-arti" style="font-size:0.76rem;">Saya pergi naik pesawat terbang.</div>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- ── SECTION 2: LATIHAN MENDENGARKAN TEKS 1 ── -->
+    <div>
+      <div class="section-title">🎧 Latihan Mendengarkan · 听力练习 (Teks 1)</div>
+      <div class="classroom-box" style="border-left: 5px solid var(--primary);">
+
+        <div class="classroom-header">
+          <div class="avatar" style="background: linear-gradient(135deg, #d97706, #b45309); color:#fff; font-size:1.05rem;">听</div>
+          <div class="classroom-intro">
+            <div class="classroom-badge">课文 1 Text 1 · 听力与理解</div>
+            <div class="classroom-desc">
+              📍 <strong>在机场，王一雪接到了白家月和安妮。</strong><br/>
+              <span class="opt-arti">(At the airport, Wang Yixue picked up Bai Jiayue and Annie / Di bandara, Wang Yixue menjemput Bai Jiayue dan Annie.)<br/></span>
+              🟥 <strong>听两遍对话，选择正确答案。</strong> Listen to the dialogue twice and choose the correct answer <span style="font-size:0.82rem; color:#b45309; font-weight:700;">🔊 1-1</span>:
+            </div>
+          </div>
+        </div>
+
+        <div class="classroom-list">
+          <!-- Soal 1 -->
+          <div class="classroom-item" style="border-left:4px solid var(--primary);">
+            <div class="item-title">
+              <span class="item-number">1</span>
+              <span>Pertanyaan Mendengarkan 1</span>
+            </div>
+            <div class="item-body">
+              <div style="cursor:pointer;" onclick="playWord('谁来接白家月了？','Shéi lái jiē Bái Jiāyuè le?')" title="Klik dengar pertanyaan 1">
+                <div class="bubble-pinyin" style="font-size:0.86rem; font-weight:600; color:#b45309; margin-top:0;">Shéi lái jiē Bái Jiāyuè le?</div>
+                <div class="bubble-hanzi" style="font-size:1.15rem; font-weight:700;">（1）谁来接白家月了？</div>
+              </div>
+              <div class="bubble-arti" style="font-size:0.82rem; margin-top:0.25rem;">
+                <strong>Arti:</strong> Siapa yang datang menjemput Bai Jiayue?
+              </div>
+
+              <div class="quiz-options" style="margin-top:0.65rem; font-size:0.86rem; display:flex; gap:0.6rem; flex-wrap:wrap;">
+                <span style="background:var(--bg); padding:0.4rem 0.8rem; border-radius:8px; border:1px solid var(--border); cursor:pointer;" onclick="playWord('王一飞','Wáng Yīfēi')">
+                  A. <span class="color-pair"><strong class="obj-hz">王一飞</strong> <span class="obj-py">Wáng Yīfēi</span></span>
+                </span>
+                <span style="background:#ecfdf5; padding:0.4rem 0.8rem; border-radius:8px; border:1.5px solid #059669; font-weight:700; color:#059669; cursor:pointer;" onclick="playWord('王一雪','Wáng Yīxuě')">
+                  B. <span class="color-pair"><strong class="obj-hz">王一雪</strong> <span class="obj-py">Wáng Yīxuě</span></span> ✓ <span class="opt-arti">(Jawaban Benar)</span>
+                </span>
+                <span style="background:var(--bg); padding:0.4rem 0.8rem; border-radius:8px; border:1px solid var(--border); cursor:pointer;" onclick="playWord('她的姐姐','tā de jiějie')">
+                  C. <span class="color-pair"><strong class="obj-hz">她的姐姐</strong> <span class="obj-py">tā de jiějie</span></span> <span class="opt-arti">= kakak perempuannya</span>
+                </span>
+              </div>
+              <div class="bubble-arti" style="font-size:0.79rem; color:#059669; margin-top:0.4rem; font-weight:600; border-top:none; padding-top:0;">
+                💡 <strong>Kunci &amp; Catatan:</strong> <strong>B. 王一雪</strong> (Wang Yixue adalah kakak perempuan/sepupu Guru Wang Yifei yang datang ke bandara menjemput Bai Jiayue dan Annie).
+              </div>
+            </div>
+          </div>
+
+          <!-- Soal 2 -->
+          <div class="classroom-item" style="border-left:4px solid var(--primary);">
+            <div class="item-title">
+              <span class="item-number">2</span>
+              <span>Pertanyaan Mendengarkan 2</span>
+            </div>
+            <div class="item-body">
+              <div style="cursor:pointer;" onclick="playWord('王一飞给谁打电话了？','Wáng Yīfēi gěi shéi dǎ diànhuà le?')" title="Klik dengar pertanyaan 2">
+                <div class="bubble-pinyin" style="font-size:0.86rem; font-weight:600; color:#b45309; margin-top:0;">Wáng Yīfēi gěi shéi dǎ diànhuà le?</div>
+                <div class="bubble-hanzi" style="font-size:1.15rem; font-weight:700;">（2）王一飞给谁打电话了？</div>
+              </div>
+              <div class="bubble-arti" style="font-size:0.82rem; margin-top:0.25rem;">
+                <strong>Arti:</strong> Wang Yifei menelepon siapa?
+              </div>
+
+              <div class="quiz-options" style="margin-top:0.65rem; font-size:0.86rem; display:flex; gap:0.6rem; flex-wrap:wrap;">
+                <span style="background:var(--bg); padding:0.4rem 0.8rem; border-radius:8px; border:1px solid var(--border); cursor:pointer;" onclick="playWord('安妮','Ānnī')">
+                  A. <span class="color-pair"><strong class="obj-hz">安妮</strong> <span class="obj-py">Ānnī</span></span>
+                </span>
+                <span style="background:var(--bg); padding:0.4rem 0.8rem; border-radius:8px; border:1px solid var(--border); cursor:pointer;" onclick="playWord('白家月','Bái Jiāyuè')">
+                  B. <span class="color-pair"><strong class="obj-hz">白家月</strong> <span class="obj-py">Bái Jiāyuè</span></span>
+                </span>
+                <span style="background:#ecfdf5; padding:0.4rem 0.8rem; border-radius:8px; border:1.5px solid #059669; font-weight:700; color:#059669; cursor:pointer;" onclick="playWord('王一雪','Wáng Yīxuě')">
+                  C. <span class="color-pair"><strong class="obj-hz">王一雪</strong> <span class="obj-py">Wáng Yīxuě</span></span> ✓ <span class="opt-arti">(Jawaban Benar)</span>
+                </span>
+              </div>
+              <div class="bubble-arti" style="font-size:0.79rem; color:#059669; margin-top:0.4rem; font-weight:600; border-top:none; padding-top:0;">
+                💡 <strong>Kunci &amp; Catatan:</strong> <strong>C. 王一雪</strong> (“一飞给我打电话了，让我来接你们。”).
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- ── SECTION 3: TEKS 1 (PENJEMPUTAN DI BANDARA) ── -->
+    <div>
+      <div class="section-title">💬 Teks 1 · 课文 1 (Penjemputan di Bandara)</div>
+
+      <div class="dialog-box">
+        <div class="dialog-header">
+          <div>
+            <div class="dialog-title">
+              <span>📍 在机场，王一雪接到了白家月和安妮。</span>
+            </div>
+            <div class="opt-arti" style="font-size:0.8rem; color:#64748b; margin-top:0.2rem;">
+              (At the airport, Wang Yixue picked up Bai Jiayue and Annie.)
+            </div>
+          </div>
+        </div>
+
+        <div style="text-align:center;">
+          <img src="images/bab16-text1.jpg" alt="Teks 1 Bab 16 - Penjemputan di Bandara" style="max-width:480px; width:100%; height:auto; border-radius:12px; border:1px solid var(--border); box-shadow:0 3px 10px rgba(0,0,0,0.06);" />
+        </div>
+
+        <div class="dialog-body">
+          <!-- Line 1 -->
+          <div class="dialog-line">
+            <div class="avatar av-bai">白</div>
+            <div class="bubble-wrap">
+              <div class="speaker-name">
+                <span class="speaker-hanzi">白家月</span>
+                <span class="speaker-pinyin">Bái Jiāyuè</span>
+              </div>
+              <div class="bubble" onclick="playWord('请问，您是王一飞老师的姐姐吗？','Qǐngwèn, nín shì Wáng Yīfēi lǎoshī de jiějie ma?')" title="Klik untuk memutar audio">
+                <div class="bubble-pinyin">Qǐngwèn, nín shì Wáng Yīfēi lǎoshī de jiějie ma?</div>
+                <div class="bubble-hanzi">请问，您是王一飞老师的姐姐吗？</div>
+                <div class="bubble-arti">Permisi, apakah Anda kakak perempuan Guru Wang Yifei?</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Line 2 -->
+          <div class="dialog-line reverse">
+            <div class="avatar av-xiaoxue">雪</div>
+            <div class="bubble-wrap">
+              <div class="speaker-name">
+                <span class="speaker-hanzi">王一雪</span>
+                <span class="speaker-pinyin">Wáng Yīxuě</span>
+              </div>
+              <div class="bubble" onclick="playWord('是的，你们就是她的学生吧？','Shì de, nǐmen jiù shì tā de xuésheng ba?')" title="Klik untuk memutar audio">
+                <div class="bubble-pinyin">Shì de, nǐmen jiù shì tā de xuésheng ba?</div>
+                <div class="bubble-hanzi">是的，你们就是她的学生吧？</div>
+                <div class="bubble-arti">Ya, kalian pasti murid-muridnya, bukan?</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Line 3 -->
+          <div class="dialog-line">
+            <div class="avatar av-bai">白</div>
+            <div class="bubble-wrap">
+              <div class="speaker-name">
+                <span class="speaker-hanzi">白家月</span>
+                <span class="speaker-pinyin">Bái Jiāyuè</span>
+              </div>
+              <div class="bubble" onclick="playWord('对。我是白家月，她是安妮。','Duì. Wǒ shì Bái Jiāyuè, tā shì Ānnī.')" title="Klik untuk memutar audio">
+                <div class="bubble-pinyin">Duì. Wǒ shì Bái Jiāyuè, tā shì Ānnī.</div>
+                <div class="bubble-hanzi">对。我是白家月，她是安妮。</div>
+                <div class="bubble-arti">Betul. Saya Bai Jiayue, dan dia Annie.</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Line 4 -->
+          <div class="dialog-line reverse">
+            <div class="avatar av-xiaoxue">雪</div>
+            <div class="bubble-wrap">
+              <div class="speaker-name">
+                <span class="speaker-hanzi">王一雪</span>
+                <span class="speaker-pinyin">Wáng Yīxuě</span>
+              </div>
+              <div class="bubble" onclick="playWord('你们好，我叫王一雪。一飞给我打电话了，让我来接你们。','Nǐmen hǎo, wǒ jiào Wáng Yīxuě. Yīfēi gěi wǒ dǎ diànhuà le, ràng wǒ lái jiē nǐmen.')" title="Klik untuk memutar audio">
+                <div class="bubble-pinyin">Nǐmen hǎo, wǒ jiào Wáng Yīxuě. Yīfēi gěi wǒ dǎ diànhuà le, ràng wǒ lái jiē nǐmen.</div>
+                <div class="bubble-hanzi">你们好，我叫王一雪。一飞给我打电话了，让我来接你们。</div>
+                <div class="bubble-arti">Halo kalian, nama saya Wang Yixue. Yifei sudah menelepon saya dan meminta saya datang menjemput kalian.</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Line 5 -->
+          <div class="dialog-line">
+            <div class="avatar av-bai-anni">月妮</div>
+            <div class="bubble-wrap">
+              <div class="speaker-name">
+                <span class="speaker-hanzi">白家月、安妮</span>
+                <span class="speaker-pinyin">Bái Jiāyuè, Ānnī</span>
+              </div>
+              <div class="bubble" onclick="playWord('谢谢您。','Xièxie nín.')" title="Klik untuk memutar audio">
+                <div class="bubble-pinyin">Xièxie nín.</div>
+                <div class="bubble-hanzi">谢谢您。</div>
+                <div class="bubble-arti">Terima kasih banyak.</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Line 6 -->
+          <div class="dialog-line reverse">
+            <div class="avatar av-xiaoxue">雪</div>
+            <div class="bubble-wrap">
+              <div class="speaker-name">
+                <span class="speaker-hanzi">王一雪</span>
+                <span class="speaker-pinyin">Wáng Yīxuě</span>
+              </div>
+              <div class="bubble" onclick="playWord('不客气。','Bú kèqi.')" title="Klik untuk memutar audio">
+                <div class="bubble-pinyin">Bú kèqi.</div>
+                <div class="bubble-hanzi">不客气。</div>
+                <div class="bubble-arti">Sama-sama.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Kosakata Baru Teks 1 (生词 1-2) -->
+        <div class="sub-breakdown">
+          <div class="sub-title">📖 Kosakata Baru Teks 1 · 生词 New Words 🔊 1-2 (Kata 1 – 4)</div>
+          <div class="breakdown-grid">
+            <div class="word-card" onclick="playWord('就','jiù')">
+              <div class="word-char">就</div>
+              <div class="word-pinyin">jiù</div>
+              <div class="word-arti">adv. tepat / persis / memang (exactly; precisely)</div>
+            </div>
+            <div class="word-card" onclick="playWord('给','gěi')">
+              <div class="word-char">给</div>
+              <div class="word-pinyin">gěi</div>
+              <div class="word-arti">prep. kepada / untuk (to; for)</div>
+            </div>
+            <div class="word-card" onclick="playWord('让','ràng')">
+              <div class="word-char">让</div>
+              <div class="word-pinyin">ràng</div>
+              <div class="word-arti">v. menyuruh / meminta / membiarkan (let; allow)</div>
+            </div>
+            <div class="word-card" onclick="playWord('接','jiē')">
+              <div class="word-char">接</div>
+              <div class="word-pinyin">jiē</div>
+              <div class="word-arti">v. menjemput / menyambut (meet; welcome; receive)</div>
+            </div>
+          </div>
+
+          <!-- Catatan Tambahan Kosakata Teks 1 (Kata 1 – 4) -->
+          <div style="border-top:1px dashed #e2e8f0; padding-top:0.85rem; margin-top:1rem;">
+            <div style="font-size:0.84rem; font-weight:700; color:var(--primary-dark); margin-bottom:0.65rem; display:flex; align-items:center; gap:0.4rem;">
+              <span>📝 Catatan Pola &amp; Contoh Penggunaan · 生词笔记 (Kata 1 – 4)</span>
+            </div>
+            <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(260px, 1fr)); gap:0.75rem;">
+              <!-- 1. 就 -->
+              <div style="background:#f8fafc; border-radius:10px; padding:0.75rem 0.9rem; border:1px solid var(--border); border-left:4px solid var(--primary); display:flex; flex-direction:column; gap:0.45rem;">
+                <div style="font-size:0.82rem; font-weight:700; color:var(--primary-dark);">
+                  ① <span class="color-pair"><strong class="obj-hz">就</strong> <span class="obj-py">jiù</span></span> · <span style="background:#fef3c7; color:#92400e; padding:0.1rem 0.45rem; border-radius:6px; font-size:0.75rem;">untuk penekanan</span>
+                </div>
+                <div style="background:#fff; border-radius:8px; padding:0.55rem 0.75rem; border:1px solid var(--border); cursor:pointer;" onclick="playWord('那儿就是学校。','Nàr jiùshì xuéxiào.')" title="Klik dengar: 那儿就是学校">
+                  <div class="bubble-pinyin" style="margin-top:0; font-size:0.82rem; font-weight:600; color:#b45309;">Nàr jiùshì xuéxiào.</div>
+                  <div class="bubble-hanzi" style="font-size:1.1rem; font-weight:700;">那儿就是学校。</div>
+                  <div class="bubble-arti" style="font-size:0.79rem; margin-top:0.25rem; padding-top:0.25rem;">→ Di sana ya sekolah.</div>
+                </div>
+              </div>
+
+              <!-- 2. 给 -->
+              <div style="background:#f8fafc; border-radius:10px; padding:0.75rem 0.9rem; border:1px solid var(--border); border-left:4px solid #16a34a; display:flex; flex-direction:column; gap:0.45rem;">
+                <div style="font-size:0.82rem; font-weight:700; color:#15803d;">
+                  ② <span class="color-pair"><strong class="obj-hz">给</strong> <span class="obj-py">gěi</span></span> · <span style="background:#dcfce7; color:#166534; padding:0.1rem 0.45rem; border-radius:6px; font-size:0.75rem;">给 + 谁 + 做什么 (gěi siapa ngapain)</span>
+                </div>
+                <div style="background:#fff; border-radius:8px; padding:0.55rem 0.75rem; border:1px solid var(--border); cursor:pointer;" onclick="playWord('给妈妈打电话。','Gěi māma dǎ diànhuà.')" title="Klik dengar: 给妈妈打电话">
+                  <div class="bubble-pinyin" style="margin-top:0; font-size:0.82rem; font-weight:600; color:#15803d;">Gěi māma dǎ diànhuà.</div>
+                  <div class="bubble-hanzi" style="font-size:1.1rem; font-weight:700;">给妈妈打电话。</div>
+                  <div class="bubble-arti" style="font-size:0.79rem; margin-top:0.25rem; padding-top:0.25rem;">→ Telepon ke mama.</div>
+                </div>
+              </div>
+
+              <!-- 3. 让 -->
+              <div style="background:#f8fafc; border-radius:10px; padding:0.75rem 0.9rem; border:1px solid var(--border); border-left:4px solid #2563eb; display:flex; flex-direction:column; gap:0.45rem;">
+                <div style="font-size:0.82rem; font-weight:700; color:#1d4ed8;">
+                  ③ <span class="color-pair"><strong class="obj-hz">让</strong> <span class="obj-py">ràng</span></span> · <span style="background:#dbeafe; color:#1e40af; padding:0.1rem 0.45rem; border-radius:6px; font-size:0.75rem;">menyuruh, biarkan</span>
+                </div>
+                <div style="background:#fff; border-radius:8px; padding:0.55rem 0.75rem; border:1px solid var(--border); cursor:pointer;" onclick="playWord('妈妈让我学习。','Māma ràng wǒ xuéxí.')" title="Klik dengar: 妈妈让我学习">
+                  <div class="bubble-pinyin" style="margin-top:0; font-size:0.82rem; font-weight:600; color:#1d4ed8;">Māma ràng wǒ xuéxí.</div>
+                  <div class="bubble-hanzi" style="font-size:1.1rem; font-weight:700;">妈妈让我学习。</div>
+                  <div class="bubble-arti" style="font-size:0.79rem; margin-top:0.25rem; padding-top:0.25rem;">→ Mama menyuruh aku belajar.</div>
+                </div>
+                <div style="background:#fff; border-radius:8px; padding:0.55rem 0.75rem; border:1px solid var(--border); cursor:pointer;" onclick="playWord('让我想想。','Ràng wǒ xiǎngxiang.')" title="Klik dengar: 让我想想">
+                  <div class="bubble-pinyin" style="margin-top:0; font-size:0.82rem; font-weight:600; color:#1d4ed8;">Ràng wǒ xiǎngxiang.</div>
+                  <div class="bubble-hanzi" style="font-size:1.1rem; font-weight:700;">让我想想。</div>
+                  <div class="bubble-arti" style="font-size:0.79rem; margin-top:0.25rem; padding-top:0.25rem;">→ Biarkan aku berpikir.</div>
+                </div>
+              </div>
+
+              <!-- 4. 接 -->
+              <div style="background:#f8fafc; border-radius:10px; padding:0.75rem 0.9rem; border:1px solid var(--border); border-left:4px solid #7c3aed; display:flex; flex-direction:column; gap:0.45rem;">
+                <div style="font-size:0.82rem; font-weight:700; color:#6d28d9;">
+                  ④ <span class="color-pair"><strong class="obj-hz">接</strong> <span class="obj-py">jiē</span></span> · <span style="background:#ede9fe; color:#5b21b6; padding:0.1rem 0.45rem; border-radius:6px; font-size:0.75rem;">jemput / angkat (tlp)</span>
+                </div>
+                <div style="background:#fff; border-radius:8px; padding:0.55rem 0.75rem; border:1px solid var(--border); cursor:pointer;" onclick="playWord('我要去学校接孩子。','Wǒ yào qù xuéxiào jiē háizi.')" title="Klik dengar: 我要去学校接孩子">
+                  <div class="bubble-pinyin" style="margin-top:0; font-size:0.82rem; font-weight:600; color:#6d28d9;">Wǒ yào qù xuéxiào jiē háizi.</div>
+                  <div class="bubble-hanzi" style="font-size:1.1rem; font-weight:700;">我要去学校接孩子。</div>
+                  <div class="bubble-arti" style="font-size:0.79rem; margin-top:0.25rem; padding-top:0.25rem;">→ <strong>Jemput:</strong> Aku mau ke sekolah jemput anak.</div>
+                </div>
+                <div style="background:#fff; border-radius:8px; padding:0.55rem 0.75rem; border:1px solid var(--border); cursor:pointer;" onclick="playWord('接电话','jiē diànhuà')" title="Klik dengar: 接电话">
+                  <div class="bubble-pinyin" style="margin-top:0; font-size:0.82rem; font-weight:600; color:#6d28d9;">jiē diànhuà</div>
+                  <div class="bubble-hanzi" style="font-size:1.1rem; font-weight:700;">接电话</div>
+                  <div class="bubble-arti" style="font-size:0.79rem; margin-top:0.25rem; padding-top:0.25rem;">→ <strong>Angkat (tlp):</strong> Angkat telepon.</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ── SECTION 4: PEMAHAMAN TEKS 1 ── -->
+    <div>
+      <div class="section-title">📝 Pemahaman Teks 1 · 分角色朗读与回答问题</div>
+      <div class="classroom-box" style="border-left: 5px solid var(--gold);">
+        <div class="classroom-header">
+          <div class="avatar av-xiaoyu">语</div>
+          <div class="classroom-intro">
+            <div class="classroom-badge">课文 1 · 朗读与回答</div>
+            <div class="classroom-desc">
+              🟥 <strong>分角色朗读对话，读后回答问题。</strong> Role-play the dialogue and then answer the questions (Bermain peranlah membaca dialog di atas lalu jawab pertanyaan berikut):
+            </div>
+          </div>
+        </div>
+
+        <div class="classroom-list">
+          <div class="classroom-item" style="border-left:4px solid var(--primary);">
+            <div class="item-title">
+              <span class="item-number">1</span>
+              <span>Pertanyaan Pemahaman 1</span>
+            </div>
+            <div class="item-body">
+              <div style="cursor:pointer;" onclick="playWord('来北京前，白家月认识王一雪吗？','Lái Běijīng qián, Bái Jiāyuè rènshi Wáng Yīxuě ma?')">
+                <div class="bubble-pinyin" style="font-size:0.86rem; font-weight:600; color:#b45309; margin-top:0;">Lái Běijīng qián, Bái Jiāyuè rènshi Wáng Yīxuě ma?</div>
+                <div class="bubble-hanzi" style="font-size:1.15rem; font-weight:700;">（1）来北京前，白家月认识王一雪吗？</div>
+              </div>
+              <div class="bubble-arti" style="font-size:0.82rem; margin-top:0.25rem;">
+                <strong>Arti Pertanyaan:</strong> Sebelum datang ke Beijing, apakah Bai Jiayue mengenal Wang Yixue?
+              </div>
+
+              <div style="background:#fffbeb; border:1px solid #fde68a; border-radius:10px; padding:0.75rem 1rem; margin-top:0.6rem; cursor:pointer;" onclick="playWord('不认识。','Bú rènshi.')">
+                <div style="font-size:0.82rem; font-weight:700; color:#92400e; margin-bottom:0.25rem;">✅ Jawaban yang Tepat:</div>
+                <div class="bubble-pinyin" style="font-size:0.84rem; font-weight:600; color:#b45309; margin-top:0;">Bú rènshi.</div>
+                <div class="bubble-hanzi" style="font-size:1.08rem; font-weight:700;">👉 不认识。</div>
+                <div class="bubble-arti" style="font-size:0.82rem; margin-top:0.25rem;">
+                  <strong>Arti:</strong> Tidak kenal. (Dia bahkan bertanya “请问，您是王一飞老师的姐姐吗？”).
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="classroom-item" style="border-left:4px solid var(--primary);">
+            <div class="item-title">
+              <span class="item-number">2</span>
+              <span>Pertanyaan Pemahaman 2</span>
+            </div>
+            <div class="item-body">
+              <div style="cursor:pointer;" onclick="playWord('王一雪在做什么？','Wáng Yīxuě zài zuò shénme?')">
+                <div class="bubble-pinyin" style="font-size:0.86rem; font-weight:600; color:#b45309; margin-top:0;">Wáng Yīxuě zài zuò shénme?</div>
+                <div class="bubble-hanzi" style="font-size:1.15rem; font-weight:700;">（2）王一雪在做什么？</div>
+              </div>
+              <div class="bubble-arti" style="font-size:0.82rem; margin-top:0.25rem;">
+                <strong>Arti Pertanyaan:</strong> Apa yang sedang dilakukan Wang Yixue?
+              </div>
+
+              <div style="background:#fffbeb; border:1px solid #fde68a; border-radius:10px; padding:0.75rem 1rem; margin-top:0.6rem; cursor:pointer;" onclick="playWord('她在机场接白家月和安妮。','Tā zài jīchǎng jiē Bái Jiāyuè hé Ānnī.')">
+                <div style="font-size:0.82rem; font-weight:700; color:#92400e; margin-bottom:0.25rem;">✅ Jawaban yang Tepat:</div>
+                <div class="bubble-pinyin" style="font-size:0.84rem; font-weight:600; color:#b45309; margin-top:0;">Tā zài jīchǎng jiē Bái Jiāyuè hé Ānnī.</div>
+                <div class="bubble-hanzi" style="font-size:1.08rem; font-weight:700;">👉 她在机场接白家月和安妮。</div>
+                <div class="bubble-arti" style="font-size:0.82rem; margin-top:0.25rem;">
+                  <strong>Arti:</strong> Dia sedang menjemput Bai Jiayue dan Annie di bandara.
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- ── SECTION 5: XIAOYU'S CLASSROOM 1 (语气助词 “吧” (2)) ── -->
+    <div>
+      <div class="section-title">🎓 Xiaoyu's Classroom · 小语讲堂 (Tata Bahasa 1)</div>
+      <div class="classroom-box" style="border-left: 5px solid var(--gold);">
+        <div class="classroom-header">
+          <div class="avatar av-xiaoyu">语</div>
+          <div class="classroom-intro">
+            <div class="classroom-badge">小语讲堂 1 · Partikel Modal “吧” (2)</div>
+            <div class="classroom-desc">Menyatakan dugaan atau perkiraan di akhir kalimat tanya (<span class="color-pair"><strong class="obj-hz">语气助词 “吧”</strong> <span class="obj-py">yǔqì zhùcí ba</span></span>).</div>
+          </div>
+        </div>
+
+        <div style="text-align:center;">
+          <img src="images/bab16-classroom1.png" alt="Xiaoyu's Classroom 1 - Partikel Modal ba" style="max-width:540px; width:100%; height:auto; border-radius:10px; border:1px solid #fde68a; box-shadow:0 3px 10px rgba(0,0,0,0.05);" />
+        </div>
+
+        <div class="classroom-list">
+          <div class="classroom-item" style="border-left: 4px solid var(--primary);">
+            <div class="item-title">
+              <span class="item-number">1</span>
+              <span>语气助词 “吧” (2) · Modal Particle “吧” (2)</span>
+            </div>
+            <div class="item-body">
+              <div style="background:#fff; border-radius:10px; padding:0.9rem 1rem; border:1px solid var(--border); display:flex; flex-direction:column; gap:0.8rem;">
+                <div style="font-size:0.87rem; color:#334155; line-height:1.6;">
+                  <strong>Kaidah Tata Bahasa:</strong><br/>
+                  语气助词“吧”用在疑问句末尾，表达<strong>揣测、估计</strong>的语气。<br/>
+                  (Partikel modal <strong>“吧” (ba)</strong> digunakan di akhir kalimat tanya untuk mengungkapkan nada <strong>dugaan, perkiraan, atau konfirmasi</strong> — mirip arti <em>“… ya? / …, bukan?”</em> dalam bahasa Indonesia.)
+                </div>
+
+                <!-- Contoh Kalimat 例如 -->
+                <div style="border-top:1px dashed #e2e8f0; padding-top:0.65rem;">
+                  <div style="font-size:0.84rem; font-weight:700; color:#b45309; margin-bottom:0.5rem;">🟥 例如 · Contoh Kalimat:</div>
+                  <div style="display:flex; flex-direction:column; gap:0.55rem;">
+                    <div style="background:#f8fafc; border-radius:8px; padding:0.6rem 0.85rem; border:1px solid var(--border); cursor:pointer;" onclick="playWord('你们就是她的学生吧？','Nǐmen jiù shì tā de xuésheng ba?')">
+                      <div class="bubble-pinyin" style="margin-top:0; font-size:0.84rem; font-weight:600; color:#b45309;">Nǐmen jiù shì tā de xuésheng ba?</div>
+                      <div class="bubble-hanzi" style="font-size:1.12rem; font-weight:700;">（1）你们就是她的学生吧？</div>
+                      <div class="bubble-arti" style="font-size:0.8rem;">→ <strong>Arti:</strong> Kalian pasti murid-muridnya, bukan?</div>
+                    </div>
+                    <div style="background:#f8fafc; border-radius:8px; padding:0.6rem 0.85rem; border:1px solid var(--border); cursor:pointer;" onclick="playWord('她唱歌很好听吧？','Tā chànggē hěn hǎotīng ba?')">
+                      <div class="bubble-pinyin" style="margin-top:0; font-size:0.84rem; font-weight:600; color:#b45309;">Tā chànggē hěn hǎotīng ba?</div>
+                      <div class="bubble-hanzi" style="font-size:1.12rem; font-weight:700;">（2）她唱歌很好听吧？</div>
+                      <div class="bubble-arti" style="font-size:0.8rem;">→ <strong>Arti:</strong> Suara nyanyiannya sangat merdu, bukan?</div>
+                    </div>
+                    <div style="background:#f8fafc; border-radius:8px; padding:0.6rem 0.85rem; border:1px solid var(--border); cursor:pointer;" onclick="playWord('陈天中是泰国人吧？','Chén Tiānzhōng shì Tàiguórén ba?')">
+                      <div class="bubble-pinyin" style="margin-top:0; font-size:0.84rem; font-weight:600; color:#b45309;">Chén Tiānzhōng shì Tàiguórén ba?</div>
+                      <div class="bubble-hanzi" style="font-size:1.12rem; font-weight:700;">（3）陈天中是泰国人吧？</div>
+                      <div class="bubble-arti" style="font-size:0.8rem;">→ <strong>Arti:</strong> Chen Tianzhong orang Thailand, bukan?</div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- 完成对话 Complete the dialogues (Kalimat Utuh Tanpa Garis Kosong) -->
+                <div style="border-top:1px dashed #e2e8f0; padding-top:0.65rem;">
+                  <div style="font-size:0.84rem; font-weight:700; color:#92400e; margin-bottom:0.5rem;">🟥 完成对话 · Latihan Dialog Lengkap (Pola “吧”):</div>
+                  <div style="display:flex; flex-direction:column; gap:0.6rem;">
+                    <div style="background:#fffbeb; border-radius:8px; padding:0.7rem 0.9rem; border:1px solid #fde68a; cursor:pointer;" onclick="playWord('这是你的手机吧？对，是我的手机，谢谢你！','Zhè shì nǐ de shǒujī ba? Duì, shì wǒ de shǒujī, xièxie nǐ!')">
+                      <div class="bubble-pinyin" style="margin-top:0; font-size:0.83rem; font-weight:600; color:#b45309;">A: Zhè shì nǐ de shǒujī ba? / B: Duì, shì wǒ de shǒujī, xièxie nǐ!</div>
+                      <div class="bubble-hanzi" style="font-size:1.1rem; font-weight:700;">（1）A: 这是<u>你的手机吧</u>？ B: 对，是我的手机，谢谢你！</div>
+                      <div class="bubble-arti" style="font-size:0.8rem;">→ <strong>Arti:</strong> A: Ini HP-mu, kan? / B: Benar, ini adalah HP-ku, makasih!</div>
+                    </div>
+                    <div style="background:#fffbeb; border-radius:8px; padding:0.7rem 0.9rem; border:1px solid #fde68a; cursor:pointer;" onclick="playWord('你是王一雪吧？认识你很高兴。是。认识你，我也很高兴。','Nǐ shì Wáng Yīxuě ba? Rènshi nǐ hěn gāoxìng. Shì. Rènshi nǐ, wǒ yě hěn gāoxìng.')">
+                      <div class="bubble-pinyin" style="margin-top:0; font-size:0.83rem; font-weight:600; color:#b45309;">A: Nǐ shì Wáng Yīxuě ba? Rènshi nǐ hěn gāoxìng. / B: Shì. Rènshi nǐ, wǒ yě hěn gāoxìng.</div>
+                      <div class="bubble-hanzi" style="font-size:1.1rem; font-weight:700;">（2）A: 你<u>是王一雪吧</u>？认识你很高兴。 B: 是。认识你，我也很高兴。</div>
+                      <div class="bubble-arti" style="font-size:0.8rem;">→ <strong>Arti:</strong> A: Kamu Wang Yixue, kan? Senang berkenalan dengan kamu. / B: Iya. Kenal sama kamu, aku juga sangat senang.</div>
+                    </div>
+                    <div style="background:#fffbeb; border-radius:8px; padding:0.7rem 0.9rem; border:1px solid #fde68a; cursor:pointer;" onclick="playWord('很晚了，老师睡觉了吧？那我们明天再去学校找她。','Hěn wǎn le, lǎoshī shuìjiào le ba? Nà wǒmen míngtiān zài qù xuéxiào zhǎo tā.')">
+                      <div class="bubble-pinyin" style="margin-top:0; font-size:0.83rem; font-weight:600; color:#b45309;">A: Hěn wǎn le, lǎoshī shuìjiào le ba? / B: Nà wǒmen míngtiān zài qù xuéxiào zhǎo tā.</div>
+                      <div class="bubble-hanzi" style="font-size:1.1rem; font-weight:700;">（3）A: 很晚了，老师<u>睡觉了吧</u>？ B: 那我们明天再去学校找她。</div>
+                      <div class="bubble-arti" style="font-size:0.8rem;">→ <strong>Arti:</strong> A: Sudah sangat malam, guru sudah tidur, kan? / B: Kalau begitu kami besok baru pergi lagi cari dia ke sekolah.</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- ── SECTION 6: LATIHAN MENDENGARKAN TEKS 2 ── -->
+    <div>
+      <div class="section-title">🎧 Latihan Mendengarkan · 听力练习 (Teks 2)</div>
+      <div class="classroom-box" style="border-left: 5px solid var(--primary);">
+
+        <div class="classroom-header">
+          <div class="avatar" style="background: linear-gradient(135deg, #d97706, #b45309); color:#fff; font-size:1.05rem;">听</div>
+          <div class="classroom-intro">
+            <div class="classroom-badge">课文 2 Text 2 · 听力与理解</div>
+            <div class="classroom-desc">
+              📍 <strong>在王一雪的车里，白家月、安妮和王一雪在聊天儿。</strong><br/>
+              <span class="opt-arti">(In Wang Yixue's car, Bai Jiayue, Annie, and Wang Yixue were chatting / Di dalam mobil Wang Yixue, mereka sedang mengobrol.)<br/></span>
+              🟥 <strong>听两遍对话，选择正确答案。</strong> Listen to the dialogue twice and choose the correct answer <span style="font-size:0.82rem; color:#b45309; font-weight:700;">🔊 1-3</span>:
+            </div>
+          </div>
+        </div>
+
+        <div class="classroom-list">
+          <div class="classroom-item" style="border-left:4px solid var(--primary);">
+            <div class="item-title">
+              <span class="item-number">1</span>
+              <span>Pertanyaan Mendengarkan 1</span>
+            </div>
+            <div class="item-body">
+              <div style="cursor:pointer;" onclick="playWord('白家月是第几次来北京？','Bái Jiāyuè shì dì-jǐ cì lái Běijīng?')">
+                <div class="bubble-pinyin" style="font-size:0.86rem; font-weight:600; color:#b45309; margin-top:0;">Bái Jiāyuè shì dì-jǐ cì lái Běijīng?</div>
+                <div class="bubble-hanzi" style="font-size:1.15rem; font-weight:700;">（1）白家月是第几次来北京？</div>
+              </div>
+              <div class="bubble-arti" style="font-size:0.82rem; margin-top:0.25rem;">
+                <strong>Arti:</strong> Kali keberapa Bai Jiayue datang ke Beijing?
+              </div>
+
+              <div class="quiz-options" style="margin-top:0.65rem; font-size:0.86rem; display:flex; gap:0.6rem; flex-wrap:wrap;">
+                <span style="background:#ecfdf5; padding:0.4rem 0.8rem; border-radius:8px; border:1.5px solid #059669; font-weight:700; color:#059669; cursor:pointer;" onclick="playWord('第一次','dì-yī cì')">
+                  A. <span class="color-pair"><strong class="obj-hz">第一次</strong> <span class="obj-py">dì-yī cì</span></span> ✓ <span class="opt-arti">(Pertama kali · Jawaban Benar)</span>
+                </span>
+                <span style="background:var(--bg); padding:0.4rem 0.8rem; border-radius:8px; border:1px solid var(--border); cursor:pointer;" onclick="playWord('第四次','dì-sì cì')">
+                  B. <span class="color-pair"><strong class="obj-hz">第四次</strong> <span class="obj-py">dì-sì cì</span></span> <span class="opt-arti">= keempat kali</span>
+                </span>
+                <span style="background:var(--bg); padding:0.4rem 0.8rem; border-radius:8px; border:1px solid var(--border); cursor:pointer;" onclick="playWord('第七次','dì-qī cì')">
+                  C. <span class="color-pair"><strong class="obj-hz">第七次</strong> <span class="obj-py">dì-qī cì</span></span> <span class="opt-arti">= ketujuh kali</span>
+                </span>
+              </div>
+              <div class="bubble-arti" style="font-size:0.79rem; color:#059669; margin-top:0.4rem; font-weight:600; border-top:none; padding-top:0;">
+                💡 <strong>Kunci &amp; Catatan:</strong> <strong>A. 第一次</strong> (“是的，我们都是第一次来。”).
+              </div>
+            </div>
+          </div>
+
+          <div class="classroom-item" style="border-left:4px solid var(--primary);">
+            <div class="item-title">
+              <span class="item-number">2</span>
+              <span>Pertanyaan Mendengarkan 2</span>
+            </div>
+            <div class="item-body">
+              <div style="cursor:pointer;" onclick="playWord('白家月和安妮是来北京做什么的？','Bái Jiāyuè hé Ānnī shì lái Běijīng zuò shénme de?')">
+                <div class="bubble-pinyin" style="font-size:0.86rem; font-weight:600; color:#b45309; margin-top:0;">Bái Jiāyuè hé Ānnī shì lái Běijīng zuò shénme de?</div>
+                <div class="bubble-hanzi" style="font-size:1.15rem; font-weight:700;">（2）白家月和安妮是来北京做什么的？</div>
+              </div>
+              <div class="bubble-arti" style="font-size:0.82rem; margin-top:0.25rem;">
+                <strong>Arti:</strong> Bai Jiayue dan Annie datang ke Beijing untuk melakukan apa?
+              </div>
+
+              <div class="quiz-options" style="margin-top:0.65rem; font-size:0.86rem; display:flex; gap:0.6rem; flex-wrap:wrap;">
+                <span style="background:#ecfdf5; padding:0.4rem 0.8rem; border-radius:8px; border:1.5px solid #059669; font-weight:700; color:#059669; cursor:pointer;" onclick="playWord('旅游','lǚyóu')">
+                  A. <span class="color-pair"><strong class="obj-hz">旅游</strong> <span class="obj-py">lǚ yóu</span></span> ✓ <span class="opt-arti">(Berwisata · Jawaban Benar)</span>
+                </span>
+                <span style="background:var(--bg); padding:0.4rem 0.8rem; border-radius:8px; border:1px solid var(--border); cursor:pointer;" onclick="playWord('学中文','xué Zhōngwén')">
+                  B. <span class="color-pair"><strong class="obj-hz">学中文</strong> <span class="obj-py">xué Zhōng wén</span></span> <span class="opt-arti">= belajar bahasa Mandarin</span>
+                </span>
+                <span style="background:var(--bg); padding:0.4rem 0.8rem; border-radius:8px; border:1px solid var(--border); cursor:pointer;" onclick="playWord('找王一雪','zhǎo Wáng Yīxuě')">
+                  C. <span class="color-pair"><strong class="obj-hz">找王一雪</strong> <span class="obj-py">zhǎo Wáng Yī xuě</span></span> <span class="opt-arti">= mencari Wang Yixue</span>
+                </span>
+              </div>
+              <div class="bubble-arti" style="font-size:0.79rem; color:#059669; margin-top:0.4rem; font-weight:600; border-top:none; padding-top:0;">
+                💡 <strong>Kunci &amp; Catatan:</strong> <strong>A. 旅游</strong> (“不是，我们是来旅游的。”).
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- ── SECTION 7: TEKS 2 (MENGOBROL DI MOBIL) ── -->
+    <div>
+      <div class="section-title">💬 Teks 2 · 课文 2 (Mengobrol di Mobil Wang Yixue)</div>
+
+      <div class="dialog-box">
+        <div class="dialog-header">
+          <div>
+            <div class="dialog-title">
+              <span>📍 在王一雪的车里，白家月、安妮和王一雪在聊天儿。</span>
+            </div>
+            <div class="opt-arti" style="font-size:0.8rem; color:#64748b; margin-top:0.2rem;">
+              (In Wang Yixue's car, Bai Jiayue, Annie, and Wang Yixue were chatting.)
+            </div>
+          </div>
+        </div>
+
+        <div style="text-align:center;">
+          <img src="images/bab16-text2.png" alt="Teks 2 Bab 16 - Mengobrol di Mobil" style="max-width:480px; width:100%; height:auto; border-radius:12px; border:1px solid var(--border); box-shadow:0 3px 10px rgba(0,0,0,0.06);" />
+        </div>
+
+        <div class="dialog-body">
+          <div class="dialog-line reverse">
+            <div class="avatar av-xiaoxue">雪</div>
+            <div class="bubble-wrap">
+              <div class="speaker-name">
+                <span class="speaker-hanzi">王一雪</span>
+                <span class="speaker-pinyin">Wáng Yīxuě</span>
+              </div>
+              <div class="bubble" onclick="playWord('你们是第一次来北京吗？','Nǐmen shì dì-yī cì lái Běijīng ma?')">
+                <div class="bubble-pinyin">Nǐmen shì dì-yī cì lái Běijīng ma?</div>
+                <div class="bubble-hanzi">你们是第一次来北京吗？</div>
+                <div class="bubble-arti">Apakah ini pertama kalinya kalian datang ke Beijing?</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="dialog-line">
+            <div class="avatar av-bai">白</div>
+            <div class="bubble-wrap">
+              <div class="speaker-name">
+                <span class="speaker-hanzi">白家月</span>
+                <span class="speaker-pinyin">Bái Jiāyuè</span>
+              </div>
+              <div class="bubble" onclick="playWord('是的，我们都是第一次来。','Shì de, wǒmen dōu shì dì-yī cì lái.')">
+                <div class="bubble-pinyin">Shì de, wǒmen dōu shì dì-yī cì lái.</div>
+                <div class="bubble-hanzi">是的，我们都是第一次来。</div>
+                <div class="bubble-arti">Benar, kita semua pertama kali datang.</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="dialog-line reverse">
+            <div class="avatar av-xiaoxue">雪</div>
+            <div class="bubble-wrap">
+              <div class="speaker-name">
+                <span class="speaker-hanzi">王一雪</span>
+                <span class="speaker-pinyin">Wáng Yīxuě</span>
+              </div>
+              <div class="bubble" onclick="playWord('你们是来学中文的吗？','Nǐmen shì lái xué Zhōngwén de ma?')">
+                <div class="bubble-pinyin">Nǐmen shì lái xué Zhōngwén de ma?</div>
+                <div class="bubble-hanzi">你们是来学中文的吗？</div>
+                <div class="bubble-arti">Apakah kalian datang untuk belajar bahasa Mandarin?</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="dialog-line">
+            <div class="avatar av-anni">安</div>
+            <div class="bubble-wrap">
+              <div class="speaker-name">
+                <span class="speaker-hanzi">安妮</span>
+                <span class="speaker-pinyin">Ānnī</span>
+              </div>
+              <div class="bubble" onclick="playWord('不是，我们是来旅游的。','Bú shì, wǒmen shì lái lǚyóu de.')">
+                <div class="bubble-pinyin">Bú shì, wǒmen shì lái lǚyóu de.</div>
+                <div class="bubble-hanzi">不是，我们是来旅游的。</div>
+                <div class="bubble-arti">Bukan, kami datang untuk berwisata.</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="dialog-line reverse">
+            <div class="avatar av-xiaoxue">雪</div>
+            <div class="bubble-wrap">
+              <div class="speaker-name">
+                <span class="speaker-hanzi">王一雪</span>
+                <span class="speaker-pinyin">Wáng Yīxuě</span>
+              </div>
+              <div class="bubble" onclick="playWord('我这几天都不忙，你们有事就找我。','Wǒ zhè jǐ tiān dōu bù máng, nǐmen yǒu shì jiù zhǎo wǒ.')">
+                <div class="bubble-pinyin">Wǒ zhè jǐ tiān dōu bù máng, nǐmen yǒu shì jiù zhǎo wǒ.</div>
+                <div class="bubble-hanzi">我这几天都不忙，你们有事就找我。</div>
+                <div class="bubble-arti">Saya beberapa hari ini tidak sibuk, kalau ada urusan/perlu apa-apa hubungi saja saya.</div>
+              </div>
+              <div style="background:#fffbeb; border:1px solid #fde68a; border-left:4px solid var(--primary); border-radius:12px; padding:0.65rem 0.9rem; margin-top:0.2rem; display:flex; flex-direction:column; gap:0.45rem;">
+                <div style="font-size:0.78rem; color:#78350f; line-height:1.45;">
+                  📝 <strong>Catatan Kalimat:</strong> <span class="color-pair"><strong class="obj-hz">这几天</strong> <span class="obj-py">zhè jǐ tiān</span></span> = beberapa hari ini · <span class="color-pair"><strong class="obj-hz">都</strong> <span class="obj-py">dōu</span></span> = semua/seluruhnya.<br/>
+                  <span style="color:#92400e;">Makna harfiah: <em>“Aku beberapa hari ini tidak sibuk, kalian ada masalah / urusan cari aku.”</em></span>
+                </div>
+                <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(135px, 1fr)); gap:0.45rem;">
+                  <div style="background:#fff; border:1px solid #fde68a; border-radius:8px; padding:0.45rem 0.7rem; cursor:pointer;" onclick="playWord('每','měi')" title="Klik dengar: 每">
+                    <div class="bubble-pinyin" style="margin-top:0; font-size:0.78rem; font-weight:600; color:#b45309;">měi</div>
+                    <div class="bubble-hanzi" style="font-size:1.05rem; font-weight:700;">每</div>
+                    <div class="bubble-arti" style="font-size:0.76rem; margin-top:0.2rem; padding-top:0.2rem;">→ setiap</div>
+                  </div>
+                  <div style="background:#fff; border:1px solid #fde68a; border-radius:8px; padding:0.45rem 0.7rem; cursor:pointer;" onclick="playWord('每天','měitiān')" title="Klik dengar: 每天">
+                    <div class="bubble-pinyin" style="margin-top:0; font-size:0.78rem; font-weight:600; color:#b45309;">měitiān</div>
+                    <div class="bubble-hanzi" style="font-size:1.05rem; font-weight:700;">每天</div>
+                    <div class="bubble-arti" style="font-size:0.76rem; margin-top:0.2rem; padding-top:0.2rem;">→ setiap hari (tiap hari)</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="dialog-line">
+            <div class="avatar av-bai">白</div>
+            <div class="bubble-wrap">
+              <div class="speaker-name">
+                <span class="speaker-hanzi">白家月</span>
+                <span class="speaker-pinyin">Bái Jiāyuè</span>
+              </div>
+              <div class="bubble" onclick="playWord('好的，谢谢您。','Hǎo de, xièxie nín.')">
+                <div class="bubble-pinyin">Hǎo de, xièxie nín.</div>
+                <div class="bubble-hanzi">好的，谢谢您。</div>
+                <div class="bubble-arti">Baik, terima kasih banyak.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Kosakata Baru Teks 2 (生词 1-4) -->
+        <div class="sub-breakdown">
+          <div class="sub-title">📖 Kosakata Baru Teks 2 · 生词 New Words 🔊 1-4 (Kata 5 – 6)</div>
+          <div class="breakdown-grid">
+            <div class="word-card" onclick="playWord('次','cì')">
+              <div class="word-char">次</div>
+              <div class="word-pinyin">cì</div>
+              <div class="word-arti">m. kali / frekuensi (time; occurrence)</div>
+            </div>
+            <div class="word-card" onclick="playWord('旅游','lǚyóu')">
+              <div class="word-char">旅游</div>
+              <div class="word-pinyin">lǚ yóu</div>
+              <div class="word-arti">v. berwisata / bepergian (travel; make a tour)</div>
+            </div>
+          </div>
+
+          <!-- Catatan Tambahan Kosakata Teks 2 (Kata 5 – 6) -->
+          <div style="border-top:1px dashed #e2e8f0; padding-top:0.85rem; margin-top:1rem;">
+            <div style="font-size:0.84rem; font-weight:700; color:var(--primary-dark); margin-bottom:0.65rem; display:flex; align-items:center; gap:0.4rem;">
+              <span>📝 Catatan Pola, Pelafalan &amp; Kosakata Tambahan · 生词笔记 (Kata 5 – 6)</span>
+            </div>
+            <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(260px, 1fr)); gap:0.75rem;">
+              <!-- 5. 次 -->
+              <div style="background:#f8fafc; border-radius:10px; padding:0.75rem 0.9rem; border:1px solid var(--border); border-left:4px solid var(--primary); display:flex; flex-direction:column; gap:0.45rem;">
+                <div style="font-size:0.82rem; font-weight:700; color:var(--primary-dark);">
+                  ⑤ <span class="color-pair"><strong class="obj-hz">次</strong> <span class="obj-py">cì</span></span> · <span style="background:#fef3c7; color:#92400e; padding:0.1rem 0.45rem; border-radius:6px; font-size:0.75rem;">angka + 次 = ... kali</span>
+                </div>
+                <div style="display:grid; grid-template-columns:1fr 1fr; gap:0.45rem;">
+                  <div style="background:#fff; border-radius:8px; padding:0.55rem 0.75rem; border:1px solid var(--border); cursor:pointer;" onclick="playWord('两次','liǎngcì')" title="Klik dengar: 两次">
+                    <div class="bubble-pinyin" style="margin-top:0; font-size:0.82rem; font-weight:600; color:#b45309;">liǎngcì</div>
+                    <div class="bubble-hanzi" style="font-size:1.1rem; font-weight:700;">两次</div>
+                    <div class="bubble-arti" style="font-size:0.79rem; margin-top:0.25rem; padding-top:0.25rem;">→ Dua kali (2x).</div>
+                  </div>
+                  <div style="background:#fff; border-radius:8px; padding:0.55rem 0.75rem; border:1px solid var(--border); cursor:pointer;" onclick="playWord('五次','wǔ cì')" title="Klik dengar: 五次">
+                    <div class="bubble-pinyin" style="margin-top:0; font-size:0.82rem; font-weight:600; color:#b45309;">wǔ cì</div>
+                    <div class="bubble-hanzi" style="font-size:1.1rem; font-weight:700;">五次</div>
+                    <div class="bubble-arti" style="font-size:0.79rem; margin-top:0.25rem; padding-top:0.25rem;">→ Lima kali (5x).</div>
+                  </div>
+                </div>
+                <div style="background:#fff; border-radius:8px; padding:0.55rem 0.75rem; border:1px solid var(--border); cursor:pointer;" onclick="playWord('第一次','dì yī cì')" title="Klik dengar: 第一次">
+                  <div style="font-size:0.75rem; font-weight:700; color:#92400e; margin-bottom:0.2rem;">
+                    Awalan <span class="color-pair"><strong class="obj-hz">第</strong> <span class="obj-py">dì</span></span> = ke-
+                  </div>
+                  <div class="bubble-pinyin" style="margin-top:0; font-size:0.82rem; font-weight:600; color:#b45309;">dì yī cì</div>
+                  <div class="bubble-hanzi" style="font-size:1.1rem; font-weight:700;">第一次</div>
+                  <div class="bubble-arti" style="font-size:0.79rem; margin-top:0.25rem; padding-top:0.25rem;">→ Pertama kali (ke-1 kali).</div>
+                </div>
+                <div style="background:#fffbeb; border-radius:8px; padding:0.5rem 0.75rem; border:1px solid #fde68a; font-size:0.78rem; color:#78350f; line-height:1.45;">
+                  🔊 <strong>Catatan Pelafalan:</strong> <code>zh, ch, sh, r</code> &amp; <code>z, c, s</code> + <strong>i</strong> = dibaca seperti bunyi <strong>e</strong> (contoh: <strong>次</strong> <em>cì</em> terdengar seperti <em>ce</em> nada 4).
+                </div>
+              </div>
+
+              <!-- 6. 旅游 & 旅行 -->
+              <div style="background:#f8fafc; border-radius:10px; padding:0.75rem 0.9rem; border:1px solid var(--border); border-left:4px solid #0284c7; display:flex; flex-direction:column; gap:0.45rem;">
+                <div style="font-size:0.82rem; font-weight:700; color:#0369a1;">
+                  ⑥ <span class="color-pair"><strong class="obj-hz">旅游</strong> <span class="obj-py">lǚyóu</span></span> · <span style="background:#e0f2fe; color:#0369a1; padding:0.1rem 0.45rem; border-radius:6px; font-size:0.75rem;">kata terkait / sinonim</span>
+                </div>
+                <div style="background:#fff; border-radius:8px; padding:0.55rem 0.75rem; border:1px solid var(--border); cursor:pointer;" onclick="playWord('旅行','lǚxíng')" title="Klik dengar: 旅行">
+                  <div class="bubble-pinyin" style="margin-top:0; font-size:0.82rem; font-weight:600; color:#0369a1;">lǚxíng</div>
+                  <div class="bubble-hanzi" style="font-size:1.1rem; font-weight:700;">旅行</div>
+                  <div class="bubble-arti" style="font-size:0.79rem; margin-top:0.25rem; padding-top:0.25rem;">→ Berwisata / bepergian / melakukan perjalanan (travel).</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ── SECTION 8: PEMAHAMAN TEKS 2 ── -->
+    <div>
+      <div class="section-title">📝 Pemahaman Teks 2 · 分角色朗读与回答问题</div>
+      <div class="classroom-box" style="border-left: 5px solid var(--gold);">
+        <div class="classroom-header">
+          <div class="avatar av-xiaoyu">语</div>
+          <div class="classroom-intro">
+            <div class="classroom-badge">课文 2 · 朗读与回答</div>
+            <div class="classroom-desc">
+              🟥 <strong>分角色朗读对话，读后回答问题。</strong> Role-play the dialogue and answer the questions (Bermain peranlah lalu jawab pertanyaan berikut):
+            </div>
+          </div>
+        </div>
+
+        <div class="classroom-list">
+          <div class="classroom-item" style="border-left:4px solid var(--primary);">
+            <div class="item-title">
+              <span class="item-number">1</span>
+              <span>Pertanyaan Pemahaman 1</span>
+            </div>
+            <div class="item-body">
+              <div style="cursor:pointer;" onclick="playWord('王一雪这几天忙不忙？','Wáng Yīxuě zhè jǐ tiān máng bu máng?')">
+                <div class="bubble-pinyin" style="font-size:0.86rem; font-weight:600; color:#b45309; margin-top:0;">Wáng Yīxuě zhè jǐ tiān máng bu máng?</div>
+                <div class="bubble-hanzi" style="font-size:1.15rem; font-weight:700;">（1）王一雪这几天忙不忙？</div>
+              </div>
+              <div class="bubble-arti" style="font-size:0.82rem; margin-top:0.25rem;">
+                <strong>Arti Pertanyaan:</strong> Apakah Wang Yixue sibuk beberapa hari ini atau tidak?
+              </div>
+
+              <div style="background:#fffbeb; border:1px solid #fde68a; border-radius:10px; padding:0.75rem 1rem; margin-top:0.6rem; cursor:pointer;" onclick="playWord('她这几天都不忙。','Tā zhè jǐ tiān dōu bù máng.')">
+                <div style="font-size:0.82rem; font-weight:700; color:#92400e; margin-bottom:0.25rem;">✅ Jawaban yang Tepat:</div>
+                <div class="bubble-pinyin" style="font-size:0.84rem; font-weight:600; color:#b45309; margin-top:0;">Tā zhè jǐ tiān dōu bù máng.</div>
+                <div class="bubble-hanzi" style="font-size:1.08rem; font-weight:700;">👉 她这几天都不忙。</div>
+                <div class="bubble-arti" style="font-size:0.82rem; margin-top:0.25rem;">
+                  <strong>Arti:</strong> Dia beberapa hari ini tidak sibuk.
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="classroom-item" style="border-left:4px solid var(--primary);">
+            <div class="item-title">
+              <span class="item-number">2</span>
+              <span>Pertanyaan Pemahaman 2</span>
+            </div>
+            <div class="item-body">
+              <div style="cursor:pointer;" onclick="playWord('白家月有事可以找谁？','Bái Jiāyuè yǒu shì kěyǐ zhǎo shéi?')">
+                <div class="bubble-pinyin" style="font-size:0.86rem; font-weight:600; color:#b45309; margin-top:0;">Bái Jiāyuè yǒu shì kěyǐ zhǎo shéi?</div>
+                <div class="bubble-hanzi" style="font-size:1.15rem; font-weight:700;">（2）白家月有事可以找谁？</div>
+              </div>
+              <div class="bubble-arti" style="font-size:0.82rem; margin-top:0.25rem;">
+                <strong>Arti Pertanyaan:</strong> Jika Bai Jiayue ada keperluan, dia bisa menghubungi siapa?
+              </div>
+
+              <div style="background:#fffbeb; border:1px solid #fde68a; border-radius:10px; padding:0.75rem 1rem; margin-top:0.6rem; cursor:pointer;" onclick="playWord('她可以找王一雪。','Tā kěyǐ zhǎo Wáng Yīxuě.')">
+                <div style="font-size:0.82rem; font-weight:700; color:#92400e; margin-bottom:0.25rem;">✅ Jawaban yang Tepat:</div>
+                <div class="bubble-pinyin" style="font-size:0.84rem; font-weight:600; color:#b45309; margin-top:0;">Tā kěyǐ zhǎo Wáng Yīxuě.</div>
+                <div class="bubble-hanzi" style="font-size:1.08rem; font-weight:700;">👉 她可以找王一雪。</div>
+                <div class="bubble-arti" style="font-size:0.82rem; margin-top:0.25rem;">
+                  <strong>Arti:</strong> Dia bisa menghubungi Wang Yixue.
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- ── SECTION 9: XIAOYU'S CLASSROOM 2 (“是……的” 句) ── -->
+    <div>
+      <div class="section-title">🎓 Xiaoyu's Classroom · 小语讲堂 (Tata Bahasa 2)</div>
+      <div class="classroom-box" style="border-left: 5px solid var(--gold);">
+        <div class="classroom-header">
+          <div class="avatar av-xiaoyu">语</div>
+          <div class="classroom-intro">
+            <div class="classroom-badge">小语讲堂 2 · Kalimat “是……的”</div>
+            <div class="classroom-desc">Menekankan waktu, tempat, cara, pelaku, atau tujuan suatu kejadian (<span class="color-pair"><strong class="obj-hz">是……的句</strong> <span class="obj-py">shì de jù</span></span>).</div>
+          </div>
+        </div>
+
+        <div style="text-align:center;">
+          <img src="images/bab16-classroom2.png" alt="Xiaoyu's Classroom 2 - Kalimat Shi...de" style="max-width:540px; width:100%; height:auto; border-radius:10px; border:1px solid #fde68a; box-shadow:0 3px 10px rgba(0,0,0,0.05);" />
+        </div>
+
+        <div class="classroom-list">
+          <div class="classroom-item" style="border-left: 4px solid var(--primary);">
+            <div class="item-title">
+              <span class="item-number">2</span>
+              <span>“是……的” 句 · “是……的” Sentence</span>
+            </div>
+            <div class="item-body">
+              <div style="background:#fff; border-radius:10px; padding:0.9rem 1rem; border:1px solid var(--border); display:flex; flex-direction:column; gap:0.8rem;">
+                <div style="font-size:0.87rem; color:#334155; line-height:1.6;">
+                  <strong>Kaidah Tata Bahasa:</strong><br/>
+                  “是……的”句用来强调事情发生的<strong>时间、地点、方式、动作者、目的</strong>等。肯定句和疑问句中可以省略“是”，<strong>否定句中不能省略“是”</strong>。<br/>
+                  (Kalimat <strong>“是……的”</strong> digunakan untuk menekankan sesuatu — <em>waktu, tempat, cara, pelaku, tujuan, dll.</em> — dari suatu peristiwa yang sudah terjadi/diketahui. Pada kalimat positif dan kalimat tanya, “是” boleh dihilangkan; tetapi <strong>pada kalimat negatif, “是” wajib dipertahankan</strong> — misalnya <span class="color-pair"><strong class="obj-hz">不是……的</strong> <span class="obj-py">bú shì ... de</span></span>.)
+                </div>
+
+                <!-- Catatan Tambahan & Perbandingan Cepat (我是昨天来的) -->
+                <div style="border-top:1px dashed #e2e8f0; padding-top:0.65rem;">
+                  <div style="font-size:0.84rem; font-weight:700; color:#b45309; margin-bottom:0.5rem;">📝 Catatan Tambahan · Perbandingan Kalimat Positif &amp; Negatif (Pola “是……的”):</div>
+                  <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(220px, 1fr)); gap:0.55rem;">
+                    <div style="background:#f0fdf4; border-radius:8px; padding:0.6rem 0.85rem; border:1px solid #bbf7d0; border-left:4px solid #16a34a; cursor:pointer;" onclick="playWord('我是昨天来的。','Wǒ shì zuótiān lái de.')" title="Klik dengar: 我是昨天来的">
+                      <div style="font-size:0.75rem; font-weight:700; color:#15803d; margin-bottom:0.2rem;">✓ Kalimat Positif (lengkap)</div>
+                      <div class="bubble-pinyin" style="margin-top:0; font-size:0.83rem; font-weight:600; color:#15803d;">Wǒ shì zuótiān lái de.</div>
+                      <div class="bubble-hanzi" style="font-size:1.1rem; font-weight:700;">我是昨天来的。</div>
+                      <div class="bubble-arti" style="font-size:0.79rem; margin-top:0.25rem; padding-top:0.25rem;">→ Aku datangnya kemarin.</div>
+                    </div>
+                    <div style="background:#fffbeb; border-radius:8px; padding:0.6rem 0.85rem; border:1px solid #fde68a; border-left:4px solid var(--primary); cursor:pointer;" onclick="playWord('我昨天来的。','Wǒ zuótiān lái de.')" title="Klik dengar: 我昨天来的">
+                      <div style="font-size:0.75rem; font-weight:700; color:#92400e; margin-bottom:0.2rem;">✓ Kalimat Positif (是 <em>shì</em> dihilangkan)</div>
+                      <div class="bubble-pinyin" style="margin-top:0; font-size:0.83rem; font-weight:600; color:#b45309;">Wǒ zuótiān lái de.</div>
+                      <div class="bubble-hanzi" style="font-size:1.1rem; font-weight:700;">我昨天来的。</div>
+                      <div class="bubble-arti" style="font-size:0.79rem; margin-top:0.25rem; padding-top:0.25rem;">→ Aku datangnya kemarin. <em>(Dalam kalimat positif, 是 shì bisa dihilangkan.)</em></div>
+                    </div>
+                    <div style="background:#fef2f2; border-radius:8px; padding:0.6rem 0.85rem; border:1px solid #fecaca; border-left:4px solid #dc2626; cursor:pointer;" onclick="playWord('我不是昨天来的。','Wǒ bú shì zuótiān lái de.')" title="Klik dengar: 我不是昨天来的">
+                      <div style="font-size:0.75rem; font-weight:700; color:#b91c1c; margin-bottom:0.2rem;">✗ Kalimat Negatif (不是……的)</div>
+                      <div class="bubble-pinyin" style="margin-top:0; font-size:0.83rem; font-weight:600; color:#b91c1c;">Wǒ bú shì zuótiān lái de.</div>
+                      <div class="bubble-hanzi" style="font-size:1.1rem; font-weight:700;">我不是昨天来的。</div>
+                      <div class="bubble-arti" style="font-size:0.79rem; margin-top:0.25rem; padding-top:0.25rem;">→ Aku datangnya bukan kemarin. <em>(是 shì wajib ada.)</em></div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- 例如 -->
+                <div style="border-top:1px dashed #e2e8f0; padding-top:0.65rem;">
+                  <div style="font-size:0.84rem; font-weight:700; color:#b45309; margin-bottom:0.5rem;">🟥 例如 · Contoh Kalimat:</div>
+                  <div style="display:flex; flex-direction:column; gap:0.55rem;">
+                    <div style="background:#f8fafc; border-radius:8px; padding:0.6rem 0.85rem; border:1px solid var(--border); cursor:pointer;" onclick="playWord('我们是来旅游的。','Wǒmen shì lái lǚyóu de.')">
+                      <div class="bubble-pinyin" style="margin-top:0; font-size:0.84rem; font-weight:600; color:#b45309;">Wǒmen shì lái lǚyóu de.</div>
+                      <div class="bubble-hanzi" style="font-size:1.12rem; font-weight:700;">（1）我们是来旅游的。</div>
+                      <div class="bubble-arti" style="font-size:0.8rem;">→ <strong>Arti:</strong> Kami datang untuk berwisata. (Menekankan <em>tujuan</em>)</div>
+                    </div>
+                    <div style="background:#f8fafc; border-radius:8px; padding:0.6rem 0.85rem; border:1px solid var(--border); cursor:pointer;" onclick="playWord('苹果在哪儿买的？','Píngguǒ zài nǎr mǎi de?')">
+                      <div class="bubble-pinyin" style="margin-top:0; font-size:0.84rem; font-weight:600; color:#b45309;">Píngguǒ zài nǎr mǎi de?</div>
+                      <div class="bubble-hanzi" style="font-size:1.12rem; font-weight:700;">（2）苹果在哪儿买的？</div>
+                      <div class="bubble-arti" style="font-size:0.8rem;">→ <strong>Arti:</strong> Apel ini dibeli di mana? (Menekankan <em>tempat</em>; “是” dihilangkan dalam kalimat tanya)</div>
+                    </div>
+                    <div style="background:#f8fafc; border-radius:8px; padding:0.6rem 0.85rem; border:1px solid var(--border); cursor:pointer;" onclick="playWord('我们不是坐出租车去的。','Wǒmen bú shì zuò chūzūchē qù de.')">
+                      <div class="bubble-pinyin" style="margin-top:0; font-size:0.84rem; font-weight:600; color:#b45309;">Wǒmen bú shì zuò chūzūchē qù de.</div>
+                      <div class="bubble-hanzi" style="font-size:1.12rem; font-weight:700;">（3）我们不是坐出租车去的。</div>
+                      <div class="bubble-arti" style="font-size:0.8rem;">→ <strong>Arti:</strong> Kami pergi bukan naik taksi. (Menekankan <em>cara</em> dalam bentuk negatif; “是” tidak boleh hilang)</div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- 完成对话 Complete the dialogues (NO blanks) -->
+                <div style="border-top:1px dashed #e2e8f0; padding-top:0.65rem;">
+                  <div style="font-size:0.84rem; font-weight:700; color:#92400e; margin-bottom:0.5rem;">🟥 完成对话 · Latihan Dialog Lengkap (Pola “是……的”):</div>
+                  <div style="display:flex; flex-direction:column; gap:0.6rem;">
+                    <div style="background:#fffbeb; border-radius:8px; padding:0.7rem 0.9rem; border:1px solid #fde68a; cursor:pointer;" onclick="playWord('你是坐车来学校的吗？是的，我是坐车来的。','Nǐ shì zuòchē lái xuéxiào de ma? Shì de, wǒ shì zuòchē lái de.')">
+                      <div class="bubble-pinyin" style="margin-top:0; font-size:0.83rem; font-weight:600; color:#b45309;">A: Nǐ shì zuòchē lái xuéxiào de ma? / B: Shì de, wǒ shì zuòchē lái de.</div>
+                      <div class="bubble-hanzi" style="font-size:1.1rem; font-weight:700;">（1）A: 你是坐车来学校的吗？ B: <u>是的，我是坐车来的</u>。</div>
+                      <div class="bubble-arti" style="font-size:0.8rem;">→ <strong>Arti:</strong> A: Apakah kamu ke sekolah naik mobil/bus? / B: Ya, saya datang naik mobil/bus. (Atau negatif: 不是，我不是坐车来的。)</div>
+                    </div>
+                    <div style="background:#fffbeb; border-radius:8px; padding:0.7rem 0.9rem; border:1px solid #fde68a; cursor:pointer;" onclick="playWord('你今天是几点到学校的？我是今天早上八点到学校的。','Nǐ jīntiān shì jǐ diǎn dào xuéxiào de? Wǒ shì jīntiān zǎoshang bā diǎn dào xuéxiào de.')">
+                      <div class="bubble-pinyin" style="margin-top:0; font-size:0.83rem; font-weight:600; color:#b45309;">A: Nǐ jīntiān shì jǐ diǎn dào xuéxiào de? / B: Wǒ shì jīntiān zǎoshang bā diǎn dào xuéxiào de.</div>
+                      <div class="bubble-hanzi" style="font-size:1.1rem; font-weight:700;">（2）A: 你今天是几点到学校的？ B: <u>我是今天早上八点到学校的</u>。</div>
+                      <div class="bubble-arti" style="font-size:0.8rem;">→ <strong>Arti:</strong> A: Hari ini kamu tiba di sekolah jam berapa? / B: Saya tiba di sekolah tadi pagi jam delapan.</div>
+                    </div>
+                    <div style="background:#fffbeb; border-radius:8px; padding:0.7rem 0.9rem; border:1px solid #fde68a; cursor:pointer;" onclick="playWord('你是在哪儿看见安妮的？我是在书店看见安妮的。','Nǐ shì zài nǎr kànjiàn Ānnī de? Wǒ shì zài shūdiàn kànjiàn Ānnī de.')">
+                      <div class="bubble-pinyin" style="margin-top:0; font-size:0.83rem; font-weight:600; color:#b45309;">A: Nǐ shì zài nǎr kànjiàn Ānnī de? / B: Wǒ shì zài shūdiàn kànjiàn Ānnī de.</div>
+                      <div class="bubble-hanzi" style="font-size:1.1rem; font-weight:700;">（3）A: <u>你是在哪儿看见安妮的</u>？ B: 我是在书店看见安妮的。</div>
+                      <div class="bubble-arti" style="font-size:0.8rem;">→ <strong>Arti:</strong> A: Di mana kamu melihat Annie? / B: Saya melihat Annie di toko buku.</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- ── SECTION 10: LATIHAN MENDENGARKAN TEKS 3 ── -->
+    <div>
+      <div class="section-title">🎧 Latihan Mendengarkan · 听力练习 (Teks 3)</div>
+      <div class="classroom-box" style="border-left: 5px solid var(--primary);">
+
+        <div class="classroom-header">
+          <div class="avatar" style="background: linear-gradient(135deg, #d97706, #b45309); color:#fff; font-size:1.05rem;">听</div>
+          <div class="classroom-intro">
+            <div class="classroom-badge">课文 3 Text 3 · 听力与理解</div>
+            <div class="classroom-desc">
+              📍 <strong>在王一雪的车上，白家月接了个电话。</strong><br/>
+              <span class="opt-arti">(In Wang Yixue's car, Bai Jiayue received a phone call / Di dalam mobil Wang Yixue, Bai Jiayue menerima telepon.)<br/></span>
+              🟥 <strong>听两遍对话，选择正确答案。</strong> Listen to the dialogue twice and choose the correct answer <span style="font-size:0.82rem; color:#b45309; font-weight:700;">🔊 1-5</span>:
+            </div>
+          </div>
+        </div>
+
+        <div class="classroom-list">
+          <div class="classroom-item" style="border-left:4px solid var(--primary);">
+            <div class="item-title">
+              <span class="item-number">1</span>
+              <span>Pertanyaan Mendengarkan 1</span>
+            </div>
+            <div class="item-body">
+              <div style="cursor:pointer;" onclick="playWord('陈天中为什么给白家月打电话？','Chén Tiānzhōng wèi shénme gěi Bái Jiāyuè dǎ diànhuà?')">
+                <div class="bubble-pinyin" style="font-size:0.86rem; font-weight:600; color:#b45309; margin-top:0;">Chén Tiānzhōng wèi shénme gěi Bái Jiāyuè dǎ diànhuà?</div>
+                <div class="bubble-hanzi" style="font-size:1.15rem; font-weight:700;">（1）陈天中为什么给白家月打电话？</div>
+              </div>
+              <div class="bubble-arti" style="font-size:0.82rem; margin-top:0.25rem;">
+                <strong>Arti:</strong> Mengapa Chen Tianzhong menelepon Bai Jiayue?
+              </div>
+
+              <div class="quiz-options" style="margin-top:0.65rem; font-size:0.86rem; display:flex; gap:0.6rem; flex-wrap:wrap;">
+                <span style="background:#ecfdf5; padding:0.4rem 0.8rem; border-radius:8px; border:1.5px solid #059669; font-weight:700; color:#059669; cursor:pointer;" onclick="playWord('找她帮忙','zhǎo tā bāngmáng')">
+                  A. <span class="color-pair"><strong class="obj-hz">找她帮忙</strong> <span class="obj-py">zhǎo tā bāng máng</span></span> ✓ <span class="opt-arti">(Minta bantuannya · Jawaban Benar)</span>
+                </span>
+                <span style="background:var(--bg); padding:0.4rem 0.8rem; border-radius:8px; border:1px solid var(--border); cursor:pointer;" onclick="playWord('请她吃饭','qǐng tā chīfàn')">
+                  B. <span class="color-pair"><strong class="obj-hz">请她吃饭</strong> <span class="obj-py">qǐng tā chī fàn</span></span> <span class="opt-arti">= mentraktirnya makan</span>
+                </span>
+                <span style="background:var(--bg); padding:0.4rem 0.8rem; border-radius:8px; border:1px solid var(--border); cursor:pointer;" onclick="playWord('让她接个朋友','ràng tā jiē gè péngyou')">
+                  C. <span class="color-pair"><strong class="obj-hz">让她接个朋友</strong> <span class="obj-py">ràng tā jiē gè péng you</span></span> <span class="opt-arti">= menyuruhnya menjemput teman</span>
+                </span>
+              </div>
+              <div class="bubble-arti" style="font-size:0.79rem; color:#059669; margin-top:0.4rem; font-weight:600; border-top:none; padding-top:0;">
+                💡 <strong>Kunci &amp; Catatan:</strong> <strong>A. 找她帮忙</strong> (“我想请你帮个忙。”).
+              </div>
+            </div>
+          </div>
+
+          <div class="classroom-item" style="border-left:4px solid var(--primary);">
+            <div class="item-title">
+              <span class="item-number">2</span>
+              <span>Pertanyaan Mendengarkan 2</span>
+            </div>
+            <div class="item-body">
+              <div style="cursor:pointer;" onclick="playWord('白家月是什么时候到北京的？','Bái Jiāyuè shì shénme shíhou dào Běijīng de?')">
+                <div class="bubble-pinyin" style="font-size:0.86rem; font-weight:600; color:#b45309; margin-top:0;">Bái Jiāyuè shì shénme shíhou dào Běijīng de?</div>
+                <div class="bubble-hanzi" style="font-size:1.15rem; font-weight:700;">（2）白家月是什么时候到北京的？</div>
+              </div>
+              <div class="bubble-arti" style="font-size:0.82rem; margin-top:0.25rem;">
+                <strong>Arti:</strong> Kapan Bai Jiayue tiba di Beijing?
+              </div>
+
+              <div class="quiz-options" style="margin-top:0.65rem; font-size:0.86rem; display:flex; gap:0.6rem; flex-wrap:wrap;">
+                <span style="background:var(--bg); padding:0.4rem 0.8rem; border-radius:8px; border:1px solid var(--border); cursor:pointer;" onclick="playWord('昨天中午','zuótiān zhōngwǔ')">
+                  A. <span class="color-pair"><strong class="obj-hz">昨天中午</strong> <span class="obj-py">zuó tiān zhōng wǔ</span></span> <span class="opt-arti">= kemarin siang</span>
+                </span>
+                <span style="background:var(--bg); padding:0.4rem 0.8rem; border-radius:8px; border:1px solid var(--border); cursor:pointer;" onclick="playWord('昨天晚上','zuótiān wǎnshang')">
+                  B. <span class="color-pair"><strong class="obj-hz">昨天晚上</strong> <span class="obj-py">zuó tiān wǎn shang</span></span> <span class="opt-arti">= kemarin malam</span>
+                </span>
+                <span style="background:#ecfdf5; padding:0.4rem 0.8rem; border-radius:8px; border:1.5px solid #059669; font-weight:700; color:#059669; cursor:pointer;" onclick="playWord('今天早上','jīntiān zǎoshang')">
+                  C. <span class="color-pair"><strong class="obj-hz">今天早上</strong> <span class="obj-py">jīn tiān zǎo shang</span></span> ✓ <span class="opt-arti">(Tadi pagi · Jawaban Benar)</span>
+                </span>
+              </div>
+              <div class="bubble-arti" style="font-size:0.79rem; color:#059669; margin-top:0.4rem; font-weight:600; border-top:none; padding-top:0;">
+                💡 <strong>Kunci &amp; Catatan:</strong> <strong>C. 今天早上</strong> (“我是今天早上到的。”).
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- ── SECTION 11: TEKS 3 (TELEPON DARI CHEN TIANZHONG) ── -->
+    <div>
+      <div class="section-title">💬 Teks 3 · 课文 3 (Telepon dari Chen Tianzhong)</div>
+
+      <div class="dialog-box">
+        <div class="dialog-header">
+          <div>
+            <div class="dialog-title">
+              <span>📍 在王一雪的车上，白家月接了个电话。</span>
+            </div>
+            <div class="opt-arti" style="font-size:0.8rem; color:#64748b; margin-top:0.2rem;">
+              (In Wang Yixue's car, Bai Jiayue was receiving a phone call.)
+            </div>
+          </div>
+        </div>
+
+        <div style="text-align:center;">
+          <img src="images/bab16-text3.png" alt="Teks 3 Bab 16 - Telepon di Mobil" style="max-width:480px; width:100%; height:auto; border-radius:12px; border:1px solid var(--border); box-shadow:0 3px 10px rgba(0,0,0,0.06);" />
+        </div>
+
+        <div class="dialog-body">
+          <div class="dialog-line">
+            <div class="avatar av-chen">陈</div>
+            <div class="bubble-wrap">
+              <div class="speaker-name">
+                <span class="speaker-hanzi">陈天中</span>
+                <span class="speaker-pinyin">Chén Tiānzhōng</span>
+              </div>
+              <div class="bubble" onclick="playWord('喂，家月，你明天有时间吗？我想请你帮个忙。','Wèi, Jiāyuè, nǐ míngtiān yǒu shíjiān ma? Wǒ xiǎng qǐng nǐ bāng gè máng.')">
+                <div class="bubble-pinyin">Wèi, Jiāyuè, nǐ míngtiān yǒu shíjiān ma? Wǒ xiǎng qǐng nǐ bāng gè máng.</div>
+                <div class="bubble-hanzi">喂，家月，你明天有时间吗？我想请你帮个忙。</div>
+                <div class="bubble-arti">Halo, Jiayue, apakah besok kamu ada waktu? Saya ingin minta tolong padamu.</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="dialog-line reverse">
+            <div class="avatar av-bai">白</div>
+            <div class="bubble-wrap">
+              <div class="speaker-name">
+                <span class="speaker-hanzi">白家月</span>
+                <span class="speaker-pinyin">Bái Jiāyuè</span>
+              </div>
+              <div class="bubble" onclick="playWord('不好意思，天中，我已经到北京了。','Bù hǎoyìsi, Tiānzhōng, wǒ yǐjīng dào Běijīng le.')">
+                <div class="bubble-pinyin">Bù hǎoyìsi, Tiānzhōng, wǒ yǐjīng dào Běijīng le.</div>
+                <div class="bubble-hanzi">不好意思，天中，我已经到北京了。</div>
+                <div class="bubble-arti">Maaf ya, Tianzhong, saya sudah tiba di Beijing.</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="dialog-line">
+            <div class="avatar av-chen">陈</div>
+            <div class="bubble-wrap">
+              <div class="speaker-name">
+                <span class="speaker-hanzi">陈天中</span>
+                <span class="speaker-pinyin">Chén Tiānzhōng</span>
+              </div>
+              <div class="bubble" onclick="playWord('你是什么时候到的？','Nǐ shì shénme shíhou dào de?')">
+                <div class="bubble-pinyin">Nǐ shì shénme shíhou dào de?</div>
+                <div class="bubble-hanzi">你是什么时候到的？</div>
+                <div class="bubble-arti">Kapan kamu tibanya?</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="dialog-line reverse">
+            <div class="avatar av-bai">白</div>
+            <div class="bubble-wrap">
+              <div class="speaker-name">
+                <span class="speaker-hanzi">白家月</span>
+                <span class="speaker-pinyin">Bái Jiāyuè</span>
+              </div>
+              <div class="bubble" onclick="playWord('我是今天早上到的。你有事可以叫李文帮忙，他还在学校呢。','Wǒ shì jīntiān zǎoshang dào de. Nǐ yǒu shì kěyǐ jiào Lǐ Wén bāngmáng, tā hái zài xuéxiào ne.')">
+                <div class="bubble-pinyin">Wǒ shì jīntiān zǎoshang dào de. Nǐ yǒu shì kěyǐ jiào Lǐ Wén bāngmáng, tā hái zài xuéxiào ne.</div>
+                <div class="bubble-hanzi">我是今天早上到的。你有事可以叫李文帮忙，他还在学校呢。</div>
+                <div class="bubble-arti">Saya tiba tadi pagi. Kalau ada keperluan kamu bisa minta tolong Li Wen, dia masih di sekolah kok.</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="dialog-line">
+            <div class="avatar av-chen">陈</div>
+            <div class="bubble-wrap">
+              <div class="speaker-name">
+                <span class="speaker-hanzi">陈天中</span>
+                <span class="speaker-pinyin">Chén Tiānzhōng</span>
+              </div>
+              <div class="bubble" onclick="playWord('好的，那我给他打个电话。','Hǎo de, nà wǒ gěi tā dǎ gè diànhuà.')">
+                <div class="bubble-pinyin">Hǎo de, nà wǒ gěi tā dǎ gè diànhuà.</div>
+                <div class="bubble-hanzi">好的，那我给他打个电话。</div>
+                <div class="bubble-arti">Baik, kalau begitu saya telepon dia saja.</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="dialog-line reverse">
+            <div class="avatar av-bai">白</div>
+            <div class="bubble-wrap">
+              <div class="speaker-name">
+                <span class="speaker-hanzi">白家月</span>
+                <span class="speaker-pinyin">Bái Jiāyuè</span>
+              </div>
+              <div class="bubble" onclick="playWord('好，再见！','Hǎo, zàijiàn!')">
+                <div class="bubble-pinyin">Hǎo, zàijiàn!</div>
+                <div class="bubble-hanzi">好，再见！</div>
+                <div class="bubble-arti">Oke, sampai jumpa!</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Kosakata Baru Teks 3 (生词 1-6) -->
+        <div class="sub-breakdown">
+          <div class="sub-title">📖 Kosakata Baru Teks 3 · 生词 New Words 🔊 1-6 (Kata 7 – 10)</div>
+          <div class="breakdown-grid">
+            <div class="word-card" onclick="playWord('帮忙','bāngmáng')">
+              <div class="word-char">帮忙</div>
+              <div class="word-pinyin">bāng máng</div>
+              <div class="word-arti">v. membantu / menolong (help)</div>
+            </div>
+            <div class="word-card" onclick="playWord('不好意思','bù hǎoyìsi')">
+              <div class="word-char">不好意思</div>
+              <div class="word-pinyin">bù hǎo yì si</div>
+              <div class="word-arti">merasa sungkan / tidak enak hati / maaf</div>
+            </div>
+            <div class="word-card" onclick="playWord('已经','yǐjīng')">
+              <div class="word-char">已经</div>
+              <div class="word-pinyin">yǐ jīng</div>
+              <div class="word-arti">adv. sudah / telah (already)</div>
+            </div>
+            <div class="word-card" onclick="playWord('那','nà')">
+              <div class="word-char">那</div>
+              <div class="word-pinyin">nà</div>
+              <div class="word-arti">conj. kalau begitu / maka (then)</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ── SECTION 12: PEMAHAMAN TEKS 3 ── -->
+    <div>
+      <div class="section-title">📝 Pemahaman Teks 3 · 分角色朗读与回答问题</div>
+      <div class="classroom-box" style="border-left: 5px solid var(--gold);">
+        <div class="classroom-header">
+          <div class="avatar av-xiaoyu">语</div>
+          <div class="classroom-intro">
+            <div class="classroom-badge">课文 3 · 朗读与回答</div>
+            <div class="classroom-desc">
+              🟥 <strong>分角色朗读对话，读后回答问题。</strong> Role-play the dialogue and then answer the questions:
+            </div>
+          </div>
+        </div>
+
+        <div class="classroom-list">
+          <div class="classroom-item" style="border-left:4px solid var(--primary);">
+            <div class="item-title">
+              <span class="item-number">1</span>
+              <span>Pertanyaan Pemahaman 1</span>
+            </div>
+            <div class="item-body">
+              <div style="cursor:pointer;" onclick="playWord('白家月现在在哪儿？','Bái Jiāyuè xiànzài zài nǎr?')">
+                <div class="bubble-pinyin" style="font-size:0.86rem; font-weight:600; color:#b45309; margin-top:0;">Bái Jiāyuè xiànzài zài nǎr?</div>
+                <div class="bubble-hanzi" style="font-size:1.15rem; font-weight:700;">（1）白家月现在在哪儿？</div>
+              </div>
+              <div class="bubble-arti" style="font-size:0.82rem; margin-top:0.25rem;">
+                <strong>Arti Pertanyaan:</strong> Di mana Bai Jiayue sekarang?
+              </div>
+
+              <div style="background:#fffbeb; border:1px solid #fde68a; border-radius:10px; padding:0.75rem 1rem; margin-top:0.6rem; cursor:pointer;" onclick="playWord('她已经到北京了，在王一雪的车上。','Tā yǐjīng dào Běijīng le, zài Wáng Yīxuě de chē shang.')">
+                <div style="font-size:0.82rem; font-weight:700; color:#92400e; margin-bottom:0.25rem;">✅ Jawaban yang Tepat:</div>
+                <div class="bubble-pinyin" style="font-size:0.84rem; font-weight:600; color:#b45309; margin-top:0;">Tā yǐjīng dào Běijīng le, zài Wáng Yīxuě de chē shang.</div>
+                <div class="bubble-hanzi" style="font-size:1.08rem; font-weight:700;">👉 她已经到北京了，在王一雪的车上。</div>
+                <div class="bubble-arti" style="font-size:0.82rem; margin-top:0.25rem;">
+                  <strong>Arti:</strong> Dia sudah tiba di Beijing, sedang berada di dalam mobil Wang Yixue.
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="classroom-item" style="border-left:4px solid var(--primary);">
+            <div class="item-title">
+              <span class="item-number">2</span>
+              <span>Pertanyaan Pemahaman 2</span>
+            </div>
+            <div class="item-body">
+              <div style="cursor:pointer;" onclick="playWord('白家月让陈天中找谁帮忙？为什么？','Bái Jiāyuè ràng Chén Tiānzhōng zhǎo shéi bāngmáng? Wèi shénme?')">
+                <div class="bubble-pinyin" style="font-size:0.86rem; font-weight:600; color:#b45309; margin-top:0;">Bái Jiāyuè ràng Chén Tiānzhōng zhǎo shéi bāngmáng? Wèi shénme?</div>
+                <div class="bubble-hanzi" style="font-size:1.15rem; font-weight:700;">（2）白家月让陈天中找谁帮忙？为什么？</div>
+              </div>
+              <div class="bubble-arti" style="font-size:0.82rem; margin-top:0.25rem;">
+                <strong>Arti Pertanyaan:</strong> Bai Jiayue menyuruh Chen Tianzhong minta tolong kepada siapa? Mengapa?
+              </div>
+
+              <div style="background:#fffbeb; border:1px solid #fde68a; border-radius:10px; padding:0.75rem 1rem; margin-top:0.6rem; cursor:pointer;" onclick="playWord('她让陈天中找李文帮忙，因为她已经到北京了，而李文还在学校。','Tā ràng Chén Tiānzhōng zhǎo Lǐ Wén bāngmáng, yīnwèi tā yǐjīng dào Běijīng le, ér Lǐ Wén hái zài xuéxiào.')">
+                <div style="font-size:0.82rem; font-weight:700; color:#92400e; margin-bottom:0.25rem;">✅ Jawaban yang Tepat:</div>
+                <div class="bubble-pinyin" style="font-size:0.84rem; font-weight:600; color:#b45309; margin-top:0;">Tā ràng Chén Tiānzhōng zhǎo Lǐ Wén bāngmáng, yīnwèi tā yǐjīng dào Běijīng le, ér Lǐ Wén hái zài xuéxiào.</div>
+                <div class="bubble-hanzi" style="font-size:1.08rem; font-weight:700;">👉 她让陈天中找李文帮忙，因为她已经到北京了，而李文还在学校。</div>
+                <div class="bubble-arti" style="font-size:0.82rem; margin-top:0.25rem;">
+                  <strong>Arti:</strong> Dia menyuruh Chen Tianzhong minta tolong Li Wen, karena dia sudah tiba di Beijing sementara Li Wen masih berada di sekolah.
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- ── SECTION 13: XIAOYU'S CLASSROOM 3 (兼语句 PIVOTAL SENTENCES) ── -->
+    <div>
+      <div class="section-title">🎓 Xiaoyu's Classroom · 小语讲堂 (Tata Bahasa 3)</div>
+      <div class="classroom-box" style="border-left: 5px solid var(--gold);">
+        <div class="classroom-header">
+          <div class="avatar av-xiaoyu">语</div>
+          <div class="classroom-intro">
+            <div class="classroom-badge">小语讲堂 3 · 兼语句 Pivotal Sentences</div>
+            <div class="classroom-desc">Kalimat dengan dua frasa verba menggunakan <span class="color-pair"><strong class="obj-hz">请 / 让 / 叫</strong> <span class="obj-py">qǐng / ràng / jiào</span></span>.</div>
+          </div>
+        </div>
+
+        <div style="text-align:center;">
+          <img src="images/bab16-classroom3.png" alt="Xiaoyu's Classroom 3 - Kalimat Berantai Pivotal" style="max-width:540px; width:100%; height:auto; border-radius:10px; border:1px solid #fde68a; box-shadow:0 3px 10px rgba(0,0,0,0.05);" />
+        </div>
+
+        <div class="classroom-list">
+          <div class="classroom-item" style="border-left: 4px solid var(--primary);">
+            <div class="item-title">
+              <span class="item-number">3</span>
+              <span>兼语句 · Pivotal Sentences</span>
+            </div>
+            <div class="item-body">
+              <div style="background:#fff; border-radius:10px; padding:0.9rem 1rem; border:1px solid var(--border); display:flex; flex-direction:column; gap:0.8rem;">
+                <div style="font-size:0.87rem; color:#334155; line-height:1.6;">
+                  <strong>Kaidah Tata Bahasa:</strong><br/>
+                  兼语句的谓语由两个动词短语组成，前一个动词的宾语是第二个动词的主语。前一个动词是“<strong>请、让、叫</strong>”时，表示让某人做某事。<br/>
+                  <strong>Struktur Dasar:</strong> <code>主语 + 请 / 让 / 叫 + 宾语 (→主语) + 动词或动词性短语</code><br/>
+                  (Predikat kalimat pivotal tersusun dari dua frasa verba, di mana objek dari verba pertama berperan sebagai subjek bagi verba kedua. Ketika verba pertama berupa <span class="color-pair"><strong class="obj-hz">请</strong> <span class="obj-py">qǐng</span></span> = mengundang/meminta, <span class="color-pair"><strong class="obj-hz">让</strong> <span class="obj-py">ràng</span></span> = menyuruh/membiarkan, atau <span class="color-pair"><strong class="obj-hz">叫</strong> <span class="obj-py">jiào</span></span> = menyuruh/memanggil, kalimat ini menyatakan meminta/menyuruh seseorang melakukan suatu tindakan.)
+                </div>
+
+                <!-- 例如 -->
+                <div style="border-top:1px dashed #e2e8f0; padding-top:0.65rem;">
+                  <div style="font-size:0.84rem; font-weight:700; color:#b45309; margin-bottom:0.5rem;">🟥 例如 · Contoh Kalimat:</div>
+                  <div style="display:flex; flex-direction:column; gap:0.55rem;">
+                    <div style="background:#f8fafc; border-radius:8px; padding:0.6rem 0.85rem; border:1px solid var(--border); cursor:pointer;" onclick="playWord('我想请你帮个忙。','Wǒ xiǎng qǐng nǐ bāng gè máng.')">
+                      <div class="bubble-pinyin" style="margin-top:0; font-size:0.84rem; font-weight:600; color:#b45309;">Wǒ xiǎng qǐng nǐ bāng gè máng.</div>
+                      <div class="bubble-hanzi" style="font-size:1.12rem; font-weight:700;">（1）我想请你帮个忙。</div>
+                      <div class="bubble-arti" style="font-size:0.8rem;">→ <strong>Arti:</strong> Saya ingin meminta kamu membantu sebentar.</div>
+                    </div>
+                    <div style="background:#f8fafc; border-radius:8px; padding:0.6rem 0.85rem; border:1px solid var(--border); cursor:pointer;" onclick="playWord('王老师让我们说中文。','Wáng lǎoshī ràng wǒmen shuō Zhōngwén.')">
+                      <div class="bubble-pinyin" style="margin-top:0; font-size:0.84rem; font-weight:600; color:#b45309;">Wáng lǎoshī ràng wǒmen shuō Zhōngwén.</div>
+                      <div class="bubble-hanzi" style="font-size:1.12rem; font-weight:700;">（2）王老师让我们说中文。</div>
+                      <div class="bubble-arti" style="font-size:0.8rem;">→ <strong>Arti:</strong> Guru Wang menyuruh kami berbicara bahasa Mandarin.</div>
+                    </div>
+                    <div style="background:#f8fafc; border-radius:8px; padding:0.6rem 0.85rem; border:1px solid var(--border); cursor:pointer;" onclick="playWord('妈妈叫孩子们回家。','Māma jiào háizimen huí jiā.')">
+                      <div class="bubble-pinyin" style="margin-top:0; font-size:0.84rem; font-weight:600; color:#b45309;">Māma jiào háizimen huí jiā.</div>
+                      <div class="bubble-hanzi" style="font-size:1.12rem; font-weight:700;">（3）妈妈叫孩子们回家。</div>
+                      <div class="bubble-arti" style="font-size:0.8rem;">→ <strong>Arti:</strong> Ibu menyuruh anak-anak pulang ke rumah.</div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- 完成对话 Complete the dialogues (NO blanks) -->
+                <div style="border-top:1px dashed #e2e8f0; padding-top:0.65rem;">
+                  <div style="font-size:0.84rem; font-weight:700; color:#92400e; margin-bottom:0.5rem;">🟥 完成对话 · Latihan Dialog Lengkap (兼语句):</div>
+                  <div style="display:flex; flex-direction:column; gap:0.6rem;">
+                    <div style="background:#fffbeb; border-radius:8px; padding:0.7rem 0.9rem; border:1px solid #fde68a; cursor:pointer;" onclick="playWord('明天我想请你来我家吃饭。好的，我下班后去买点儿菜。','Míngtiān wǒ xiǎng qǐng nǐ lái wǒ jiā chīfàn. Hǎo de, wǒ xiàbān hòu qù mǎi diǎnr cài.')">
+                      <div class="bubble-pinyin" style="margin-top:0; font-size:0.83rem; font-weight:600; color:#b45309;">A: Míngtiān wǒ xiǎng qǐng nǐ lái wǒ jiā chīfàn. / B: Hǎo de, wǒ xiàbān hòu qù mǎi diǎnr cài.</div>
+                      <div class="bubble-hanzi" style="font-size:1.1rem; font-weight:700;">（1）A: 明天我想请<u>你</u>来<u>我家吃饭</u>。 B: 好的，我下班后去买点儿菜。</div>
+                      <div class="bubble-arti" style="font-size:0.8rem;">→ <strong>Arti:</strong> A: Besok saya ingin mengundangmu datang ke rumah saya makan. / B: Baik, sepulang kerja saya beli sedikit sayur.</div>
+                    </div>
+                    <div style="background:#fffbeb; border-radius:8px; padding:0.7rem 0.9rem; border:1px solid #fde68a; cursor:pointer;" onclick="playWord('家月，王老师让我们去办公室找她。好的，我现在就去找她。','Jiāyuè, Wáng lǎoshī ràng wǒmen qù bàngōngshì zhǎo tā. Hǎo de, wǒ xiànzài jiù qù zhǎo tā.')">
+                      <div class="bubble-pinyin" style="margin-top:0; font-size:0.83rem; font-weight:600; color:#b45309;">A: Jiāyuè, Wáng lǎoshī ràng wǒmen qù bàngōngshì zhǎo tā. / B: Hǎo de, wǒ xiànzài jiù qù zhǎo tā.</div>
+                      <div class="bubble-hanzi" style="font-size:1.1rem; font-weight:700;">（2）A: 家月，王老师让<u>我们</u>去<u>办公室找她</u>。 B: 好的，我现在就去找她。</div>
+                      <div class="bubble-arti" style="font-size:0.8rem;">→ <strong>Arti:</strong> A: Jiayue, Guru Wang menyuruh kita pergi ke kantor menemuinya. / B: Baik, sekarang juga saya pergi menemuinya.</div>
+                    </div>
+                    <div style="background:#fffbeb; border-radius:8px; padding:0.7rem 0.9rem; border:1px solid #fde68a; cursor:pointer;" onclick="playWord('小雪，你去哪儿？我去超市。妈妈叫我去买苹果。','Xiǎoxuě, nǐ qù nǎr? Wǒ qù chāoshì. Māma jiào wǒ qù mǎi píngguǒ.')">
+                      <div class="bubble-pinyin" style="margin-top:0; font-size:0.83rem; font-weight:600; color:#b45309;">A: Xiǎoxuě, nǐ qù nǎr? / B: Wǒ qù chāoshì. Māma jiào wǒ qù mǎi píngguǒ.</div>
+                      <div class="bubble-hanzi" style="font-size:1.1rem; font-weight:700;">（3）A: 小雪，你去哪儿？ B: 我去超市。妈妈叫<u>我去买苹果</u>。</div>
+                      <div class="bubble-arti" style="font-size:0.8rem;">→ <strong>Arti:</strong> A: Xiaoxue, kamu mau ke mana? / B: Saya pergi ke supermarket. Ibu menyuruh saya pergi membeli apel.</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- ── SECTION 14: TEKS 4 (PESAN & BEBEK PANGGANG BEIJING) ── -->
+    <div>
+      <div class="section-title">🦆 Teks 4 · 课文 4 (Menikmati Bebek Panggang Beijing)</div>
+
+      <div class="dialog-box">
+        <div class="dialog-header">
+          <div>
+            <div class="dialog-title">
+              <span>📍 在酒店，白家月给王一飞发信息。</span>
+            </div>
+            <div class="opt-arti" style="font-size:0.8rem; color:#64748b; margin-top:0.2rem;">
+              (At the hotel, Bai Jiayue was sending a message to Wang Yifei / Di hotel, Bai Jiayue mengirim pesan kepada Wang Yifei.)
+            </div>
+          </div>
+        </div>
+
+        <div style="text-align:center;">
+          <img src="images/bab16-text4.jpg" alt="Teks 4 Bab 16 - 北京烤鸭" style="max-width:480px; width:100%; height:auto; border-radius:12px; border:1px solid var(--border); box-shadow:0 3px 10px rgba(0,0,0,0.06);" />
+        </div>
+
+        <!-- Listening True/False 1-7 -->
+        <div style="background:#fffbeb; border:1px solid #fde68a; border-radius:12px; padding:1rem 1.15rem; display:flex; flex-direction:column; gap:0.75rem;">
+          <div style="font-size:0.86rem; font-weight:700; color:#92400e;">🎧 听两遍课文，判断正误 · Benar / Salah (🔊 1-7):</div>
+
+          <div style="background:#fff; border:1px solid var(--border); border-radius:10px; padding:0.7rem 0.9rem; cursor:pointer;" onclick="playWord('王老师到北京了，是她姐姐来接的她。','Wáng lǎoshī dào Běijīng le, shì tā jiějie lái jiē de tā.')">
+            <div class="bubble-pinyin" style="margin-top:0; font-size:0.83rem; font-weight:600; color:#b45309;">Wáng lǎoshī dào Běijīng le, shì tā jiějie lái jiē de tā.</div>
+            <div class="bubble-hanzi" style="font-size:1.08rem; font-weight:700;">（1）王老师到北京了，是她姐姐来接的她。 <span style="display:inline-block; background:#fef2f2; color:#dc2626; border:1px solid #fca5a5; border-radius:6px; padding:0.05rem 0.45rem; font-size:0.8rem; margin-left:0.35rem;">✗ Salah (False)</span></div>
+            <div class="bubble-arti" style="font-size:0.8rem;"><strong>Arti &amp; Penjelasan:</strong> Guru Wang tiba di Beijing, kakak perempuannya yang menjemputnya. → <strong>Salah</strong>, karena yang datang ke Beijing dan dijemput oleh kakak Guru Wang adalah <strong>Bai Jiayue dan Annie</strong>.</div>
+          </div>
+
+          <div style="background:#fff; border:1px solid var(--border); border-radius:10px; padding:0.7rem 0.9rem; cursor:pointer;" onclick="playWord('白家月现在要去饭店吃北京烤鸭。','Bái Jiāyuè xiànzài yào qù fàndiàn chī Běijīng Kǎoyā.')">
+            <div class="bubble-pinyin" style="margin-top:0; font-size:0.83rem; font-weight:600; color:#b45309;">Bái Jiāyuè xiànzài yào qù fàndiàn chī Běijīng Kǎoyā.</div>
+            <div class="bubble-hanzi" style="font-size:1.08rem; font-weight:700;">（2）白家月现在要去饭店吃北京烤鸭。 <span style="display:inline-block; background:#fef2f2; color:#dc2626; border:1px solid #fca5a5; border-radius:6px; padding:0.05rem 0.45rem; font-size:0.8rem; margin-left:0.35rem;">✗ Salah (False)</span></div>
+            <div class="bubble-arti" style="font-size:0.8rem;"><strong>Arti &amp; Penjelasan:</strong> Bai Jiayue sekarang hendak pergi ke restoran makan Bebek Panggang Beijing. → <strong>Salah</strong>, karena Wang Yixue <strong>sudah</strong> mentraktir mereka makan Bebek Panggang Beijing (“她请我们吃了北京烤鸭”).</div>
+          </div>
+        </div>
+
+        <!-- Isi Pesan Teks 4 -->
+        <div class="dialog-body">
+          <div class="dialog-line">
+            <div class="avatar av-bai">白</div>
+            <div class="bubble-wrap" style="max-width: 90%;">
+              <div class="speaker-name">
+                <span class="speaker-hanzi">白家月</span>
+                <span class="speaker-pinyin">Bái Jiāyuè → 王老师 (Pesan Teks)</span>
+              </div>
+              <div class="bubble" onclick="playWord('王老师，我们已经到北京了，是您姐姐来接的我们。她请我们吃了北京烤鸭，还给我们介绍了很多东西。我们的中文不太好，有时不太懂她的意思。','Wáng lǎoshī, wǒmen yǐjīng dào Běijīng le, shì nín jiějie lái jiē de wǒmen. Tā qǐng wǒmen chīle Běijīng Kǎoyā, hái gěi wǒmen jièshàole hěn duō dōngxi. Wǒmen de Zhōngwén bú tài hǎo, yǒushí bú tài dǒng tā de yìsi.')">
+                <div class="bubble-pinyin">Wáng lǎoshī, wǒmen yǐjīng dào Běijīng le, shì nín jiějie lái jiē de wǒmen. Tā qǐng wǒmen chīle Běijīng Kǎoyā, hái gěi wǒmen jièshàole hěn duō dōngxi. Wǒmen de Zhōngwén bú tài hǎo, yǒushí bú tài dǒng tā de yìsi.</div>
+                <div class="bubble-hanzi">王老师，我们已经到北京了，是您姐姐来接的我们。她请我们吃了北京烤鸭，还给我们介绍了很多东西。我们的中文不太好，有时不太懂她的意思。</div>
+                <div class="bubble-arti">Ibu Guru Wang, kami sudah tiba di Beijing, kakak perempuan Anda yang datang menjemput kami. Beliau mentraktir kami makan Bebek Panggang Beijing, dan juga memperkenalkan/menceritakan banyak hal kepada kami. Bahasa Mandarin kami belum begitu baik, kadang-kadang kurang memahami maksud beliau.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Kosakata Baru Teks 4 (生词 1-8) -->
+        <div class="sub-breakdown">
+          <div class="sub-title">📖 Kosakata Baru Teks 4 · 生词 New Words 🔊 1-8 (Kata 11 – 14 &amp; Nama Khusus)</div>
+          <div class="breakdown-grid">
+            <div class="word-card" onclick="playWord('介绍','jièshào')">
+              <div class="word-char">介绍</div>
+              <div class="word-pinyin">jiè shào</div>
+              <div class="word-arti">v. memperkenalkan / menjelaskan (introduce)</div>
+            </div>
+            <div class="word-card" onclick="playWord('有时','yǒushí')">
+              <div class="word-char">有时</div>
+              <div class="word-pinyin">yǒu shí</div>
+              <div class="word-arti">adv. kadang-kadang (sometimes)</div>
+            </div>
+            <div class="word-card" onclick="playWord('懂','dǒng')">
+              <div class="word-char">懂</div>
+              <div class="word-pinyin">dǒng</div>
+              <div class="word-arti">v. mengerti / paham (understand; know)</div>
+            </div>
+            <div class="word-card" onclick="playWord('意思','yìsi')">
+              <div class="word-char">意思</div>
+              <div class="word-pinyin">yì si</div>
+              <div class="word-arti">n. arti / maksud (meaning; idea)</div>
+            </div>
+            <div class="word-card" onclick="playWord('北京烤鸭','Běijīng Kǎoyā')" style="border-top-color:#b45309; background:#fffbeb;">
+              <div class="word-char">北京烤鸭</div>
+              <div class="word-pinyin">Běi jīng Kǎo yā</div>
+              <div class="word-arti">专有名词 · Bebek Panggang Beijing (Peking Duck)</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Reading Comprehension Teks 4 -->
+        <div style="border-top:1.5px dashed var(--border); padding-top:1rem; display:flex; flex-direction:column; gap:0.85rem;">
+          <div style="font-size:0.88rem; font-weight:700; color:#92400e;">🟥 朗读课文，读后选择正确答案 · Pemahaman Bacaan Teks 4:</div>
+
+          <div class="classroom-item" style="border-left:4px solid var(--primary);">
+            <div class="item-body">
+              <div style="cursor:pointer;" onclick="playWord('王老师的姐姐请白家月吃什么了？','Wáng lǎoshī de jiějie qǐng Bái Jiāyuè chī shénme le?')">
+                <div class="bubble-pinyin" style="margin-top:0; font-size:0.85rem; font-weight:600; color:#b45309;">Wáng lǎoshī de jiějie qǐng Bái Jiāyuè chī shénme le?</div>
+                <div class="bubble-hanzi" style="font-size:1.12rem; font-weight:700;">（1）王老师的姐姐请白家月吃什么了？</div>
+              </div>
+              <div class="bubble-arti" style="font-size:0.8rem;"><strong>Arti:</strong> Kakak perempuan Guru Wang mentraktir Bai Jiayue makan apa?</div>
+              <div class="quiz-options" style="margin-top:0.55rem; font-size:0.86rem; display:flex; gap:0.6rem; flex-wrap:wrap;">
+                <span style="background:#fff; padding:0.35rem 0.75rem; border-radius:8px; border:1px solid var(--border); cursor:pointer;" onclick="playWord('面包','miànbāo')">
+                  A. <span class="color-pair"><strong class="obj-hz">面包</strong> <span class="obj-py">miàn bāo</span></span> <span class="opt-arti">= roti</span>
+                </span>
+                <span style="background:#fff; padding:0.35rem 0.75rem; border-radius:8px; border:1px solid var(--border); cursor:pointer;" onclick="playWord('饺子','jiǎozi')">
+                  B. <span class="color-pair"><strong class="obj-hz">饺子</strong> <span class="obj-py">jiǎo zi</span></span> <span class="opt-arti">= pangsit / jiaozi</span>
+                </span>
+                <span style="background:#ecfdf5; padding:0.35rem 0.75rem; border-radius:8px; border:1.5px solid #059669; font-weight:700; color:#059669; cursor:pointer;" onclick="playWord('北京烤鸭','Běijīng Kǎoyā')">
+                  C. <span class="color-pair"><strong class="obj-hz">北京烤鸭</strong> <span class="obj-py">Běi jīng Kǎo yā</span></span> ✓ <span class="opt-arti">(Bebek Panggang Beijing)</span>
+                </span>
+              </div>
+            </div>
+          </div>
+
+          <div class="classroom-item" style="border-left:4px solid var(--primary);">
+            <div class="item-body">
+              <div style="cursor:pointer;" onclick="playWord('白家月为什么不懂王老师姐姐的意思？','Bái Jiāyuè wèi shénme bù dǒng Wáng lǎoshī jiějie de yìsi?')">
+                <div class="bubble-pinyin" style="margin-top:0; font-size:0.85rem; font-weight:600; color:#b45309;">Bái Jiāyuè wèi shénme bù dǒng Wáng lǎoshī jiějie de yìsi?</div>
+                <div class="bubble-hanzi" style="font-size:1.12rem; font-weight:700;">（2）白家月为什么不懂王老师姐姐的意思？</div>
+              </div>
+              <div class="bubble-arti" style="font-size:0.8rem;"><strong>Arti:</strong> Mengapa Bai Jiayue tidak memahami maksud kakak perempuan Guru Wang?</div>
+              <div class="quiz-options" style="margin-top:0.55rem; font-size:0.86rem; display:flex; gap:0.6rem; flex-wrap:wrap;">
+                <span style="background:#fff; padding:0.35rem 0.75rem; border-radius:8px; border:1px solid var(--border); cursor:pointer;" onclick="playWord('她不会中文','tā bú huì Zhōngwén')">
+                  A. <span class="color-pair"><strong class="obj-hz">她不会中文</strong> <span class="obj-py">tā bú huì Zhōng wén</span></span> <span class="opt-arti">= dia tidak bisa bahasa Mandarin</span>
+                </span>
+                <span style="background:#ecfdf5; padding:0.35rem 0.75rem; border-radius:8px; border:1.5px solid #059669; font-weight:700; color:#059669; cursor:pointer;" onclick="playWord('她的中文不太好','tā de Zhōngwén bú tài hǎo')">
+                  B. <span class="color-pair"><strong class="obj-hz">她的中文不太好</strong> <span class="obj-py">tā de Zhōng wén bú tài hǎo</span></span> ✓ <span class="opt-arti">(Mandarinnya belum begitu baik)</span>
+                </span>
+                <span style="background:#fff; padding:0.35rem 0.75rem; border-radius:8px; border:1px solid var(--border); cursor:pointer;" onclick="playWord('没有王老师帮忙','méiyǒu Wáng lǎoshī bāngmáng')">
+                  C. <span class="color-pair"><strong class="obj-hz">没有王老师帮忙</strong> <span class="obj-py">méi yǒu Wáng lǎo shī bāng máng</span></span> <span class="opt-arti">= tidak ada Guru Wang membantu</span>
+                </span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- ── SECTION 15: COMPREHENSIVE EXERCISES (综合练习) ── -->
+    <div>
+      <div class="section-title">✍️ Latihan Komprehensif · 综合练习 Comprehensive Exercises</div>
+      <div class="classroom-box" style="border-left: 5px solid #8e44ad;">
+        <div class="classroom-header">
+          <div class="avatar" style="background: linear-gradient(135deg, #8e44ad, #5b2c6f); color:#fff;">练</div>
+          <div class="classroom-intro">
+            <div class="classroom-badge" style="background:#f3e8ff; color:#6b21a8;">综合练习 · Comprehensive Exercises</div>
+            <div class="classroom-desc">
+              🟥 <strong>选词填空。</strong> Choose the proper words to fill in the blanks (Kalimat lengkap dengan kata pilihan A–E).<br/>
+              🟥 <strong>用本课新学的词语和语言点描述图片。</strong> Describe the pictures using newly-learned words &amp; grammar points.
+            </div>
+          </div>
+        </div>
+
+        <div style="text-align:center;">
+          <img src="images/bab16-exercises.png" alt="Comprehensive Exercises Bab 16 - 综合练习" style="max-width:540px; width:100%; height:auto; border-radius:10px; border:1px solid var(--border); box-shadow:0 3px 10px rgba(0,0,0,0.06);" />
+        </div>
+
+        <!-- Bank Kata Pilihan A - E -->
+        <div class="selection-box" style="background:#faf5ff; border-color:#d8b4fe;">
+          <div class="selection-box-title" style="color:#6b21a8;">
+            <span>🧩</span>
+            <span>Bank Kata Pilihan (A – E):</span>
+          </div>
+          <div class="selection-grid">
+            <div class="selection-item" style="border-color:#e9d5ff;" onclick="playWord('帮忙','bāngmáng')">
+              <span class="selection-letter" style="background:#f3e8ff; color:#6b21a8;">A</span>
+              <div><span class="color-pair"><strong class="obj-hz">帮忙</strong> <span class="obj-py">bāng máng</span></span> <span class="opt-arti">= membantu / menolong</span></div>
+            </div>
+            <div class="selection-item" style="border-color:#e9d5ff;" onclick="playWord('已经','yǐjīng')">
+              <span class="selection-letter" style="background:#f3e8ff; color:#6b21a8;">B</span>
+              <div><span class="color-pair"><strong class="obj-hz">已经</strong> <span class="obj-py">yǐ jīng</span></span> <span class="opt-arti">= sudah / telah</span></div>
+            </div>
+            <div class="selection-item" style="border-color:#e9d5ff;" onclick="playWord('意思','yìsi')">
+              <span class="selection-letter" style="background:#f3e8ff; color:#6b21a8;">C</span>
+              <div><span class="color-pair"><strong class="obj-hz">意思</strong> <span class="obj-py">yì si</span></span> <span class="opt-arti">= arti / maksud</span></div>
+            </div>
+            <div class="selection-item" style="border-color:#e9d5ff;" onclick="playWord('介绍','jièshào')">
+              <span class="selection-letter" style="background:#f3e8ff; color:#6b21a8;">D</span>
+              <div><span class="color-pair"><strong class="obj-hz">介绍</strong> <span class="obj-py">jiè shào</span></span> <span class="opt-arti">= memperkenalkan</span></div>
+            </div>
+            <div class="selection-item" style="border-color:#e9d5ff;" onclick="playWord('有时','yǒushí')">
+              <span class="selection-letter" style="background:#f3e8ff; color:#6b21a8;">E</span>
+              <div><span class="color-pair"><strong class="obj-hz">有时</strong> <span class="obj-py">yǒu shí</span></span> <span class="opt-arti">= kadang-kadang</span></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="classroom-list">
+          <!-- Soal 1 -->
+          <div class="classroom-item" style="border-left:4px solid #8e44ad;">
+            <div class="item-title">
+              <span class="item-number" style="background:#8e44ad; font-family:'Poppins', sans-serif;">1</span>
+              <span>Kalimat Lengkap 1 · Pilihan Tepat: <strong>E.</strong> <span class="color-pair"><strong class="obj-hz">有时</strong> <span class="obj-py">yǒu shí</span></span></span>
+            </div>
+            <div class="item-body" style="cursor:pointer;" onclick="playWord('我有时去电影院看个电影。','Wǒ yǒushí qù diànyǐngyuàn kàn gè diànyǐng.')">
+              <div style="background:#f8fafc; border-radius:8px; padding:0.7rem 0.9rem; border:1px solid var(--border);">
+                <div class="bubble-pinyin" style="margin-top:0; font-size:0.85rem; font-weight:600; color:#8e44ad;">Wǒ yǒushí qù diànyǐngyuàn kàn gè diànyǐng.</div>
+                <div class="bubble-hanzi" style="font-size:1.12rem; font-weight:700;">👉 我<u>有时</u>去电影院看个电影。</div>
+                <div class="bubble-arti" style="font-size:0.8rem;">→ <strong>Arti:</strong> Saya kadang-kadang pergi ke bioskop menonton film.</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Soal 2 -->
+          <div class="classroom-item" style="border-left:4px solid #8e44ad;">
+            <div class="item-title">
+              <span class="item-number" style="background:#8e44ad; font-family:'Poppins', sans-serif;">2</span>
+              <span>Kalimat Lengkap 2 · Pilihan Tepat: <strong>C.</strong> <span class="color-pair"><strong class="obj-hz">意思</strong> <span class="obj-py">yì si</span></span></span>
+            </div>
+            <div class="item-body" style="display:flex; flex-direction:column; gap:0.5rem;">
+              <div style="background:#f8fafc; border-radius:8px; padding:0.7rem 0.9rem; border:1px solid var(--border); cursor:pointer;" onclick="playWord('上课要多听、多说，你懂我的意思吗？','Shàngkè yào duō tīng, duō shuō, nǐ dǒng wǒ de yìsi ma?')">
+                <div class="bubble-pinyin" style="margin-top:0; font-size:0.85rem; font-weight:600; color:#8e44ad;">Shàngkè yào duō tīng, duō shuō, nǐ dǒng wǒ de yìsi ma?</div>
+                <div class="bubble-hanzi" style="font-size:1.12rem; font-weight:700;">👉 上课要多听、多说，你懂我的<u>意思</u>吗？</div>
+                <div class="bubble-arti" style="font-size:0.8rem;">→ <strong>Arti:</strong> Di kelas harus banyak mendengar dan banyak berbicara, apakah kamu mengerti maksud saya?</div>
+              </div>
+              <div style="background:#fffbeb; border:1px solid #fcd34d; border-radius:8px; padding:0.6rem 0.85rem; font-size:0.82rem; color:#78350f;">
+                <strong>💡 小语助力 Xiaoyu's Tip:</strong> 连用 <span class="color-pair"><strong class="obj-hz">“多听、多说”</strong> <span class="obj-py">duō tīng, duō shuō</span></span> 表示反复多次地听和说。<br/>
+                <span class="opt-arti">(Penggunaan berulang “多听、多说” menyatakan melakukan kegiatan mendengarkan dan berbicara berulang-ulang / sesering mungkin.)</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Soal 3 -->
+          <div class="classroom-item" style="border-left:4px solid #8e44ad;">
+            <div class="item-title">
+              <span class="item-number" style="background:#8e44ad; font-family:'Poppins', sans-serif;">3</span>
+              <span>Kalimat Lengkap 3 · Pilihan Tepat: <strong>B.</strong> <span class="color-pair"><strong class="obj-hz">已经</strong> <span class="obj-py">yǐ jīng</span></span></span>
+            </div>
+            <div class="item-body" style="cursor:pointer;" onclick="playWord('我很喜欢北京，这已经是我第三次来北京了。','Wǒ hěn xǐhuan Běijīng, zhè yǐjīng shì wǒ dì-sān cì lái Běijīng le.')">
+              <div style="background:#f8fafc; border-radius:8px; padding:0.7rem 0.9rem; border:1px solid var(--border);">
+                <div class="bubble-pinyin" style="margin-top:0; font-size:0.85rem; font-weight:600; color:#8e44ad;">Wǒ hěn xǐhuan Běijīng, zhè yǐjīng shì wǒ dì-sān cì lái Běijīng le.</div>
+                <div class="bubble-hanzi" style="font-size:1.12rem; font-weight:700;">👉 我很喜欢北京，这<u>已经</u>是我第三次来北京了。</div>
+                <div class="bubble-arti" style="font-size:0.8rem;">→ <strong>Arti:</strong> Saya sangat suka Beijing, ini sudah kali ketiga saya datang ke Beijing.</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Soal 4 -->
+          <div class="classroom-item" style="border-left:4px solid #8e44ad;">
+            <div class="item-title">
+              <span class="item-number" style="background:#8e44ad; font-family:'Poppins', sans-serif;">4</span>
+              <span>Dialog Lengkap 4 · Pilihan Tepat: <strong>D.</strong> <span class="color-pair"><strong class="obj-hz">介绍</strong> <span class="obj-py">jiè shào</span></span></span>
+            </div>
+            <div class="item-body" style="cursor:pointer;" onclick="playWord('安妮，我给你介绍一下，这是我的中国朋友李文。你好，李文。认识你很高兴。','Ānnī, wǒ gěi nǐ jièshào yíxià, zhè shì wǒ de Zhōngguó péngyou Lǐ Wén. Nǐ hǎo, Lǐ Wén. Rènshi nǐ hěn gāoxìng.')">
+              <div style="background:#f8fafc; border-radius:8px; padding:0.7rem 0.9rem; border:1px solid var(--border);">
+                <div class="bubble-pinyin" style="margin-top:0; font-size:0.85rem; font-weight:600; color:#8e44ad;">A: Ānnī, wǒ gěi nǐ jièshào yíxià, zhè shì wǒ de Zhōngguó péngyou Lǐ Wén. / B: Nǐ hǎo, Lǐ Wén. Rènshi nǐ hěn gāoxìng.</div>
+                <div class="bubble-hanzi" style="font-size:1.12rem; font-weight:700;">👉 A: 安妮，我给你<u>介绍</u>一下，这是我的中国朋友李文。 / B: 你好，李文。认识你很高兴。</div>
+                <div class="bubble-arti" style="font-size:0.8rem;">→ <strong>Arti:</strong> A: Annie, saya kenalkan sebentar, ini teman Tiongkok saya Li Wen. / B: Halo, Li Wen. Senang mengenalmu.</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Soal 5 -->
+          <div class="classroom-item" style="border-left:4px solid #8e44ad;">
+            <div class="item-title">
+              <span class="item-number" style="background:#8e44ad; font-family:'Poppins', sans-serif;">5</span>
+              <span>Dialog Lengkap 5 · Pilihan Tepat: <strong>A.</strong> <span class="color-pair"><strong class="obj-hz">帮忙</strong> <span class="obj-py">bāng máng</span></span></span>
+            </div>
+            <div class="item-body" style="cursor:pointer;" onclick="playWord('今天的工作太多了！那你找个人来帮忙吧。','Jīntiān de gōngzuò tài duō le! Nà nǐ zhǎo gè rén lái bāngmáng ba.')">
+              <div style="background:#f8fafc; border-radius:8px; padding:0.7rem 0.9rem; border:1px solid var(--border);">
+                <div class="bubble-pinyin" style="margin-top:0; font-size:0.85rem; font-weight:600; color:#8e44ad;">A: Jīntiān de gōngzuò tài duō le! / B: Nà nǐ zhǎo gè rén lái bāngmáng ba.</div>
+                <div class="bubble-hanzi" style="font-size:1.12rem; font-weight:700;">👉 A: 今天的工作太多了！ / B: 那你找个人来<u>帮忙</u>吧。</div>
+                <div class="bubble-arti" style="font-size:0.8rem;">→ <strong>Arti:</strong> A: Pekerjaan hari ini terlalu banyak! / B: Kalau begitu kamu cari seseorang untuk membantu saja.</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Bagian Deskripsi Gambar -->
+          <div class="classroom-item" style="border-left:4px solid var(--primary);">
+            <div class="item-title">
+              <span class="item-number">6</span>
+              <span>🖼️ Deskripsi Gambar · 用本课新学的词语和语言点描述图片</span>
+            </div>
+            <div class="item-body" style="display:flex; flex-direction:column; gap:0.65rem;">
+              <div style="background:#fffbeb; border:1px solid #fde68a; border-radius:10px; padding:0.75rem 0.95rem; cursor:pointer;" onclick="playWord('他们是开车去旅游的。','Tāmen shì kāichē qù lǚyóu de.')">
+                <div style="font-size:0.84rem; margin-bottom:0.25rem; color:#92400e;"><strong>Gambar 1</strong> <span class="opt-arti">(Keluarga berjalan menuju mobil van dengan koper saat senja):</span></div>
+                <div class="bubble-pinyin" style="margin-top:0; font-size:0.85rem; font-weight:600; color:#b45309;">Tāmen shì kāichē qù lǚyóu de.</div>
+                <div class="bubble-hanzi" style="font-size:1.12rem; font-weight:700;">👉 他们是开车去旅游的。</div>
+                <div class="bubble-arti" style="font-size:0.8rem;">→ <strong>Arti:</strong> Mereka pergi berwisata dengan menyetir mobil. (Pola: <strong>是……的</strong> + <strong>旅游</strong>)</div>
+              </div>
+
+              <div style="background:#fffbeb; border:1px solid #fde68a; border-radius:10px; padding:0.75rem 0.95rem; cursor:pointer;" onclick="playWord('妈妈请孩子们吃饭。','Māma qǐng háizimen chīfàn.')">
+                <div style="font-size:0.84rem; margin-bottom:0.25rem; color:#92400e;"><strong>Gambar 2</strong> <span class="opt-arti">(Ibu menyajikan hidangan di meja makan untuk anak-anak):</span></div>
+                <div class="bubble-pinyin" style="margin-top:0; font-size:0.85rem; font-weight:600; color:#b45309;">Māma qǐng háizimen chīfàn.</div>
+                <div class="bubble-hanzi" style="font-size:1.12rem; font-weight:700;">👉 妈妈请孩子们吃饭。</div>
+                <div class="bubble-arti" style="font-size:0.8rem;">→ <strong>Arti:</strong> Ibu mengundang/mengajak anak-anak makan. (Pola 兼语句: <strong>请 / 让 / 叫 + 孩子们 + 吃饭</strong>)</div>
+              </div>
+
+              <div style="background:#fffbeb; border:1px solid #fde68a; border-radius:10px; padding:0.75rem 0.95rem; cursor:pointer;" onclick="playWord('他们是坐飞机去的。','Tāmen shì zuò fēijī qù de.')">
+                <div style="font-size:0.84rem; margin-bottom:0.25rem; color:#92400e;"><strong>Gambar 3</strong> <span class="opt-arti">(Dua orang menarik koper berjalan menuju pesawat terbang):</span></div>
+                <div class="bubble-pinyin" style="margin-top:0; font-size:0.85rem; font-weight:600; color:#b45309;">Tāmen shì zuò fēijī qù de.</div>
+                <div class="bubble-hanzi" style="font-size:1.12rem; font-weight:700;">👉 他们是坐飞机去的。</div>
+                <div class="bubble-arti" style="font-size:0.8rem;">→ <strong>Arti:</strong> Mereka pergi naik pesawat terbang. (Pola: <strong>是 + 坐飞机 + 去的</strong>)</div>
+              </div>
+
+              <div style="background:#fffbeb; border:1px solid #fde68a; border-radius:10px; padding:0.75rem 0.95rem; cursor:pointer;" onclick="playWord('她是七点起床的。','Tā shì qī diǎn qǐchuáng de.')">
+                <div style="font-size:0.84rem; margin-bottom:0.25rem; color:#92400e;"><strong>Gambar 4</strong> <span class="opt-arti">(Wanita meregangkan tangan bangun tidur dengan jam weker pukul 07.00):</span></div>
+                <div class="bubble-pinyin" style="margin-top:0; font-size:0.85rem; font-weight:600; color:#b45309;">Tā shì qī diǎn qǐchuáng de.</div>
+                <div class="bubble-hanzi" style="font-size:1.12rem; font-weight:700;">👉 她是七点起床的。</div>
+                <div class="bubble-arti" style="font-size:0.8rem;">→ <strong>Arti:</strong> Dia bangun tidur pada pukul 7. (Pola: <strong>是 + 七点 + 起床的</strong>)</div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- ══ TOGGLE CONTROLS (DI PALING BAWAH) ══ -->
+  <div class="dialog-toolbar">
+    <div class="toolbar-title">
+      <span class="icon">⚙️</span>
+      <span>Bantuan:</span>
+    </div>
+    <div class="toolbar-buttons">
+      <button id="btnPinyin" class="toggle-switch-btn active" onclick="togglePinyin()" title="Tampilkan / Sembunyikan Pinyin">🔤</button>
+      <button id="btnArti" class="toggle-switch-btn active" onclick="toggleArti()" title="Tampilkan / Sembunyikan Arti Kalimat">🇮🇩</button>
+      <button id="btnVocab" class="toggle-switch-btn active" onclick="toggleVocab()" title="Tampilkan / Sembunyikan Arti Per Kata">📖</button>
+      <button id="btnColor" class="toggle-switch-btn active" onclick="toggleColor()" title="Warna-warni Hanzi &amp; Pinyin">🎨</button>
+    </div>
+  </div>
+
+  <!-- ══ SCRIPT ENGINE BAKU (STANDAR CLAUDE.MD) ══ -->
+  <script>
+    const COLOR_PALETTE = [
+      '#e11d48', '#16a34a', '#2563eb', '#ea580c', '#7c3aed',
+      '#0891b2', '#c026d3', '#ca8a04', '#4f46e5', '#059669',
+      '#d97706', '#db2777', '#0284c7', '#9333ea', '#65a30d'
+    ];
+
+    const _A = '[aāáǎàĀÁǍÀɑ]', _O = '[oōóǒòŌÓǑÒ]', _E = '[eēéěèĒÉĚÈ]', _I = '[iīíǐìĪÍǏÌ]', _U = '[uūúǔùŪÚǓÙ]', _V = '[üǖǘǚǜǕǗǙǛv]';
+    const _VOWEL_LOOK = '(?![aāáǎàōóǒòēéěèīíǐìūúǔùüǖǘǚǜĀÁǍÀŌÓǑÒĒÉĚÈĪÍǏÌŪÚǓÙǕǗǙǛv])';
+    const _NG = 'ng' + _VOWEL_LOOK;
+    const _N  = 'n' + _VOWEL_LOOK;
+    const _R  = 'r' + _VOWEL_LOOK;
+    const _finals = [
+      _I+_A+_NG, _I+_O+_NG, _U+_A+_NG, _U+_E+_NG,
+      _I+_A+_N, _I+_A+_O, _I+_NG, _U+_A+'i', _U+_A+_N, _U+_E+_N,
+      _A+_NG, _E+_NG, _O+_NG,
+      _A+'i', _E+'i', _A+_O, _O+_U, _A+_N, _E+_N,
+      _I+_A, _I+_E, _I+_N, _I+_U, _U+_A, _U+_O, _U+_E, _U+_I, _U+_N,
+      '[üÜv]'+_E, _E+_R,
+      _A, _O, _E, _I, _U, _V
+    ];
+    const PINYIN_SYLL_RE = new RegExp(
+      '^(?:zh|ch|sh|[bpmfdtnlgkhjqxrzcsyw])?(?:' + _finals.join('|') + ')(?:' + _R + ')?',
+      'i'
+    );
+
+    function isHanziChar(ch) {
+      const code = ch.charCodeAt(0);
+      return code === 0x3007 || (code >= 0x4E00 && code <= 0x9FFF) || (code >= 0x3400 && code <= 0x4DBF);
+    }
+
+    function colorizePair(hanziText, pinyinText, charColorMap) {
+      if (!hanziText || !pinyinText) return { hanzi: hanziText, pinyin: pinyinText };
+
+      const cleanHanzi = hanziText.replace(/<[^>]+>/g, '');
+      const hzItems = [];
+      let prevColor = null;
+
+      for (const ch of cleanHanzi) {
+        if (isHanziChar(ch)) {
+          let chosenColor = charColorMap[ch];
+          if (!chosenColor || chosenColor === prevColor) {
+            let baseIdx = Object.keys(charColorMap).length;
+            let candidate = COLOR_PALETTE[baseIdx % COLOR_PALETTE.length];
+            let offset = 0;
+            while (candidate === prevColor && offset < COLOR_PALETTE.length) {
+              offset++;
+              candidate = COLOR_PALETTE[(baseIdx + offset) % COLOR_PALETTE.length];
+            }
+            chosenColor = candidate;
+            if (!charColorMap[ch]) {
+              charColorMap[ch] = chosenColor;
+            }
+          }
+          hzItems.push({ ch, color: chosenColor });
+          prevColor = chosenColor;
+        }
+      }
+
+      if (!hzItems.length) return { hanzi: hanziText, pinyin: pinyinText };
+
+      let outHz = '';
+      let hzAssignIdx = 0;
+      let remHz = hanziText;
+      while (remHz.length > 0) {
+        const tagM = remHz.match(/^<[^>]+>/);
+        if (tagM) {
+          outHz += tagM[0];
+          remHz = remHz.substring(tagM[0].length);
+          continue;
+        }
+        const ch = remHz[0];
+        if (isHanziChar(ch)) {
+          const item = hzItems[hzAssignIdx++];
+          outHz += '<span style="color:' + item.color + ';font-weight:700;">' + ch + '</span>';
+        } else {
+          outHz += ch;
+        }
+        remHz = remHz.substring(1);
+      }
+
+      let outPy = '';
+      let hzIdx = 0;
+      let remaining = pinyinText;
+
+      while (remaining.length > 0) {
+        const tagMatch = remaining.match(/^<[^>]+>/);
+        if (tagMatch) {
+          outPy += tagMatch[0];
+          remaining = remaining.substring(tagMatch[0].length);
+          continue;
+        }
+
+        const entityMatch = remaining.match(/^&[a-zA-Z0-9#]+;/);
+        if (entityMatch) {
+          outPy += entityMatch[0];
+          remaining = remaining.substring(entityMatch[0].length);
+          continue;
+        }
+
+        const speakerLabelMatch = remaining.match(/^[A-Z]\s*[:：]/);
+        if (speakerLabelMatch) {
+          outPy += speakerLabelMatch[0];
+          remaining = remaining.substring(speakerLabelMatch[0].length);
+          continue;
+        }
+
+        const nonLetterMatch = remaining.match(/^[^a-zA-ZāáǎàōóǒòēéěèīíǐìūúǔùüǖǘǚǜĀÁǍÀŌÓǑÒĒÉĚÈĪÍǏÌŪÚǓÙǕǗǙǛv<&]+/);
+        if (nonLetterMatch) {
+          outPy += nonLetterMatch[0];
+          remaining = remaining.substring(nonLetterMatch[0].length);
+          continue;
+        }
+
+        const match = remaining.match(PINYIN_SYLL_RE);
+        if (match) {
+          const syll = match[0];
+          const isErhua = /r$/i.test(syll) &&
+                          !/^[eēéěè]r$/i.test(syll) &&
+                          hzIdx + 1 < hzItems.length &&
+                          hzItems[hzIdx + 1].ch === '儿';
+          if (isErhua) {
+            const rootSyll = syll.slice(0, -1);
+            const rootItem = hzItems[hzIdx];
+            const erItem = hzItems[hzIdx + 1];
+            outPy += '<span style="color:' + rootItem.color + ';font-weight:700;">' + rootSyll + '</span>' +
+                     '<span style="color:' + erItem.color + ';font-weight:700;">r</span>';
+            hzIdx += 2;
+          } else {
+            const item = hzItems[hzIdx];
+            if (item) {
+              outPy += '<span style="color:' + item.color + ';font-weight:700;">' + syll + '</span>';
+            } else {
+              outPy += syll;
+            }
+            hzIdx++;
+          }
+          remaining = remaining.substring(syll.length);
+        } else {
+          outPy += remaining[0];
+          remaining = remaining.substring(1);
+        }
+      }
+
+      return { hanzi: outHz, pinyin: outPy };
+    }
+
+    function applyColors() {
+      const charColorMap = {};
+
+      document.querySelectorAll('.word-card').forEach(card => {
+        const hzEl = card.querySelector('.word-char');
+        const pyEl = card.querySelector('.word-pinyin');
+        if (!hzEl || !pyEl) return;
+
+        if (!hzEl.dataset.origHtml) hzEl.dataset.origHtml = hzEl.innerHTML;
+        if (!pyEl.dataset.origHtml) pyEl.dataset.origHtml = pyEl.innerHTML;
+
+        const res = colorizePair(hzEl.dataset.origHtml, pyEl.dataset.origHtml, charColorMap);
+        hzEl.innerHTML = res.hanzi;
+        pyEl.innerHTML = res.pinyin;
+      });
+
+      document.querySelectorAll('.speaker-name').forEach(spk => {
+        const hzEl = spk.querySelector('.speaker-hanzi');
+        const pyEl = spk.querySelector('.speaker-pinyin');
+        if (!hzEl || !pyEl) return;
+
+        if (!hzEl.dataset.origHtml) hzEl.dataset.origHtml = hzEl.innerHTML;
+        if (!pyEl.dataset.origHtml) pyEl.dataset.origHtml = pyEl.innerHTML;
+
+        const res = colorizePair(hzEl.dataset.origHtml, pyEl.dataset.origHtml, charColorMap);
+        hzEl.innerHTML = res.hanzi;
+        pyEl.innerHTML = res.pinyin;
+      });
+
+      document.querySelectorAll('.classroom-box, .dialog-box').forEach(box => {
+        box.querySelectorAll('.bubble-hanzi').forEach(hzEl => {
+          let pyEl = null;
+          if (hzEl.previousElementSibling && hzEl.previousElementSibling.classList.contains('bubble-pinyin')) {
+            pyEl = hzEl.previousElementSibling;
+          } else if (hzEl.nextElementSibling && hzEl.nextElementSibling.classList.contains('bubble-pinyin')) {
+            pyEl = hzEl.nextElementSibling;
+          } else {
+            const item = hzEl.closest('.bubble-wrap') || hzEl.parentElement;
+            if (item) pyEl = item.querySelector('.bubble-pinyin');
+          }
+          if (!pyEl) return;
+
+          if (!hzEl.dataset.origHtml) hzEl.dataset.origHtml = hzEl.innerHTML;
+          if (!pyEl.dataset.origHtml) pyEl.dataset.origHtml = pyEl.innerHTML;
+
+          const res = colorizePair(hzEl.dataset.origHtml, pyEl.dataset.origHtml, charColorMap);
+          hzEl.innerHTML = res.hanzi;
+          pyEl.innerHTML = res.pinyin;
+        });
+      });
+
+      document.querySelectorAll('.obj-hz').forEach(hzEl => {
+        const parent = hzEl.closest('.color-pair') || hzEl.parentElement;
+        const pyEl = parent ? parent.querySelector('.obj-py') : null;
+        if (!pyEl) return;
+        if (!hzEl.dataset.origHtml) hzEl.dataset.origHtml = hzEl.innerHTML;
+        if (!pyEl.dataset.origHtml) pyEl.dataset.origHtml = pyEl.innerHTML;
+        const res = colorizePair(hzEl.dataset.origHtml, pyEl.dataset.origHtml, charColorMap);
+        hzEl.innerHTML = res.hanzi;
+        pyEl.innerHTML = res.pinyin;
+      });
+    }
+
+    function removeColors() {
+      const selector = '.bubble-hanzi, .bubble-pinyin, .word-char, .word-pinyin, .speaker-hanzi, .speaker-pinyin, .classroom-box .bubble-hanzi, .classroom-box .bubble-pinyin, .dialog-box .bubble-hanzi, .dialog-box .bubble-pinyin, .obj-hz, .obj-py';
+      document.querySelectorAll(selector).forEach(el => {
+        if (el.dataset.origHtml !== undefined) {
+          el.innerHTML = el.dataset.origHtml;
+        } else if (el.dataset.origText !== undefined) {
+          el.textContent = el.dataset.origText;
+        }
+        el.style.color = '';
+        el.style.fontWeight = '';
+      });
+    }
+
+    function updateToggleUI() {
+      const s = cl => document.body.classList.contains(cl);
+      const set = (id, cls) => {
+        const b = document.getElementById(id);
+        if (!b) return;
+        b.classList.toggle('active', s(cls));
+      };
+      set('btnPinyin', 'show-pinyin');
+      set('btnArti', 'show-arti');
+      set('btnVocab', 'show-vocab');
+      set('btnColor', 'show-color');
+    }
+
+    function togglePinyin() {
+      document.body.classList.toggle('show-pinyin');
+      localStorage.setItem('mandarin_show_pinyin', document.body.classList.contains('show-pinyin') ? '1' : '0');
+      updateToggleUI();
+    }
+
+    function toggleArti() {
+      document.body.classList.toggle('show-arti');
+      localStorage.setItem('mandarin_show_arti', document.body.classList.contains('show-arti') ? '1' : '0');
+      updateToggleUI();
+    }
+
+    function toggleVocab() {
+      const anchor = document.elementFromPoint(window.innerWidth / 2, window.innerHeight / 3);
+      const viewportOffset = anchor ? anchor.getBoundingClientRect().top : 0;
+      document.body.classList.toggle('show-vocab');
+      localStorage.setItem('mandarin_show_vocab', document.body.classList.contains('show-vocab') ? '1' : '0');
+      updateToggleUI();
+      if (anchor) {
+        const docOffsetAfter = anchor.getBoundingClientRect().top + window.scrollY;
+        window.scrollTo({ top: docOffsetAfter - viewportOffset, behavior: 'instant' });
+      }
+    }
+
+    function toggleColor() {
+      document.body.classList.toggle('show-color');
+      const on = document.body.classList.contains('show-color');
+      localStorage.setItem('mandarin_show_color', on ? '1' : '0');
+      on ? applyColors() : removeColors();
+      updateToggleUI();
+    }
+
+    window.addEventListener('DOMContentLoaded', () => {
+      if (localStorage.getItem('mandarin_show_pinyin') === '1' || localStorage.getItem('mandarin_show_pinyin') === null) {
+        document.body.classList.add('show-pinyin');
+      } else {
+        document.body.classList.remove('show-pinyin');
+      }
+      if (localStorage.getItem('mandarin_show_arti') === '1' || localStorage.getItem('mandarin_show_arti') === null) {
+        document.body.classList.add('show-arti');
+      } else {
+        document.body.classList.remove('show-arti');
+      }
+      if (localStorage.getItem('mandarin_show_vocab') !== '0') {
+        document.body.classList.add('show-vocab');
+      } else {
+        document.body.classList.remove('show-vocab');
+      }
+      if (localStorage.getItem('mandarin_show_color') === '1' || localStorage.getItem('mandarin_show_color') === null) {
+        document.body.classList.add('show-color');
+        applyColors();
+      }
+      updateToggleUI();
+    });
+
+    // === Unified Mandarin Neural Voice & Hanzi Audio Engine ===
+    let chineseVoice = null;
+    function getChineseVoice() {
+      if (!('speechSynthesis' in window)) return null;
+      if (chineseVoice) return chineseVoice;
+      const voices = window.speechSynthesis.getVoices();
+      const isMainland = v => /^(zh[-_]CN|cmn[-_]Hans[-_]CN)$/i.test(v.lang);
+      chineseVoice = voices.find(v => isMainland(v) && /Natural|Online|Xiaoxiao|Yunxi|Xiaoyi|Yunjian|Yunyang/i.test(v.name))
+                  || voices.find(v => isMainland(v) && /Google|Ting-?ting/i.test(v.name))
+                  || voices.find(v => isMainland(v))
+                  || voices.find(v => /^(zh|cmn)/i.test(v.lang));
+      return chineseVoice;
+    }
+
+    if ('speechSynthesis' in window) {
+      window.speechSynthesis.onvoiceschanged = () => {
+        chineseVoice = null;
+        getChineseVoice();
+      };
+    }
+
+    const PINYIN_HZ = {
+      'bā':'八','bāngmáng':'帮忙','bù':'不','bùhǎoyìsi':'不好意思','běijīng':'北京','běijīngkǎoyā':'北京烤鸭',
+      'chī':'吃','cì':'次','chūzūchē':'出租车','dǎ':'打','diànhuà':'电话','dōngxi':'东西','dǒng':'懂','duì':'对',
+      'fēijī':'飞机','gěi':'给','gāoxìng':'高兴','hǎo':'好','hǎoyìsi':'好意思','hé':'和','huí':'回',
+      'jīchǎng':'机场','jiějie':'姐姐','jiē':'接','jièshào':'介绍','jiù':'就','jīntiān':'今天',
+      'kǎoyā':'烤鸭','kěyǐ':'可以','lái':'来','lǎoshī':'老师','le':'了','lǐwén':'李文','lǚyóu':'旅游',
+      'ma':'吗','máng':'忙','māma':'妈妈','miànbāo':'面包','míngtiān':'明天',
+      'nà':'那','nǎr':'哪儿','ne':'呢','nǐ':'你','nǐmen':'你们','nín':'您',
+      'péngyou':'朋友','píngguǒ':'苹果','qǐchuáng':'起床','qǐng':'请','qǐngwèn':'请问','qù':'去','qùnián':'去年',
+      'ràng':'让','rènshi':'认识','shéi':'谁','shénme':'什么','shíhou':'时候','shì':'是','shǒujī':'手机','shūdiàn':'书店',
+      'tā':'她','tāmen':'他们','wǎn':'晚','wángyīfēi':'王一飞','wángyīxuě':'王一雪','wǒ':'我','wǒmen':'我们',
+      'xǐhuan':'喜欢','xièxie':'谢谢','xuésheng':'学生','xuéxiào':'学校',
+      'yǐjīng':'已经','yìqǐ':'一起','yìsi':'意思','yǒushí':'有时','yǒushì':'有事',
+      'zàijiàn':'再见','zǎoshang':'早上','zhǎo':'找','zhè':'这','zhōngwén':'中文','zuò':'坐'
+    };
+
+    function _resolveHanzi(text) {
+      if (!text) return '';
+      if (/[\u4e00-\u9fff]/.test(text)) return text;
+      try {
+        const el = window.event && window.event.currentTarget;
+        if (el && el.querySelector) {
+          const hzEl = el.querySelector('.bubble-hanzi, .obj-hz, .word-char, .hanzi');
+          if (hzEl && /[\u4e00-\u9fff]/.test(hzEl.textContent)) {
+            return hzEl.textContent.trim();
+          }
+        }
+      } catch (e) {}
+      const tokens = text.trim().split(/\s+/);
+      let mappedCount = 0;
+      const mapped = tokens.map(tok => {
+        const clean = tok.toLowerCase().replace(/[.,!?;:()"'。，！？]/g, '');
+        if (PINYIN_HZ[clean]) { mappedCount++; return PINYIN_HZ[clean]; }
+        return tok;
+      });
+      return mappedCount > 0 ? mapped.join('') : text;
+    }
+
+    function playWord(hanzi, pinyin) {
+      if (!('speechSynthesis' in window)) return;
+      window.speechSynthesis.cancel();
+      const textToSpeak = hanzi || _resolveHanzi(pinyin);
+      if (!textToSpeak) return;
+      const u = new SpeechSynthesisUtterance(textToSpeak);
+      u.lang = 'zh-CN';
+      u.rate = 0.78;
+      const v = getChineseVoice();
+      if (v) u.voice = v;
+      window.speechSynthesis.speak(u);
+    }
+
+    function playPinyin(text) {
+      playWord(_resolveHanzi(text), text);
+    }
+
+    function playSentence(text) {
+      playPinyin(text);
+    }
+  </script>
+</body>
+</html>

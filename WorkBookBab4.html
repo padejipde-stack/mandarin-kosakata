@@ -921,6 +921,7 @@
       .quiz-options .quiz-arti { font-size: 0.78rem; }
     }
 
+      .bubble-pinyin, .speaker-pinyin, .word-pinyin, .twister-pinyin, .selection-pinyin, .obj-py, .inline-py, .inline-pinyin, .opt-py, .vocab-py, .dialog-py, .dialog5-pinyin, .soal-py, .dialog-soal-py, .soal-option-py, .erhua-py, .pair-py, .match-py, .cloze-py, .pair-box-py, .phonetic-pinyin, .phonetic-pinyin-toned, .tone-opt-pinyin, .quiz-options em, .comp-quiz-badge em { font-style: normal !important; }
   </style>
 </head>
 <body class="show-pinyin show-arti show-vocab">
@@ -2050,7 +2051,7 @@
           <div class="item-content">
             <div style="display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:0.5rem; margin-bottom:0.35rem;">
               <span style="background:#16a34a; color:#fff; font-size:0.72rem; font-weight:800; padding:0.15rem 0.5rem; border-radius:4px; text-transform:uppercase;">例如 (Contoh)</span>
-              <button onclick="playPinyin('Jīntiān tiānqì zěnmeyàng?')" style="cursor:pointer; background:#dcfce7; border:1px solid #86efac; color:#15803d; font-size:0.76rem; font-weight:700; border-radius:6px; padding:0.2rem 0.55rem; display:inline-flex; align-items:center; gap:0.3rem;">
+              <button onclick="playWord('今天天气怎么样？', 'Jīntiān tiānqì zěnmeyàng?')" style="cursor:pointer; background:#dcfce7; border:1px solid #86efac; color:#15803d; font-size:0.76rem; font-weight:700; border-radius:6px; padding:0.2rem 0.55rem; display:inline-flex; align-items:center; gap:0.3rem;">
                 <span>🔊 Putar Audio Pertanyaan</span>
               </button>
             </div>
@@ -2076,7 +2077,7 @@
           <div class="item-content">
             <div style="display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:0.5rem; margin-bottom:0.35rem;">
               <span style="background:#0284c7; color:#fff; font-size:0.72rem; font-weight:800; padding:0.15rem 0.5rem; border-radius:4px;">Soal 4 (Pertanyaan Audio)</span>
-              <button onclick="playPinyin('tā yǒu duōshǎo gè xuéshēng?')" style="cursor:pointer; background:#e0f2fe; border:1px solid #bae6fd; color:#0369a1; font-size:0.76rem; font-weight:700; border-radius:6px; padding:0.2rem 0.55rem; display:inline-flex; align-items:center; gap:0.3rem;">
+              <button onclick="playWord('他有多少个学生？', 'tā yǒu duōshǎo gè xuéshēng?')" style="cursor:pointer; background:#e0f2fe; border:1px solid #bae6fd; color:#0369a1; font-size:0.76rem; font-weight:700; border-radius:6px; padding:0.2rem 0.55rem; display:inline-flex; align-items:center; gap:0.3rem;">
                 <span>🔊 Putar Pertanyaan</span>
               </button>
             </div>
@@ -2104,7 +2105,7 @@
           <div class="item-content">
             <div style="display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:0.5rem; margin-bottom:0.35rem;">
               <span style="background:#0284c7; color:#fff; font-size:0.72rem; font-weight:800; padding:0.15rem 0.5rem; border-radius:4px;">Soal 5 (Pertanyaan Audio)</span>
-              <button onclick="playPinyin('nín nǚér duōdà?')" style="cursor:pointer; background:#e0f2fe; border:1px solid #bae6fd; color:#0369a1; font-size:0.76rem; font-weight:700; border-radius:6px; padding:0.2rem 0.55rem; display:inline-flex; align-items:center; gap:0.3rem;">
+              <button onclick="playWord('您女儿多大？', 'nín nǚér duōdà?')" style="cursor:pointer; background:#e0f2fe; border:1px solid #bae6fd; color:#0369a1; font-size:0.76rem; font-weight:700; border-radius:6px; padding:0.2rem 0.55rem; display:inline-flex; align-items:center; gap:0.3rem;">
                 <span>🔊 Putar Pertanyaan</span>
               </button>
             </div>
@@ -2316,7 +2317,7 @@
           <div class="item-content">
             <div style="display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:0.5rem; margin-bottom:0.45rem;">
               <span style="background:#2563eb; color:#fff; font-size:0.72rem; font-weight:800; padding:0.15rem 0.5rem; border-radius:4px; text-transform:uppercase;">例如 (Contoh)</span>
-              <button onclick="playPinyin('Xiàwǔ wǒ qù chāoshì, wǒ xiǎng mǎi yìxiē shuǐguǒ. Shuōhuà rén xiàwǔ qù nǎlǐ?')" style="cursor:pointer; background:#dbeafe; border:1px solid #93c5fd; color:#1d4ed8; font-size:0.76rem; font-weight:700; border-radius:6px; padding:0.2rem 0.55rem; display:inline-flex; align-items:center; gap:0.3rem;">
+              <button onclick="playWord('下午我去超市，我想买一些水果。问：说话人下午去哪里？', 'Xiàwǔ wǒ qù chāoshì, wǒ xiǎng mǎi yìxiē shuǐguǒ. Shuōhuà rén xiàwǔ qù nǎlǐ?')" style="cursor:pointer; background:#dbeafe; border:1px solid #93c5fd; color:#1d4ed8; font-size:0.76rem; font-weight:700; border-radius:6px; padding:0.2rem 0.55rem; display:inline-flex; align-items:center; gap:0.3rem;">
                 <span>🔊 Putar Audio Contoh</span>
               </button>
             </div>
@@ -2352,7 +2353,7 @@
           <div class="item-content">
             <div style="display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:0.5rem; margin-bottom:0.45rem;">
               <span style="background:#2563eb; color:#fff; font-size:0.72rem; font-weight:800; padding:0.15rem 0.5rem; border-radius:4px;">Soal 9 (Percakapan &amp; Pertanyaan Audio)</span>
-              <button onclick="playPinyin('Wǒ jiào Lǐ Wén, wǒ shì Zhōngguó rén. Shuōhuà rén shì nǎ guó rén?')" style="cursor:pointer; background:#eff6ff; border:1px solid #bfdbfe; color:#1d4ed8; font-size:0.76rem; font-weight:700; border-radius:6px; padding:0.2rem 0.55rem; display:inline-flex; align-items:center; gap:0.3rem;">
+              <button onclick="playWord('我叫李文，我是中国人。说话人是哪国人？', 'Wǒ jiào Lǐ Wén, wǒ shì Zhōngguó rén. Shuōhuà rén shì nǎ guó rén?')" style="cursor:pointer; background:#eff6ff; border:1px solid #bfdbfe; color:#1d4ed8; font-size:0.76rem; font-weight:700; border-radius:6px; padding:0.2rem 0.55rem; display:inline-flex; align-items:center; gap:0.3rem;">
                 <span>🔊 Putar Audio Soal 9</span>
               </button>
             </div>
@@ -2388,7 +2389,7 @@
           <div class="item-content">
             <div style="display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:0.5rem; margin-bottom:0.45rem;">
               <span style="background:#2563eb; color:#fff; font-size:0.72rem; font-weight:800; padding:0.15rem 0.5rem; border-radius:4px;">Soal 10 (Percakapan &amp; Pertanyaan Audio)</span>
-              <button onclick="playPinyin('Wǒ bù jiào Ānnī, wǒ jiào Bái Jiāyuè. Shuōhuà rén jiào shénme míngzi?')" style="cursor:pointer; background:#eff6ff; border:1px solid #bfdbfe; color:#1d4ed8; font-size:0.76rem; font-weight:700; border-radius:6px; padding:0.2rem 0.55rem; display:inline-flex; align-items:center; gap:0.3rem;">
+              <button onclick="playWord('我不叫安妮，我叫白家月。说话人叫什么名字？', 'Wǒ bù jiào Ānnī, wǒ jiào Bái Jiāyuè. Shuōhuà rén jiào shénme míngzi?')" style="cursor:pointer; background:#eff6ff; border:1px solid #bfdbfe; color:#1d4ed8; font-size:0.76rem; font-weight:700; border-radius:6px; padding:0.2rem 0.55rem; display:inline-flex; align-items:center; gap:0.3rem;">
                 <span>🔊 Putar Audio Soal 10</span>
               </button>
             </div>
@@ -2442,7 +2443,7 @@
       <div style="background:#ecfeff; border:1.5px solid #a5f3fc; border-radius:12px; padding:1.1rem 1.25rem; margin-top:1.1rem;">
         <div style="display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:0.5rem; margin-bottom:0.75rem;">
           <span style="background:#0891b2; color:#fff; font-size:0.78rem; font-weight:800; padding:0.2rem 0.6rem; border-radius:6px; text-transform:uppercase;">例如 (Contoh Soal)</span>
-          <button onclick="playPinyin('Wǒ hěn xǐhuān zhè běn shū.')" style="cursor:pointer; background:#cffafe; border:1px solid #67e8f9; color:#0e7490; font-size:0.8rem; font-weight:700; border-radius:6px; padding:0.25rem 0.65rem; display:inline-flex; align-items:center; gap:0.35rem;">
+          <button onclick="playWord('我很喜欢这本书。', 'Wǒ hěn xǐhuān zhè běn shū.')" style="cursor:pointer; background:#cffafe; border:1px solid #67e8f9; color:#0e7490; font-size:0.8rem; font-weight:700; border-radius:6px; padding:0.25rem 0.65rem; display:inline-flex; align-items:center; gap:0.35rem;">
             <span>🔊 Putar Audio Kalimat</span>
           </button>
         </div>
@@ -2485,7 +2486,7 @@
               <span style="background:#0891b2; color:#fff; font-size:0.78rem; font-weight:800; padding:0.2rem 0.6rem; border-radius:6px;">Nomor 11</span>
               <span style="font-weight:700; color:#1e293b; font-size:0.95rem;">Mencocokkan Kalimat &amp; Gambar</span>
             </div>
-            <button onclick="playPinyin('Lǎoshī, nín hǎo!')" style="cursor:pointer; background:#ecfeff; border:1px solid #a5f3fc; color:#0e7490; font-size:0.78rem; font-weight:700; border-radius:6px; padding:0.25rem 0.65rem; display:inline-flex; align-items:center; gap:0.35rem;">
+            <button onclick="playWord('老师，您好！', 'Lǎoshī, nín hǎo!')" style="cursor:pointer; background:#ecfeff; border:1px solid #a5f3fc; color:#0e7490; font-size:0.78rem; font-weight:700; border-radius:6px; padding:0.25rem 0.65rem; display:inline-flex; align-items:center; gap:0.35rem;">
               <span>🔊 Putar Kalimat</span>
             </button>
           </div>
@@ -2525,7 +2526,7 @@
               <span style="background:#0891b2; color:#fff; font-size:0.78rem; font-weight:800; padding:0.2rem 0.6rem; border-radius:6px;">Nomor 12</span>
               <span style="font-weight:700; color:#1e293b; font-size:0.95rem;">Mencocokkan Kalimat &amp; Gambar</span>
             </div>
-            <button onclick="playPinyin('Wǒ jiā yǒu sì kǒu rén.')" style="cursor:pointer; background:#ecfeff; border:1px solid #a5f3fc; color:#0e7490; font-size:0.78rem; font-weight:700; border-radius:6px; padding:0.25rem 0.65rem; display:inline-flex; align-items:center; gap:0.35rem;">
+            <button onclick="playWord('我家有四口人。', 'Wǒ jiā yǒu sì kǒu rén.')" style="cursor:pointer; background:#ecfeff; border:1px solid #a5f3fc; color:#0e7490; font-size:0.78rem; font-weight:700; border-radius:6px; padding:0.25rem 0.65rem; display:inline-flex; align-items:center; gap:0.35rem;">
               <span>🔊 Putar Kalimat</span>
             </button>
           </div>
@@ -2565,7 +2566,7 @@
               <span style="background:#0891b2; color:#fff; font-size:0.78rem; font-weight:800; padding:0.2rem 0.6rem; border-radius:6px;">Nomor 13</span>
               <span style="font-weight:700; color:#1e293b; font-size:0.95rem;">Mencocokkan Kalimat &amp; Gambar</span>
             </div>
-            <button onclick="playPinyin('Wǒ gēge jīnnián 20 suì.')" style="cursor:pointer; background:#ecfeff; border:1px solid #a5f3fc; color:#0e7490; font-size:0.78rem; font-weight:700; border-radius:6px; padding:0.25rem 0.65rem; display:inline-flex; align-items:center; gap:0.35rem;">
+            <button onclick="playWord('我哥哥今年二十岁。', 'Wǒ gēge jīnnián 20 suì.')" style="cursor:pointer; background:#ecfeff; border:1px solid #a5f3fc; color:#0e7490; font-size:0.78rem; font-weight:700; border-radius:6px; padding:0.25rem 0.65rem; display:inline-flex; align-items:center; gap:0.35rem;">
               <span>🔊 Putar Kalimat</span>
             </button>
           </div>
@@ -2674,7 +2675,7 @@
       <div style="background:#f5f3ff; border:1.5px solid #ddd6fe; border-radius:12px; padding:1.1rem 1.25rem; margin-top:1.1rem;">
         <div style="display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:0.5rem; margin-bottom:0.75rem;">
           <span style="background:#7c3aed; color:#fff; font-size:0.78rem; font-weight:800; padding:0.2rem 0.6rem; border-radius:6px; text-transform:uppercase;">例如 (Contoh Soal)</span>
-          <button onclick="playPinyin('Nǐ hē shuǐ ma?')" style="cursor:pointer; background:#ede9fe; border:1px solid #c4b5fd; color:#6d28d9; font-size:0.8rem; font-weight:700; border-radius:6px; padding:0.25rem 0.65rem; display:inline-flex; align-items:center; gap:0.35rem;">
+          <button onclick="playWord('你喝水吗？', 'Nǐ hē shuǐ ma?')" style="cursor:pointer; background:#ede9fe; border:1px solid #c4b5fd; color:#6d28d9; font-size:0.8rem; font-weight:700; border-radius:6px; padding:0.25rem 0.65rem; display:inline-flex; align-items:center; gap:0.35rem;">
             <span>🔊 Putar Pertanyaan</span>
           </button>
         </div>
@@ -2720,7 +2721,7 @@
               <span style="background:#7c3aed; color:#fff; font-size:0.78rem; font-weight:800; padding:0.2rem 0.6rem; border-radius:6px;">Nomor 14</span>
               <span style="font-weight:700; color:#1e293b; font-size:0.95rem;">Pencocokan Tanya-Jawab</span>
             </div>
-            <button onclick="playPinyin('Tā shì shéi?')" style="cursor:pointer; background:#f5f3ff; border:1px solid #ddd6fe; color:#6d28d9; font-size:0.78rem; font-weight:700; border-radius:6px; padding:0.25rem 0.65rem; display:inline-flex; align-items:center; gap:0.35rem;">
+            <button onclick="playWord('她是谁？', 'Tā shì shéi?')" style="cursor:pointer; background:#f5f3ff; border:1px solid #ddd6fe; color:#6d28d9; font-size:0.78rem; font-weight:700; border-radius:6px; padding:0.25rem 0.65rem; display:inline-flex; align-items:center; gap:0.35rem;">
               <span>🔊 Putar Pertanyaan</span>
             </button>
           </div>
@@ -2764,7 +2765,7 @@
               <span style="background:#7c3aed; color:#fff; font-size:0.78rem; font-weight:800; padding:0.2rem 0.6rem; border-radius:6px;">Nomor 15</span>
               <span style="font-weight:700; color:#1e293b; font-size:0.95rem;">Pencocokan Tanya-Jawab</span>
             </div>
-            <button onclick="playPinyin('Nǐ shì Fǎguó rén ma?')" style="cursor:pointer; background:#f5f3ff; border:1px solid #ddd6fe; color:#6d28d9; font-size:0.78rem; font-weight:700; border-radius:6px; padding:0.25rem 0.65rem; display:inline-flex; align-items:center; gap:0.35rem;">
+            <button onclick="playWord('你是法国人吗？', 'Nǐ shì Fǎguó rén ma?')" style="cursor:pointer; background:#f5f3ff; border:1px solid #ddd6fe; color:#6d28d9; font-size:0.78rem; font-weight:700; border-radius:6px; padding:0.25rem 0.65rem; display:inline-flex; align-items:center; gap:0.35rem;">
               <span>🔊 Putar Pertanyaan</span>
             </button>
           </div>
@@ -2808,7 +2809,7 @@
               <span style="background:#7c3aed; color:#fff; font-size:0.78rem; font-weight:800; padding:0.2rem 0.6rem; border-radius:6px;">Nomor 16</span>
               <span style="font-weight:700; color:#1e293b; font-size:0.95rem;">Pencocokan Tanya-Jawab</span>
             </div>
-            <button onclick="playPinyin('Nín érzi duō dà?')" style="cursor:pointer; background:#f5f3ff; border:1px solid #ddd6fe; color:#6d28d9; font-size:0.78rem; font-weight:700; border-radius:6px; padding:0.25rem 0.65rem; display:inline-flex; align-items:center; gap:0.35rem;">
+            <button onclick="playWord('您儿子今年多大？', 'Nín érzi duō dà?')" style="cursor:pointer; background:#f5f3ff; border:1px solid #ddd6fe; color:#6d28d9; font-size:0.78rem; font-weight:700; border-radius:6px; padding:0.25rem 0.65rem; display:inline-flex; align-items:center; gap:0.35rem;">
               <span>🔊 Putar Pertanyaan</span>
             </button>
           </div>
@@ -3646,51 +3647,68 @@
   }
 
   const PINYIN_HZ = {
-    'bā':'八','bái':'白','bān':'班','bāozi':'包子','běn':'本','biān':'边','bīn':'宾','bīng':'冰','bō':'玻','bù':'不',
-    'ca':'擦','cai':'猜','cài':'菜','can':'餐','cang':'仓','cao':'操','ce':'测','cen':'参','ceng':'层',
-    'cha':'茶','chá':'茶','chai':'拆','chan':'产','chǎn':'产','chang':'长','chàng':'唱','chǎng':'场','chao':'超','chǎo':'炒',
-    'che':'车','chē':'车','chen':'陈','cheng':'成','chi':'吃','chī':'吃','chong':'虫','chou':'抽',
-    'chu':'出','chua':'欻','chuan':'穿','chuān':'穿','chuang':'窗','chuáng':'床','chuàng':'创','chuǎng':'闯','chuāng':'窗',
-    'chui':'吹','chun':'春','chūn':'春','chuo':'戳','chūzūchē':'出租车','ci':'次','cong':'从','cóng':'从','cou':'凑',
-    'cu':'粗','cuan':'窜','cui':'催','cun':'村','cūn':'村','cuo':'错',
-    'dà':'大','dí':'笛','dì':'弟','dǐ':'底','dī':'低','diē':'爹','diū':'丢','dōng':'东','dōu':'都','duō':'多',
-    'fāng':'方','fángjiānhào':'房间号','fēi':'飞','fén':'坟','fēn':'分','fó':'佛','fō':'佛','fú':'福','fù':'父','fǔ':'府','fū':'夫',
-    'gāoxìng':'高兴','gè':'个','gē':'哥','gègè':'个个','gēge':'哥哥','gěi':'给','gén':'哏','gèn':'艮','gěn':'哏','gēn':'跟',
-    'gǒng':'拱','gōng':'工','gǒu':'狗','guó':'国',
-    'hán':'寒','hàn':'汉','hǎn':'喊','hān':'憨','hǎo':'好','hén':'痕','hěn':'很','hòu':'后','hún':'魂','huó':'活',
-    'jí':'急','jì':'记','jǐ':'几','jī':'机','jiǎ':'假','jiā':'家','jiàn':'见','jiān':'间','jiāng':'江','jiào':'叫','jiǎo':'饺','jiāo':'教',
-    'jié':'节','jiě':'姐','jiē':'接','jiějie':'姐姐','jīn':'今','jīng':'京','jiōng':'窘','jiù':'就','jiǔ':'九','jiū':'究',
-    'jú':'局','jù':'句','jǔ':'举','jū':'居','juān':'捐','juē':'撅','jūn':'军',
-    'kāi':'开','kàn':'看','kànjiàn':'看见','kànkan':'看看','kè':'课','kǒng':'孔','kuò':'阔',
-    'lǎo':'老','lǎoshī':'老师','lěng':'冷','li':'里','lǐ':'里','lián':'连','liè':'列','liǔ':'柳',
-    'lóu':'楼','lòu':'漏','lǒu':'搂','lōu':'搂','lüè':'略','luò':'落','lǚyóu':'旅游',
-    'mǎi':'买','máng':'忙','māo':'猫','mèimei':'妹妹','méiyǒu':'没有','miàntiáor':'面条儿','mǐfàn':'米饭','míngzi':'名字','miù':'谬',
-    'mō':'摸','mó':'磨','mǒ':'抹','mò':'墨',
-    'nàbiān':'那边','néng':'能','nǐ':'你','nián':'年','niú':'牛','niúnǎi':'牛奶','nǚ':'女','nuó':'挪',
-    'pán':'盘','páng':'旁','pàng':'胖','pǎng':'膀','pāng':'乓','péng':'朋','péngyou':'朋友','pō':'坡',
-    'qī':'七','qiā':'掐','qián':'钱','qiān':'千','qiāng':'枪','qiāo':'敲','qiē':'切','qīn':'亲','qǐng':'请','qīng':'清',
-    'qiōng':'穷','qiú':'球','qiū':'秋','qú':'渠','qù':'去','qǔ':'取','qū':'区','quán':'全','quān':'圈','quē':'缺','qún':'群','qūn':'群',
-    'ran':'然','rang':'让','rao':'绕','re':'热','rè':'热','ren':'人','rén':'人','rěn':'忍','reng':'扔','ri':'日','rì':'日',
-    'rong':'容','rou':'肉','ru':'如','rua':'挼','ruan':'软','rui':'瑞','run':'润','ruo':'弱',
-    'sa':'撒','sai':'赛','san':'三','sān':'三','sang':'桑','sao':'扫','se':'色','sen':'森','seng':'僧',
-    'sha':'沙','shai':'晒','shan':'山','shang':'上','shàng':'上','shao':'少','she':'蛇','shé':'蛇','shè':'设','shě':'舍','shē':'奢',
-    'shei':'谁','shéi':'谁','shen':'神','shěn':'审','sheng':'声','shēng':'生','shi':'是','shì':'是','shíjiān':'时间',
-    'shou':'手','shǒu':'手','shǒujī':'手机','shu':'书','shū':'书','shua':'刷','shuan':'栓','shuang':'双','shūdiàn':'书店',
-    'shui':'水','shuì':'睡','shuǐ':'水','shun':'顺','shuo':'说','si':'四','sì':'四','song':'送','sou':'搜','su':'苏','suan':'酸','sui':'岁','suì':'岁','sun':'孙','suo':'所',
-    'tā':'他','táo':'桃','tào':'套','tǎo':'讨','tāo':'涛','tiē':'贴','tīnglì':'听力','tīngting':'听听','tóng':'同','tuō':'脱',
-    'wā':'蛙','wá':'娃','wǎ':'瓦','wà':'袜','wàibian':'外边','wēi':'威','wéi':'围','wěi':'伟','wèi':'位','wǒ':'我',
-    'wū':'屋','wú':'无','wǔ':'五','wù':'物',
-    'xī':'西','xià':'下','xiā':'虾','xiān':'先','xiǎng':'想','xiāng':'香','xiǎngxiang':'想想','xiǎo':'小','xiāo':'消',
-    'xiè':'谢','xiě':'写','xiē':'些','xièxie':'谢谢','xīn':'新','xīng':'星','xīngqī':'星期','xiōng':'兄','xiǔ':'朽','xiū':'休','xiūxi':'休息',
-    'xū':'虚','xú':'徐','xǔ':'许','xù':'序','xuān':'宣','xué':'学','xuě':'雪','xuē':'薛','xūn':'熏',
-    'yī':'一','yí':'一','yǐ':'以','yì':'意','yīshēng':'医生','yīyuàn':'医院','yǐzi':'椅子',
-    'yōu':'优','yóu':'油','yǒu':'有','yòu':'又','yóuyǒng':'游泳','yū':'迂','yú':'鱼','yǔ':'雨','yù':'玉',
-    'za':'扎','zai':'在','zài':'在','zàijiàn':'再见','zan':'赞','zang':'脏','zao':'早','zǎo':'早','ze':'则','zei':'贼','zen':'怎','zěn':'怎','zeng':'增',
-    'zhā':'扎','zhá':'炸','zhǎ':'眨','zhà':'炸','zha':'扎','zhai':'摘','zhan':'站','zhang':'张','zhao':'找',
-    'zhe':'这','zhège':'这个','zhei':'这','zhen':'真','zhēn':'真','zheng':'正','zhèng':'正','zhi':'知','zhī':'知',
-    'zhong':'中','zhōng':'中','zhou':'周','zhu':'猪','zhua':'抓','zhuan':'转','zhuang':'装','zhui':'追','zhun':'准','zhuo':'桌','zhuō':'桌','zhuōzi':'桌子',
-    'zi':'资','zì':'字','zong':'总','zou':'走','zǒu':'走','zu':'租','zū':'租','zuan':'钻','zui':'嘴','zuǐ':'嘴','zun':'尊',
-    'zuo':'做','zuō':'作','zuó':'昨','zuǒ':'左','zuò':'坐'
+    '20':'二十','5':'五','7':'七','ba':'吧','biànhuà':'变化','biān':'边','biǎo':'表','bu':'不','bà':'爸','bàba':'爸爸',
+    'bàn':'半','bái':'白','bìngrén':'病人','bù':'不','bú':'不','bā':'八','bāba':'爸爸','bān':'班','bāo':'包','bāozi':'包子',
+    'bāshí':'八十','bēi':'杯','bēizi':'杯子','běn':'本','bīn':'宾','bīng':'冰','bō':'玻','ca':'擦','cai':'猜','can':'餐',
+    'cang':'仓','cao':'操','ce':'测','cen':'参','ceng':'层','cha':'茶','chai':'拆','chan':'产','chang':'长','chao':'超',
+    'che':'车','chen':'陈','cheng':'成','chi':'吃','chong':'虫','chou':'抽','chu':'出','chua':'欻','chuan':'穿','chuang':'窗',
+    'chui':'吹','chun':'春','chuo':'戳','chuàng':'创','chuáng':'床','chuān':'穿','chuāng':'窗','chuǎng':'闯','chàng':'唱','chá':'茶',
+    'cháoshī':'潮湿','chāoshì':'超市','chē':'车','chī':'吃','chūn':'春','chūzūchē':'出租车','chǎn':'产','chǎng':'场','chǎo':'炒','ci':'次',
+    'cong':'从','cou':'凑','cu':'粗','cuan':'窜','cui':'催','cun':'村','cuo':'错','cuàn':'窜','cài':'菜','cì':'次',
+    'cí':'词','cír':'词儿','cóng':'从','cūn':'村','de':'的','di':'弟','diànhuà':'电话','diànhuàhào':'电话号','diànnǎo':'电脑','diē':'爹',
+    'diū':'丢','diǎn':'点','diǎnr':'点儿','duì':'对','duìbuqǐ':'对不起','duō':'多','duōdà':'多大','duōshao':'多少','duōshǎo':'多少','dà':'大',
+    'dào':'到','dì':'弟','dí':'笛','dī':'低','dōng':'东','dōngxi':'东西','dōu':'都','dǐ':'底','fang':'方','fu':'服',
+    'fàn':'饭','fàndiàn':'饭店','fànguǎnr':'饭馆儿','fángjiān':'房间','fángjiānhào':'房间号','fén':'坟','fó':'佛','fù':'父','fú':'福','fāng':'方',
+    'fēi':'飞','fēicháng':'非常','fēn':'分','fō':'佛','fū':'夫','fǎguó':'法国','fǔ':'府','guó':'国','guān':'关','guǒ':'果',
+    'guǒzhī':'果汁','gài':'盖','gàir':'盖儿','gè':'个','gègè':'个个','gèn':'艮','gèr':'个儿','gén':'哏','gāoxìng':'高兴','gē':'哥',
+    'gēge':'哥哥','gēgē':'哥哥','gēn':'跟','gēnr':'跟儿','gěi':'给','gěn':'哏','gōng':'工','gōngzuò':'工作','gōu':'沟','gǒng':'拱',
+    'gǒu':'狗','hu':'糊','huà':'话','huàr':'话儿','huì':'会','huó':'活','hàn':'汉','hào':'号','hàomǎ':'号码','háizi':'孩子',
+    'hán':'寒','háo':'好','hé':'和','hén':'痕','hòu':'后','hún':'魂','hān':'憨','hē':'喝','hěn':'很','hū':'乎',
+    'hǎn':'喊','hǎo':'好','hǎokàn':'好看','hǎotīng':'好听','hǎowánr':'好玩儿','jiàn':'见','jiào':'叫','jié':'节','jiù':'就','jiā':'家',
+    'jiālǐ':'家里','jiān':'间','jiāng':'江','jiāo':'教','jiāyuè':'家月','jiāyóu':'加油','jiāyóur':'加油儿','jiē':'接','jiě':'姐','jiějie':'姐姐',
+    'jiōng':'窘','jiū':'究','jiǎ':'假','jiǎng':'讲','jiǎo':'饺','jiǎozi':'饺子','jiǔ':'九','jiǔshí':'九十','juān':'捐','juē':'撅',
+    'jì':'记','jí':'急','jù':'句','jú':'局','jī':'机','jīn':'今','jīng':'京','jīnnián':'今年','jīntiān':'今天','jū':'居',
+    'jūn':'军','jǐ':'几','jǔ':'举','kuài':'块','kuò':'阔','kàn':'看','kànjiàn':'看见','kànkan':'看看','kè':'课','ké':'可',
+    'kāi':'开','kē':'颗','kǒng':'孔','kǒu':'口','le':'了','li':'里','liang':'亮','lián':'连','liáo':'了','liè':'列',
+    'liù':'六','liǎng':'两','liǔ':'柳','luò':'落','lái':'来','láng':'狼','lìng':'另','líng':'零','lòu':'漏','lóu':'楼',
+    'lù':'路','lüè':'略','lěng':'冷','lōu':'搂','lǎo':'老','lǎoshī':'老师','lǐ':'里','lǒu':'搂','lǚyóu':'旅游','ma':'吗',
+    'mai':'买','miànbāo':'面包','miàntiáor':'面条儿','miù':'谬','mài':'卖','máng':'忙','mèimei':'妹妹','méi':'没','méiyǒu':'没有','mén':'门',
+    'méng':'蒙','míngtiān':'明天','míngzi':'名字','mò':'墨','mó':'磨','mā':'妈','māma':'妈妈','māmā':'妈妈','māo':'猫','mō':'摸',
+    'mǎ':'马','mǎi':'买','mǐfàn':'米饭','mǒ':'抹','ne':'呢','nián':'年','niú':'牛','niúnǎi':'牛奶','nuó':'挪','nà':'那',
+    'nàbiān':'那边','nàr':'那儿','ná':'哪','nán':'男','náng':'囊','néng':'能','nìng':'宁','ní':'你','nín':'您','nǎ':'哪',
+    'nǎlǐ':'哪里','nǎr':'哪儿','nǐ':'你','nǐmen':'你们','nǚ':'女','nǚpéngyou':'女朋友','nǚér':'女儿','piào':'票','pián':'便','piányi':'便宜',
+    'piān':'篇','pàng':'胖','pán':'盘','páng':'旁','péng':'朋','péngyou':'朋友','píngguǒ':'苹果','pā':'趴','pāng':'乓','pō':'坡',
+    'pǎng':'膀','qi':'气','qián':'钱','qiú':'球','qiā':'掐','qiān':'千','qiāng':'枪','qiāo':'敲','qiē':'切','qiōng':'穷',
+    'qiū':'秋','qiǎng':'抢','quán':'全','quān':'圈','quē':'缺','qì':'气','qìchē':'汽车','qíng':'请','qù':'去','qú':'渠',
+    'qún':'群','qī':'七','qīn':'亲','qīng':'清','qīshí':'七十','qū':'区','qūn':'群','qǐ':'起','qǐn':'寝','qǐng':'请',
+    'qǐngwèn':'请问','qǔ':'取','ran':'然','rang':'让','rao':'绕','re':'热','ren':'人','reng':'扔','ri':'日','rong':'容',
+    'rou':'肉','ru':'如','rua':'挼','ruan':'软','rui':'瑞','run':'润','ruo':'弱','rè':'热','rèn':'认','rènshi':'认识',
+    'rén':'人','rì':'日','rù':'入','rěn':'忍','sa':'撒','sai':'赛','san':'三','sang':'桑','sao':'扫','se':'色',
+    'sen':'森','seng':'僧','sha':'沙','shai':'晒','shan':'山','shang':'上','shao':'少','she':'蛇','shei':'谁','shen':'神',
+    'sheng':'声','shi':'是','shou':'手','shu':'书','shua':'刷','shuan':'栓','shuang':'双','shui':'水','shun':'顺','shuo':'说',
+    'shuì':'睡','shuí':'水','shuōhuà':'说话','shuōhuàrén':'说话人','shuǐ':'水','shuǐguǒ':'水果','shàng':'上','shè':'设','shé':'蛇','shéi':'谁',
+    'shénme':'什么','shì':'是','shí':'十','shíjiān':'时间','shíliù':'十六','shísì':'十四','shóu':'手','shē':'奢','shēng':'生','shě':'舍',
+    'shěn':'审','shū':'书','shūdiàn':'书店','shǒu':'手','shǒují':'手机','shǒujī':'手机','shǒujīhào':'手机号','si':'四','song':'送','sou':'搜',
+    'su':'苏','suan':'酸','sui':'岁','sun':'孙','suo':'所','suì':'岁','suó':'所','sì':'四','sóng':'送','sān':'三',
+    'sūn':'孙','tiān':'天','tiānqì':'天气','tiē':'贴','tuō':'脱','tàiguó':'泰国','tào':'套','táo':'桃','tóng':'同','tā':'他',
+    'tāo':'涛','tīng':'听','tīnglì':'听力','tīngting':'听听','tōu':'偷','tǎo':'讨','wà':'袜','wàibian':'外边','wá':'娃','wán':'玩',
+    'wáng':'王','wánr':'玩儿','wèi':'位','wéi':'围','wén':'文','wù':'物','wú':'无','wā':'蛙','wēi':'威','wěi':'伟',
+    'wū':'屋','wǎ':'瓦','wǎn':'晚','wǎnfàn':'晚饭','wǎnfēng':'晚风','wǒ':'我','wǒmen':'我们','wǔ':'五','wǔfàn':'午饭','xi':'西',
+    'xie':'谢','xià':'下','xiànzài':'现在','xiàwǔ':'下午','xiáo':'小','xiè':'谢','xièxie':'谢谢','xiā':'虾','xiān':'先','xiāng':'香',
+    'xiāo':'消','xiē':'些','xiě':'写','xiōng':'兄','xiū':'休','xiūxi':'休息','xiūxī':'休息','xiǎng':'想','xiǎngxiang':'想想','xiǎo':'小',
+    'xiǔ':'朽','xué':'学','xuéshēng':'学生','xuéxiào':'学校','xuān':'宣','xuē':'薛','xuě':'雪','xí':'洗','xù':'序','xú':'徐',
+    'xī':'西','xīn':'新','xīng':'星','xīngqítiān':'星期天','xīngqī':'星期','xīngqījǐ':'星期几','xīngqīsì':'星期四','xū':'虚','xūn':'熏','xǐhuan':'喜欢',
+    'xǐhuān':'喜欢','xǔ':'许','yi':'宜','yuán':'圆','yuè':'月','yào':'要','yì':'意','yìxiē':'一些','yí':'一','yíkuàir':'一块儿',
+    'yòu':'又','yóu':'油','yóuyǒng':'游泳','yù':'玉','yùn':'运','yú':'鱼','yāo':'幺','yě':'也','yī':'一','yīdiǎnr':'一点儿',
+    'yīfu':'衣服','yīfēi':'一飞','yīshēng':'医生','yīyuàn':'医院','yōu':'优','yū':'迂','yǎn':'眼','yǎnr':'眼儿','yǐ':'以','yǐzi':'椅子',
+    'yǒu':'有','yǔ':'雨','za':'扎','zai':'在','zan':'赞','zang':'脏','zao':'早','ze':'则','zei':'贼','zen':'怎',
+    'zeng':'增','zha':'扎','zhai':'摘','zhan':'站','zhang':'张','zhao':'找','zhe':'这','zhei':'这','zhen':'真','zheng':'正',
+    'zhi':'知','zhong':'中','zhou':'周','zhu':'猪','zhua':'抓','zhuan':'转','zhuang':'装','zhui':'追','zhun':'准','zhuo':'桌',
+    'zhuō':'桌','zhuōzi':'桌子','zhà':'炸','zhá':'炸','zhè':'这','zhèbiān':'这边','zhège':'这个','zhèng':'正','zhèr':'这儿','zhèxiē':'这些',
+    'zhí':'只','zhā':'扎','zhēn':'真','zhī':'知','zhīdào':'知道','zhōng':'中','zhōngguó':'中国','zhōngwén':'中文','zhǎ':'眨','zi':'资',
+    'zong':'总','zou':'走','zu':'租','zuan':'钻','zui':'嘴','zun':'尊','zuo':'做','zuàn':'钻','zuò':'坐','zuòfàn':'做饭',
+    'zuó':'昨','zuótiān':'昨天','zuō':'作','zuǐ':'嘴','zuǒ':'左','zài':'在','zàijiàn':'再见','zì':'字','zěn':'怎','zěnme':'怎么',
+    'zěnmeyàng':'怎么样','zū':'租','zǎo':'早','zǐ':'子','zǒu':'走','èr':'二','èrshí':'二十','érzi':'儿子','ān':'安','ānnī':'安妮'
   };
 
   function _resolveHanzi(text) {

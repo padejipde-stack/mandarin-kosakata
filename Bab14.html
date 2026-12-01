@@ -630,10 +630,24 @@
         font-size: 1.05rem;
       }
     }
-      body:not(.show-pinyin) .speaker-pinyin, body:not(.show-pinyin) .selection-pinyin { display: none !important; }
-    body:not(.show-pinyin) .obj-py { display: none !important; }
-    body:not(.show-arti) .selection-arti { display: none !important; }
-</style>
+    body:not(.show-pinyin) .bubble-pinyin,
+    body:not(.show-pinyin) .speaker-pinyin,
+    body:not(.show-pinyin) .selection-pinyin,
+    body:not(.show-pinyin) .obj-py,
+    body:not(.show-pinyin) .inline-pinyin,
+    body:not(.show-pinyin) .inline-py { display: none !important; }
+
+    body:not(.show-arti) .bubble-arti,
+    body:not(.show-arti) .opt-arti,
+    body:not(.show-arti) .selection-arti,
+    body:not(.show-arti) .inline-arti { display: none !important; }
+
+    body.show-pinyin .obj-py::before { content: "("; font-style: normal; }
+    body.show-pinyin .obj-py::after { content: ")"; font-style: normal; }
+
+    .bubble-pinyin, .speaker-pinyin, .selection-pinyin, .obj-py, .inline-pinyin, .inline-py, .word-pinyin { font-style: normal !important; }
+      .bubble-pinyin, .speaker-pinyin, .word-pinyin, .twister-pinyin, .selection-pinyin, .obj-py, .inline-py, .inline-pinyin, .opt-py, .vocab-py, .dialog-py, .dialog5-pinyin, .soal-py, .dialog-soal-py, .soal-option-py, .erhua-py, .pair-py, .match-py, .cloze-py, .pair-box-py, .phonetic-pinyin, .phonetic-pinyin-toned, .tone-opt-pinyin, .quiz-options em, .comp-quiz-badge em { font-style: normal !important; }
+  </style>
 </head>
 <body class="show-pinyin show-arti show-vocab">
 
@@ -695,12 +709,12 @@
             <h3 style="margin: 0; font-size: 1.2rem; font-weight: 700;">
               <strong><span style="color:#e11d48;">我</span><span style="color:#2563eb;">看</span><span style="color:#16a34a;">了</span><span style="color:#ea580c;">一</span><span style="color:#7c3aed;">个</span><span style="color:#0891b2;">电</span><span style="color:#d97706;">影</span></strong>
               <span style="font-size: 0.95rem; font-weight: 500; margin-left: 0.35rem;">
-                <span class="obj-py">(<span style="color:#e11d48; font-weight:600;">Wǒ</span> <span style="color:#2563eb; font-weight:600;">kàn</span><span style="color:#16a34a; font-weight:600;">le</span> <span style="color:#ea580c; font-weight:600;">yí</span> <span style="color:#7c3aed; font-weight:600;">gè</span> <span style="color:#0891b2; font-weight:600;">diàn</span><span style="color:#d97706; font-weight:600;">yǐng</span>)</span>
+                <span class="obj-py"><span style="color:#e11d48; font-weight:600;">Wǒ</span> <span style="color:#2563eb; font-weight:600;">kàn</span><span style="color:#16a34a; font-weight:600;">le</span> <span style="color:#ea580c; font-weight:600;">yí</span> <span style="color:#7c3aed; font-weight:600;">gè</span> <span style="color:#0891b2; font-weight:600;">diàn</span><span style="color:#d97706; font-weight:600;">yǐng</span></span>
               </span>
             </h3>
           </div>
           <p style="margin: 0; font-size: 0.95rem; color: #334155; line-height: 1.6;">
-            <strong>Arti:</strong> <em>"I watched a movie." / "Saya menonton sebuah film."</em><br/>
+            <div class="bubble-arti" style="margin-top:0; padding-top:0; border-top:none; margin-bottom:0.3rem; font-size:0.95rem; color:#334155;"><strong>Arti:</strong> "I watched a movie." / "Saya menonton sebuah film."</div>
             <strong>Arti Literal:</strong> <em>"saya menonton sudah satu film"</em> · <strong>Bahasa Santai:</strong> <em>"aku udah nonton satu film"</em><br/>
             Kalimat ini memperkenalkan partikel aspek <strong><span style="color:#16a34a; font-weight:700;">了</span></strong> (<em><span style="color:#16a34a; font-weight:600;">le</span></em>) setelah kata kerja untuk menyatakan tindakan yang sudah terjadi atau selesai dilakukan:
             <strong><span style="color:#e11d48; font-weight:700;">我</span></strong> (<span style="color:#e11d48; font-weight:600;">wǒ</span> = saya),
@@ -718,7 +732,7 @@
           <div style="display: grid; gap: 0.75rem;">
             <div style="background: #f8fafc; border-left: 4px solid #be123c; padding: 0.75rem 1rem; border-radius: 6px; cursor: pointer;" onclick="playPinyin('Wǒ kànle yí gè diànyǐng.')">
               <div style="font-weight: 700; font-size: 0.98rem; margin-bottom: 0.25rem;">
-                1. Partikel Aspek <span style="color:#16a34a;">了</span> <span class="obj-py">(<span style="color:#16a34a; font-weight:600;">le</span>)</span> Setelah Kata Kerja
+                1. Partikel Aspek <span style="color:#16a34a;">了</span> <span class="obj-py"><span style="color:#16a34a; font-weight:600;">le</span></span> Setelah Kata Kerja
               </div>
               <div style="font-size: 0.88rem; color: #475569; line-height: 1.5;">
                 Menyatakan tindakan telah terjadi/selesai: <strong>Subjek + Kata Kerja + <span style="color:#16a34a;">了</span> + Objek</strong>. Jika negatif, gunakan <strong><span style="color:#e11d48;">没</span></strong> (<em><span style="color:#e11d48; font-weight:600;">méi</span></em>) dan <strong><span style="color:#16a34a;">了</span></strong> dihilangkan.
@@ -728,13 +742,13 @@
             <!-- Tambahan: 3 Variasi Pola Kalimat 了 (le) -->
             <div style="background: #eff6ff; border: 1px solid #bfdbfe; border-left: 4px solid #2563eb; padding: 0.85rem 1rem; border-radius: 6px;">
               <div style="font-weight: 700; font-size: 0.96rem; color: #1e3a8a; margin-bottom: 0.55rem;">
-                💡 3 Variasi Pola Kalimat dengan <span style="color:#16a34a;">了</span> <span class="obj-py">(<span style="color:#16a34a;">le</span>)</span> — Klik untuk dengar:
+                💡 3 Variasi Pola Kalimat dengan <span style="color:#16a34a;">了</span> <span class="obj-py"><span style="color:#16a34a;">le</span></span> — Klik untuk dengar:
               </div>
               <div style="display: grid; gap: 0.5rem;">
                 <div style="background: #ffffff; border: 1px solid #dbeafe; border-radius: 6px; padding: 0.55rem 0.8rem; cursor: pointer;" onclick="playPinyin('Wǒ kànle yí gè diànyǐng.')">
                   <div style="font-size: 0.95rem; font-weight: 700;">
                     <span style="color:#e11d48;">我</span><span style="color:#2563eb;">看</span><span style="color:#16a34a;">了</span><span style="color:#ea580c;">一</span><span style="color:#7c3aed;">个</span><span style="color:#0891b2;">电</span><span style="color:#d97706;">影</span>
-                    <span style="font-size: 0.85rem; font-weight: 500; color: #475569; margin-left: 0.3rem;"><span class="obj-py">(<span style="color:#e11d48; font-weight:600;">Wǒ</span> <span style="color:#2563eb; font-weight:600;">kàn</span><span style="color:#16a34a; font-weight:600;">le</span> <span style="color:#ea580c; font-weight:600;">yí</span> <span style="color:#7c3aed; font-weight:600;">gè</span> <span style="color:#0891b2; font-weight:600;">diàn</span><span style="color:#d97706; font-weight:600;">yǐng</span>)</span></span>
+                    <span style="font-size: 0.85rem; font-weight: 500; color: #475569; margin-left: 0.3rem;"><span class="obj-py"><span style="color:#e11d48; font-weight:600;">Wǒ</span> <span style="color:#2563eb; font-weight:600;">kàn</span><span style="color:#16a34a; font-weight:600;">le</span> <span style="color:#ea580c; font-weight:600;">yí</span> <span style="color:#7c3aed; font-weight:600;">gè</span> <span style="color:#0891b2; font-weight:600;">diàn</span><span style="color:#d97706; font-weight:600;">yǐng</span></span></span>
                   </div>
                   <div style="font-size: 0.84rem; color: #1d4ed8; font-weight: 600; margin-top: 0.15rem;">
                     Pola: S + Verb + 了 + Jumlah + Satuan + Objek
@@ -747,7 +761,7 @@
                 <div style="background: #ffffff; border: 1px solid #dbeafe; border-radius: 6px; padding: 0.55rem 0.8rem; cursor: pointer;" onclick="playPinyin('Wǒ kàn diànyǐng le.')">
                   <div style="font-size: 0.95rem; font-weight: 700;">
                     <span style="color:#e11d48;">我</span><span style="color:#2563eb;">看</span><span style="color:#0891b2;">电</span><span style="color:#d97706;">影</span><span style="color:#16a34a;">了</span>
-                    <span style="font-size: 0.85rem; font-weight: 500; color: #475569; margin-left: 0.3rem;"><span class="obj-py">(<span style="color:#e11d48; font-weight:600;">Wǒ</span> <span style="color:#2563eb; font-weight:600;">kàn</span> <span style="color:#0891b2; font-weight:600;">diàn</span><span style="color:#d97706; font-weight:600;">yǐng</span> <span style="color:#16a34a; font-weight:600;">le</span>)</span></span>
+                    <span style="font-size: 0.85rem; font-weight: 500; color: #475569; margin-left: 0.3rem;"><span class="obj-py"><span style="color:#e11d48; font-weight:600;">Wǒ</span> <span style="color:#2563eb; font-weight:600;">kàn</span> <span style="color:#0891b2; font-weight:600;">diàn</span><span style="color:#d97706; font-weight:600;">yǐng</span> <span style="color:#16a34a; font-weight:600;">le</span></span></span>
                   </div>
                   <div style="font-size: 0.84rem; color: #1d4ed8; font-weight: 600; margin-top: 0.15rem;">
                     Pola: S + Verb + Objek + 了
@@ -760,7 +774,7 @@
                 <div style="background: #ffffff; border: 1px solid #dbeafe; border-radius: 6px; padding: 0.55rem 0.8rem; cursor: pointer;" onclick="playPinyin('Wǒ kànle diànyǐng.')">
                   <div style="font-size: 0.95rem; font-weight: 700;">
                     <span style="color:#e11d48;">我</span><span style="color:#2563eb;">看</span><span style="color:#16a34a;">了</span><span style="color:#0891b2;">电</span><span style="color:#d97706;">影</span>
-                    <span style="font-size: 0.85rem; font-weight: 500; color: #475569; margin-left: 0.3rem;"><span class="obj-py">(<span style="color:#e11d48; font-weight:600;">Wǒ</span> <span style="color:#2563eb; font-weight:600;">kàn</span><span style="color:#16a34a; font-weight:600;">le</span> <span style="color:#0891b2; font-weight:600;">diàn</span><span style="color:#d97706; font-weight:600;">yǐng</span>)</span></span>
+                    <span style="font-size: 0.85rem; font-weight: 500; color: #475569; margin-left: 0.3rem;"><span class="obj-py"><span style="color:#e11d48; font-weight:600;">Wǒ</span> <span style="color:#2563eb; font-weight:600;">kàn</span><span style="color:#16a34a; font-weight:600;">le</span> <span style="color:#0891b2; font-weight:600;">diàn</span><span style="color:#d97706; font-weight:600;">yǐng</span></span></span>
                   </div>
                   <div style="font-size: 0.84rem; font-weight: 600; color: #1d4ed8; margin-top: 0.15rem;">
                     Pola: S + Verb + 了 + Objek
@@ -804,48 +818,48 @@
             <div class="selection-item" onclick="playPinyin('huǒchē')" title="Klik dengar: huǒchē">
               <span class="selection-letter">A</span>
               <div>
-                <strong><span style="color:#e11d48; font-weight:700;">火</span><span style="color:#2563eb; font-weight:700;">车</span></strong>
-                <span class="selection-pinyin">(<span style="color:#e11d48; font-weight:600;">huǒ</span> <span style="color:#2563eb; font-weight:600;">chē</span>)</span>
+                <strong>火车</strong>
+                <span class="selection-pinyin">(huǒ chē)</span>
                 <span class="selection-arti" style="color:#475569; font-size:0.82rem; margin-left:0.25rem;">= kereta api (Gambar 6)</span>
               </div>
             </div>
             <div class="selection-item" onclick="playPinyin('kànjiàn')" title="Klik dengar: kànjiàn">
               <span class="selection-letter">B</span>
               <div>
-                <strong><span style="color:#16a34a; font-weight:700;">看</span><span style="color:#ea580c; font-weight:700;">见</span></strong>
-                <span class="selection-pinyin">(<span style="color:#16a34a; font-weight:600;">kàn</span> <span style="color:#ea580c; font-weight:600;">jiàn</span>)</span>
+                <strong>看见</strong>
+                <span class="selection-pinyin">(kàn jiàn)</span>
                 <span class="selection-arti" style="color:#475569; font-size:0.82rem; margin-left:0.25rem;">= melihat (Gambar 1)</span>
               </div>
             </div>
             <div class="selection-item" onclick="playPinyin('Hànzì')" title="Klik dengar: Hànzì">
               <span class="selection-letter">C</span>
               <div>
-                <strong><span style="color:#7c3aed; font-weight:700;">汉</span><span style="color:#0891b2; font-weight:700;">字</span></strong>
-                <span class="selection-pinyin">(<span style="color:#7c3aed; font-weight:600;">Hàn</span> <span style="color:#0891b2; font-weight:600;">zì</span>)</span>
+                <strong>汉字</strong>
+                <span class="selection-pinyin">(Hàn zì)</span>
                 <span class="selection-arti" style="color:#475569; font-size:0.82rem; margin-left:0.25rem;">= aksara Hanzi (Gambar 2)</span>
               </div>
             </div>
             <div class="selection-item" onclick="playPinyin('tīng')" title="Klik dengar: tīng">
               <span class="selection-letter">D</span>
               <div>
-                <strong><span style="color:#d97706; font-weight:700;">听</span></strong>
-                <span class="selection-pinyin">(<span style="color:#d97706; font-weight:600;">tīng</span>)</span>
+                <strong>听</strong>
+                <span class="selection-pinyin">(tīng)</span>
                 <span class="selection-arti" style="color:#475569; font-size:0.82rem; margin-left:0.25rem;">= mendengarkan (Gambar 3)</span>
               </div>
             </div>
             <div class="selection-item" onclick="playPinyin('xiǎoxuéshēng')" title="Klik dengar: xiǎoxuéshēng">
               <span class="selection-letter">E</span>
               <div>
-                <strong><span style="color:#059669; font-weight:700;">小</span><span style="color:#2563eb; font-weight:700;">学</span><span style="color:#e11d48; font-weight:700;">生</span></strong>
-                <span class="selection-pinyin">(<span style="color:#059669; font-weight:600;">xiǎo</span> <span style="color:#2563eb; font-weight:600;">xué</span> <span style="color:#e11d48; font-weight:600;">shēng</span>)</span>
+                <strong>小学生</strong>
+                <span class="selection-pinyin">(xiǎo xué shēng)</span>
                 <span class="selection-arti" style="color:#475569; font-size:0.82rem; margin-left:0.25rem;">= siswa SD (Gambar 5)</span>
               </div>
             </div>
             <div class="selection-item" onclick="playPinyin('shuōhuà')" title="Klik dengar: shuōhuà">
               <span class="selection-letter">F</span>
               <div>
-                <strong><span style="color:#c026d3; font-weight:700;">说</span><span style="color:#ea580c; font-weight:700;">话</span></strong>
-                <span class="selection-pinyin">(<span style="color:#c026d3; font-weight:600;">shuō</span> <span style="color:#ea580c; font-weight:600;">huà</span>)</span>
+                <strong>说话</strong>
+                <span class="selection-pinyin">(shuō huà)</span>
                 <span class="selection-arti" style="color:#475569; font-size:0.82rem; margin-left:0.25rem;">= berbicara (Gambar 4)</span>
               </div>
             </div>
@@ -1145,15 +1159,9 @@
 
               <div style="background:#fff1f2; border:1px solid #fecdd3; border-radius:10px; padding:0.75rem 1rem; margin-top:0.6rem; cursor:pointer;" onclick="playPinyin('Yǒuxiē rén zài kàn shū, yǒuxiē rén shuìjiào le.')" title="Klik dengar jawaban 1">
                 <div style="font-size:0.82rem; font-weight:700; color:#9f1239; margin-bottom:0.25rem;">✅ Jawaban yang Tepat:</div>
-                <div style="font-family:'Noto Sans SC', sans-serif; font-size:1.08rem; font-weight:700;">
-                  👉 <span style="color:#ea580c;">有</span><span style="color:#7c3aed;">些</span><span style="color:#0891b2;">人</span><span style="color:#d97706;">在</span><span style="color:#e11d48;">看</span><span style="color:#2563eb;">书</span>，<span style="color:#16a34a;">有</span><span style="color:#ea580c;">些</span><span style="color:#7c3aed;">人</span><span style="color:#0891b2;">睡</span><span style="color:#d97706;">觉</span><span style="color:#e11d48;">了</span>。
-                </div>
-                <div style="font-size:0.84rem; font-weight:600; margin-top:0.15rem;">
-                  <em><span style="color:#ea580c;">Yǒu</span><span style="color:#7c3aed;">xiē</span> <span style="color:#0891b2;">rén</span> <span style="color:#d97706;">zài</span> <span style="color:#e11d48;">kàn</span> <span style="color:#2563eb;">shū</span>, <span style="color:#16a34a;">yǒu</span><span style="color:#ea580c;">xiē</span> <span style="color:#7c3aed;">rén</span> <span style="color:#0891b2;">shuì</span><span style="color:#d97706;">jiào</span> <span style="color:#e11d48;">le</span>.</em>
-                </div>
-                <div style="font-size:0.82rem; color:#334155; margin-top:0.25rem;">
-                  <strong>Arti:</strong> Beberapa orang sedang membaca buku, beberapa orang tidur.
-                </div>
+                <div class="bubble-hanzi" style="font-size:1.08rem; font-weight:700;">👉 有些人在看书，有些人睡觉了。</div>
+                <div class="bubble-pinyin" style="font-size:0.84rem; font-weight:600; margin-top:0.15rem;">Yǒuxiē rén zài kàn shū, yǒuxiē rén shuìjiào le.</div>
+                <div class="bubble-arti" style="font-size:0.82rem; color:#334155; margin-top:0.25rem; border-top:none; padding-top:0;"><strong>Arti:</strong> Beberapa orang sedang membaca buku, beberapa orang tidur.</div>
               </div>
             </div>
           </div>
@@ -1175,15 +1183,9 @@
 
               <div style="background:#fff1f2; border:1px solid #fecdd3; border-radius:10px; padding:0.75rem 1rem; margin-top:0.6rem; cursor:pointer;" onclick="playPinyin('Yīnwèi tā kànle diànyǐng.')" title="Klik dengar jawaban 2">
                 <div style="font-size:0.82rem; font-weight:700; color:#9f1239; margin-bottom:0.25rem;">✅ Jawaban yang Tepat:</div>
-                <div style="font-family:'Noto Sans SC', sans-serif; font-size:1.08rem; font-weight:700;">
-                  👉 <span style="color:#e11d48;">因</span><span style="color:#2563eb;">为</span><span style="color:#16a34a;">他</span><span style="color:#7c3aed;">看</span><span style="color:#0891b2;">了</span><span style="color:#d97706;">电</span><span style="color:#e11d48;">影</span>。
-                </div>
-                <div style="font-size:0.84rem; font-weight:600; margin-top:0.15rem;">
-                  <em><span style="color:#e11d48;">Yīn</span><span style="color:#2563eb;">wèi</span> <span style="color:#16a34a;">tā</span> <span style="color:#7c3aed;">kàn</span><span style="color:#0891b2;">le</span> <span style="color:#d97706;">diàn</span><span style="color:#e11d48;">yǐng</span>.</em>
-                </div>
-                <div style="font-size: 0.82rem; color: #334155; margin-top: 0.25rem;">
-                  <strong>Arti:</strong> Karena dia menonton film. <em>(<span style="color:#e11d48; font-weight:600;">因</span><span style="color:#2563eb; font-weight:600;">为</span> yīnwèi = karena)</em>
-                </div>
+                <div class="bubble-hanzi" style="font-size:1.08rem; font-weight:700;">👉 因为他看了电影。</div>
+                <div class="bubble-pinyin" style="font-size:0.84rem; font-weight:600; margin-top:0.15rem;">Yīnwèi tā kànle diànyǐng.</div>
+                <div class="bubble-arti" style="font-size:0.82rem; color:#334155; margin-top:0.25rem; border-top:none; padding-top:0;"><strong>Arti:</strong> Karena dia menonton film. <span class="opt-arti">(<span style="color:#e11d48; font-weight:600;">因</span><span style="color:#2563eb; font-weight:600;">为</span> yīnwèi = karena)</span></div>
               </div>
             </div>
           </div>
@@ -1618,15 +1620,9 @@
               </div>
               <div style="background:#fff1f2; border:1px solid #fecdd3; border-radius:10px; padding:0.75rem 1rem; margin-top:0.6rem; cursor:pointer;" onclick="playPinyin('Huì.')">
                 <div style="font-size:0.82rem; font-weight:700; color:#9f1239; margin-bottom:0.25rem;">✅ Jawaban yang Tepat:</div>
-                <div style="font-family:'Noto Sans SC', sans-serif; font-size:1.08rem; font-weight:700;">
-                  👉 <span style="color:#e11d48;">会</span>。
-                </div>
-                <div style="font-size:0.84rem; font-weight:600; margin-top:0.15rem;">
-                  <em><span style="color:#e11d48;">Huì</span>.</em>
-                </div>
-                <div style="font-size:0.82rem; color:#334155; margin-top:0.25rem;">
-                  <strong>Arti:</strong> Bisa.
-                </div>
+                <div class="bubble-hanzi" style="font-size:1.08rem; font-weight:700;">👉 会。</div>
+                <div class="bubble-pinyin" style="font-size:0.84rem; font-weight:600; margin-top:0.15rem;">Huì.</div>
+                <div class="bubble-arti" style="font-size:0.82rem; color:#334155; margin-top:0.25rem; border-top:none; padding-top:0;"><strong>Arti:</strong> Bisa.</div>
               </div>
             </div>
           </div>
@@ -1646,15 +1642,9 @@
               </div>
               <div style="background:#fff1f2; border:1px solid #fecdd3; border-radius:10px; padding:0.75rem 1rem; margin-top:0.6rem; cursor:pointer;" onclick="playPinyin('Huì.')">
                 <div style="font-size:0.82rem; font-weight:700; color:#9f1239; margin-bottom:0.25rem;">✅ Jawaban yang Tepat:</div>
-                <div style="font-family:'Noto Sans SC', sans-serif; font-size:1.08rem; font-weight:700;">
-                  👉 <span style="color:#e11d48;">会</span>。
-                </div>
-                <div style="font-size:0.84rem; font-weight:600; margin-top:0.15rem;">
-                  <em><span style="color:#e11d48;">Huì</span>.</em>
-                </div>
-                <div style="font-size:0.82rem; color:#334155; margin-top:0.25rem;">
-                  <strong>Arti:</strong> Bisa.
-                </div>
+                <div class="bubble-hanzi" style="font-size:1.08rem; font-weight:700;">👉 会。</div>
+                <div class="bubble-pinyin" style="font-size:0.84rem; font-weight:600; margin-top:0.15rem;">Huì.</div>
+                <div class="bubble-arti" style="font-size:0.82rem; color:#334155; margin-top:0.25rem; border-top:none; padding-top:0;"><strong>Arti:</strong> Bisa.</div>
               </div>
             </div>
           </div>
@@ -2007,15 +1997,9 @@
               </div>
               <div style="background:#fff1f2; border:1px solid #fecdd3; border-radius:10px; padding:0.75rem 1rem; margin-top:0.6rem; cursor:pointer;" onclick="playPinyin('Bú shì.')">
                 <div style="font-size:0.82rem; font-weight:700; color:#9f1239; margin-bottom:0.25rem;">✅ Jawaban yang Tepat:</div>
-                <div style="font-family:'Noto Sans SC', sans-serif; font-size:1.08rem; font-weight:700;">
-                  👉 <span style="color:#e11d48;">不</span><span style="color:#2563eb;">是</span>。
-                </div>
-                <div style="font-size:0.84rem; font-weight:600; margin-top:0.15rem;">
-                  <em><span style="color:#e11d48;">Bú</span> <span style="color:#2563eb;">shì</span>.</em>
-                </div>
-                <div style="font-size:0.82rem; color:#334155; margin-top:0.25rem;">
-                  <strong>Arti:</strong> Bukan.
-                </div>
+                <div class="bubble-hanzi" style="font-size:1.08rem; font-weight:700;">👉 不是。</div>
+                <div class="bubble-pinyin" style="font-size:0.84rem; font-weight:600; margin-top:0.15rem;">Bú shì.</div>
+                <div class="bubble-arti" style="font-size:0.82rem; color:#334155; margin-top:0.25rem; border-top:none; padding-top:0;"><strong>Arti:</strong> Bukan.</div>
               </div>
             </div>
           </div>
@@ -2035,15 +2019,9 @@
               </div>
               <div style="background:#fff1f2; border:1px solid #fecdd3; border-radius:10px; padding:0.75rem 1rem; margin-top:0.6rem; cursor:pointer;" onclick="playPinyin('Shì de, tāmen fēicháng máng.')">
                 <div style="font-size:0.82rem; font-weight:700; color:#9f1239; margin-bottom:0.25rem;">✅ Jawaban yang Tepat:</div>
-                <div style="font-family:'Noto Sans SC', sans-serif; font-size:1.08rem; font-weight:700;">
-                  👉 <span style="color:#e11d48;">是</span><span style="color:#2563eb;">的</span>，<span style="color:#16a34a;">他</span><span style="color:#ea580c;">们</span><span style="color:#7c3aed;">非</span><span style="color:#0891b2;">常</span><span style="color:#d97706;">忙</span>。
-                </div>
-                <div style="font-size:0.84rem; font-weight:600; margin-top:0.15rem;">
-                  <em><span style="color:#e11d48;">Shì</span> <span style="color:#2563eb;">de</span>, <span style="color:#16a34a;">tā</span><span style="color:#ea580c;">men</span> <span style="color:#7c3aed;">fēi</span><span style="color:#0891b2;">cháng</span> <span style="color:#d97706;">máng</span>.</em>
-                </div>
-                <div style="font-size:0.82rem; color:#334155; margin-top:0.25rem;">
-                  <strong>Arti:</strong> Ya, mereka sangat sibuk.
-                </div>
+                <div class="bubble-hanzi" style="font-size:1.08rem; font-weight:700;">👉 是的，他们非常忙。</div>
+                <div class="bubble-pinyin" style="font-size:0.84rem; font-weight:600; margin-top:0.15rem;">Shì de, tāmen fēicháng máng.</div>
+                <div class="bubble-arti" style="font-size:0.82rem; color:#334155; margin-top:0.25rem; border-top:none; padding-top:0;"><strong>Arti:</strong> Ya, mereka sangat sibuk.</div>
               </div>
             </div>
           </div>
@@ -2078,40 +2056,40 @@
             <div class="selection-item" style="border-color:#e9d5ff;" onclick="playPinyin('shàngxué')" title="Klik dengar: shàngxué">
               <span class="selection-letter" style="background:#f3e8ff; color:#6b21a8;">A</span>
               <div>
-                <strong><span style="color:#e11d48; font-weight:700;">上</span><span style="color:#2563eb; font-weight:700;">学</span></strong>
-                <span class="selection-pinyin">(<span style="color:#e11d48; font-weight:600;">shàng</span> <span style="color:#2563eb; font-weight:600;">xué</span>)</span>
+                <strong>上学</strong>
+                <span class="selection-pinyin">(shàng xué)</span>
                 <span class="selection-arti" style="color:#475569; font-size:0.82rem; margin-left:0.2rem;">= masuk sekolah</span>
               </div>
             </div>
             <div class="selection-item" style="border-color:#e9d5ff;" onclick="playPinyin('le')" title="Klik dengar: le">
               <span class="selection-letter" style="background:#f3e8ff; color:#6b21a8;">B</span>
               <div>
-                <strong><span style="color:#16a34a; font-weight:700;">了</span></strong>
-                <span class="selection-pinyin">(<span style="color:#16a34a; font-weight:600;">le</span>)</span>
+                <strong>了</strong>
+                <span class="selection-pinyin">(le)</span>
                 <span class="selection-arti" style="color:#475569; font-size:0.82rem; margin-left:0.2rem;">= partikel selesai</span>
               </div>
             </div>
             <div class="selection-item" style="border-color:#e9d5ff;" onclick="playPinyin('dōu')" title="Klik dengar: dōu">
               <span class="selection-letter" style="background:#f3e8ff; color:#6b21a8;">C</span>
               <div>
-                <strong><span style="color:#ea580c; font-weight:700;">都</span></strong>
-                <span class="selection-pinyin">(<span style="color:#ea580c; font-weight:600;">dōu</span>)</span>
+                <strong>都</strong>
+                <span class="selection-pinyin">(dōu)</span>
                 <span class="selection-arti" style="color:#475569; font-size:0.82rem; margin-left:0.2rem;">= semua</span>
               </div>
             </div>
             <div class="selection-item" style="border-color:#e9d5ff;" onclick="playPinyin('tīngjiàn')" title="Klik dengar: tīngjiàn">
               <span class="selection-letter" style="background:#f3e8ff; color:#6b21a8;">D</span>
               <div>
-                <strong><span style="color:#7c3aed; font-weight:700;">听</span><span style="color:#0891b2; font-weight:700;">见</span></strong>
-                <span class="selection-pinyin">(<span style="color:#7c3aed; font-weight:600;">tīng</span> <span style="color:#0891b2; font-weight:600;">jiàn</span>)</span>
+                <strong>听见</strong>
+                <span class="selection-pinyin">(tīng jiàn)</span>
                 <span class="selection-arti" style="color:#475569; font-size:0.82rem; margin-left:0.2rem;">= mendengar</span>
               </div>
             </div>
             <div class="selection-item" style="border-color:#e9d5ff;" onclick="playPinyin('yǒude')" title="Klik dengar: yǒude">
               <span class="selection-letter" style="background:#f3e8ff; color:#6b21a8;">E</span>
               <div>
-                <strong><span style="color:#d97706; font-weight:700;">有</span><span style="color:#059669; font-weight:700;">的</span></strong>
-                <span class="selection-pinyin">(<span style="color:#d97706; font-weight:600;">yǒu</span> <span style="color:#059669; font-weight:600;">de</span>)</span>
+                <strong>有的</strong>
+                <span class="selection-pinyin">(yǒu de)</span>
                 <span class="selection-arti" style="color:#475569; font-size:0.82rem; margin-left:0.2rem;">= beberapa / ada yang</span>
               </div>
             </div>
@@ -2124,12 +2102,12 @@
             <div class="item-title" style="align-items:flex-start;">
               <span class="item-number" style="background:#8e44ad; font-family:'Poppins', sans-serif; flex-shrink:0; margin-top:0.15rem;">1</span>
               <div>
-                <div class="bubble-pinyin" style="font-size:0.85rem; font-weight:600; color:#8e44ad; margin-top:0;">Wǒ xiě ______ hěn duō Hànzì.</div>
-                <div class="bubble-hanzi" style="font-size:1.05rem; font-weight:700;">我写 ______ 很多汉字。</div>
+                <div class="bubble-pinyin" style="font-size:0.85rem; font-weight:600; color:#8e44ad; margin-top:0;">Wǒ xiěle hěn duō Hànzì.</div>
+                <div class="bubble-hanzi" style="font-size:1.05rem; font-weight:700;">我写了很多汉字。</div>
               </div>
             </div>
             <div class="item-body" style="cursor:pointer; display:flex; flex-direction:column; gap:0.45rem;" onclick="playPinyin('Wǒ xiěle hěn duō Hànzì.')">
-              <p style="margin:0;"><strong>Pilihan yang tepat:</strong> B. <strong style="font-family:'Noto Sans SC', sans-serif; font-size:1.05rem;">了</strong> <span class="inline-pinyin">(le)</span></p>
+              <p style="margin:0;"><strong>Pilihan yang tepat:</strong> B. <span class="color-pair"><strong class="obj-hz" style="font-size:1.05rem;">了</strong> <span class="obj-py">le</span></span></p>
               <div style="background:#f8fafc; border-radius:8px; padding:0.65rem 0.85rem; border:1px solid var(--border);">
                 <div class="bubble-pinyin" style="font-size:0.85rem; font-weight:600; color:#8e44ad; margin-top:0;">Wǒ xiěle hěn duō Hànzì.</div>
                 <div class="bubble-hanzi" style="font-size:1.12rem; font-weight:700; color:#1e293b;">👉 我写了很多汉字。</div>
@@ -2142,12 +2120,12 @@
             <div class="item-title" style="align-items:flex-start;">
               <span class="item-number" style="background:#8e44ad; font-family:'Poppins', sans-serif; flex-shrink:0; margin-top:0.15rem;">2</span>
               <div>
-                <div class="bubble-pinyin" style="font-size:0.85rem; font-weight:600; color:#8e44ad; margin-top:0;">Tā méi ______ lǎoshī shuō shénme.</div>
-                <div class="bubble-hanzi" style="font-size:1.05rem; font-weight:700;">他没 ______ 老师说什么。</div>
+                <div class="bubble-pinyin" style="font-size:0.85rem; font-weight:600; color:#8e44ad; margin-top:0;">Tā méi tīngjiàn lǎoshī shuō shénme.</div>
+                <div class="bubble-hanzi" style="font-size:1.05rem; font-weight:700;">他没听见老师说什么。</div>
               </div>
             </div>
             <div class="item-body" style="cursor:pointer; display:flex; flex-direction:column; gap:0.45rem;" onclick="playPinyin('Tā méi tīngjiàn lǎoshī shuō shénme.')">
-              <p style="margin:0;"><strong>Pilihan yang tepat:</strong> D. <strong style="font-family:'Noto Sans SC', sans-serif; font-size:1.05rem;">听见</strong> <span class="inline-pinyin">(tīngjiàn)</span></p>
+              <p style="margin:0;"><strong>Pilihan yang tepat:</strong> D. <span class="color-pair"><strong class="obj-hz" style="font-size:1.05rem;">听见</strong> <span class="obj-py">tīngjiàn</span></span></p>
               <div style="background:#f8fafc; border-radius:8px; padding:0.65rem 0.85rem; border:1px solid var(--border);">
                 <div class="bubble-pinyin" style="font-size:0.85rem; font-weight:600; color:#8e44ad; margin-top:0;">Tā méi tīngjiàn lǎoshī shuō shénme.</div>
                 <div class="bubble-hanzi" style="font-size:1.12rem; font-weight:700; color:#1e293b;">👉 他没听见老师说什么。</div>
@@ -2160,12 +2138,12 @@
             <div class="item-title" style="align-items:flex-start;">
               <span class="item-number" style="background:#8e44ad; font-family:'Poppins', sans-serif; flex-shrink:0; margin-top:0.15rem;">3</span>
               <div>
-                <div class="bubble-pinyin" style="font-size:0.85rem; font-weight:600; color:#8e44ad; margin-top:0;">Bái Jiāyuè: Nǐmen zuótiān zài chē shàng zuò shénme le? / Chén Tiānzhōng: Wǒ kànle yì běn shū, ______ rén zài shuìjiào.</div>
-                <div class="bubble-hanzi" style="font-size:1.05rem; font-weight:700;">白家月：你们昨天在车上做什么了？ / 陈天中：我看了一本书，______ 人在睡觉。</div>
+                <div class="bubble-pinyin" style="font-size:0.85rem; font-weight:600; color:#8e44ad; margin-top:0;">Bái Jiāyuè: Nǐmen zuótiān zài chē shàng zuò shénme le? / Chén Tiānzhōng: Wǒ kànle yì běn shū, yǒude rén zài shuìjiào.</div>
+                <div class="bubble-hanzi" style="font-size:1.05rem; font-weight:700;">白家月：你们昨天在车上做什么了？ / 陈天中：我看了一本书，有的人在睡觉。</div>
               </div>
             </div>
             <div class="item-body" style="cursor:pointer; display:flex; flex-direction:column; gap:0.45rem;" onclick="playPinyin('Wǒ kànle yì běn shū, yǒude rén zài shuìjiào.')">
-              <p style="margin:0;"><strong>Pilihan yang tepat:</strong> E. <strong style="font-family:'Noto Sans SC', sans-serif; font-size:1.05rem;">有的</strong> <span class="inline-pinyin">(yǒude)</span></p>
+              <p style="margin:0;"><strong>Pilihan yang tepat:</strong> E. <span class="color-pair"><strong class="obj-hz" style="font-size:1.05rem;">有的</strong> <span class="obj-py">yǒude</span></span></p>
               <div style="background:#f8fafc; border-radius:8px; padding:0.65rem 0.85rem; border:1px solid var(--border);">
                 <div class="bubble-pinyin" style="font-size:0.85rem; font-weight:600; color:#8e44ad; margin-top:0;">Wǒ kànle yì běn shū, yǒude rén zài shuìjiào.</div>
                 <div class="bubble-hanzi" style="font-size:1.12rem; font-weight:700; color:#1e293b;">👉 我看了一本书，有的人在睡觉。</div>
@@ -2178,12 +2156,12 @@
             <div class="item-title" style="align-items:flex-start;">
               <span class="item-number" style="background:#8e44ad; font-family:'Poppins', sans-serif; flex-shrink:0; margin-top:0.15rem;">4</span>
               <div>
-                <div class="bubble-pinyin" style="font-size:0.85rem; font-weight:600; color:#8e44ad; margin-top:0;">Liú Míng: Míngnián ______ hòu, tāmen ______ máng le. / Wáng Yīxuě: Shì de.</div>
-                <div class="bubble-hanzi" style="font-size:1.05rem; font-weight:700;">刘明：明年 ______ 后，他们 ______ 忙了。 / 王一雪：是的。</div>
+                <div class="bubble-pinyin" style="font-size:0.85rem; font-weight:600; color:#8e44ad; margin-top:0;">Liú Míng: Míngnián shàngxué hòu, tāmen dōu máng le. / Wáng Yīxuě: Shì de.</div>
+                <div class="bubble-hanzi" style="font-size:1.05rem; font-weight:700;">刘明：明年上学后，他们都忙了。 / 王一雪：是的。</div>
               </div>
             </div>
             <div class="item-body" style="cursor:pointer; display:flex; flex-direction:column; gap:0.45rem;" onclick="playPinyin('Míngnián shàngxué hòu, tāmen dōu máng le.')">
-              <p style="margin:0;"><strong>Pilihan yang tepat:</strong> A. <strong style="font-family:'Noto Sans SC', sans-serif; font-size:1.05rem;">上学</strong> <span class="inline-pinyin">(shàngxué)</span> dan C. <strong style="font-family:'Noto Sans SC', sans-serif; font-size:1.05rem;">都</strong> <span class="inline-pinyin">(dōu)</span></p>
+              <p style="margin:0;"><strong>Pilihan yang tepat:</strong> A. <span class="color-pair"><strong class="obj-hz" style="font-size:1.05rem;">上学</strong> <span class="obj-py">shàngxué</span></span> dan C. <span class="color-pair"><strong class="obj-hz" style="font-size:1.05rem;">都</strong> <span class="obj-py">dōu</span></span></p>
               <div style="background:#f8fafc; border-radius:8px; padding:0.65rem 0.85rem; border:1px solid var(--border);">
                 <div class="bubble-pinyin" style="font-size:0.85rem; font-weight:600; color:#8e44ad; margin-top:0;">Míngnián shàngxué hòu, tāmen dōu máng le.</div>
                 <div class="bubble-hanzi" style="font-size:1.12rem; font-weight:700; color:#1e293b;">👉 明年上学后，他们都忙了。</div>
@@ -2212,13 +2190,13 @@
                 <div class="bubble-arti" style="font-size:0.8rem; color:#475569; margin-top:0.25rem; border-top:1px dashed #fecdd3; padding-top:0.25rem;">→ <strong>Arti:</strong> Kemarin kami mengikuti kelas, tidak pergi menonton film.</div>
               </div>
               <div style="background:#fff1f2; border:1px solid #fecdd3; border-radius:10px; padding:0.7rem 0.95rem; cursor:pointer;" onclick="playPinyin('Jīdàn, miànbāo wǒ dōu xǐhuan.')">
-                <div style="font-size:0.86rem; margin-bottom:0.35rem;"><strong>Gambar 3 (Telur &amp; roti di atas piring — <span style="font-family:'Noto Sans SC', sans-serif;">鸡蛋、面包我 ______。</span>):</strong></div>
+                <div style="font-size:0.86rem; margin-bottom:0.35rem;"><strong>Gambar 3 (Telur &amp; roti di atas piring — <span style="font-family:'Noto Sans SC', sans-serif;">鸡蛋、面包我都喜欢。</span>):</strong></div>
                 <div class="bubble-pinyin" style="font-size:0.85rem; font-weight:600; color:#be123c; margin-top:0;">Jīdàn, miànbāo wǒ dōu xǐhuan.</div>
                 <div class="bubble-hanzi" style="font-size:1.12rem; font-weight:700; color:#1e293b;">👉 鸡蛋、面包我都喜欢。</div>
                 <div class="bubble-arti" style="font-size:0.8rem; color:#475569; margin-top:0.25rem; border-top:1px dashed #fecdd3; padding-top:0.25rem;">→ <strong>Arti:</strong> Telur dan roti semuanya saya suka. (Pola: <strong>都</strong>)</div>
               </div>
               <div style="background:#fff1f2; border:1px solid #fecdd3; border-radius:10px; padding:0.7rem 0.95rem; cursor:pointer;" onclick="playPinyin('Lǎoshī shuō: Shàngkè le!')">
-                <div style="font-size:0.86rem; margin-bottom:0.35rem;"><strong>Gambar 4 (Guru &amp; siswa mengangkat tangan di kelas — <span style="font-family:'Noto Sans SC', sans-serif;">老师说：“________！”</span>):</strong></div>
+                <div style="font-size:0.86rem; margin-bottom:0.35rem;"><strong>Gambar 4 (Guru &amp; siswa mengangkat tangan di kelas — <span style="font-family:'Noto Sans SC', sans-serif;">老师说：“上课了！”</span>):</strong></div>
                 <div class="bubble-pinyin" style="font-size:0.85rem; font-weight:600; color:#be123c; margin-top:0;">Lǎoshī shuō: “Shàngkè le!”</div>
                 <div class="bubble-hanzi" style="font-size:1.12rem; font-weight:700; color:#1e293b;">👉 老师说：“上课了！”</div>
                 <div class="bubble-arti" style="font-size:0.8rem; color:#475569; margin-top:0.25rem; border-top:1px dashed #fecdd3; padding-top:0.25rem;">→ <strong>Arti:</strong> Guru berkata: “Kelas sudah dimulai!”</div>
@@ -2399,10 +2377,17 @@
         }
       });
 
-      document.querySelectorAll('.bubble').forEach(bubble => {
-        const hzEl = bubble.querySelector('.bubble-hanzi');
-        const pyEl = bubble.querySelector('.bubble-pinyin');
-        if (!hzEl || !pyEl) return;
+      document.querySelectorAll('.bubble-hanzi').forEach(hzEl => {
+        let pyEl = null;
+        if (hzEl.previousElementSibling && hzEl.previousElementSibling.classList.contains('bubble-pinyin')) {
+          pyEl = hzEl.previousElementSibling;
+        } else if (hzEl.nextElementSibling && hzEl.nextElementSibling.classList.contains('bubble-pinyin')) {
+          pyEl = hzEl.nextElementSibling;
+        } else {
+          const item = hzEl.closest('.bubble') || hzEl.closest('.bubble-wrap') || hzEl.parentElement;
+          if (item) pyEl = item.querySelector('.bubble-pinyin');
+        }
+        if (!pyEl) return;
 
         if (!hzEl.dataset.origHtml) hzEl.dataset.origHtml = hzEl.innerHTML;
         if (!pyEl.dataset.origHtml) pyEl.dataset.origHtml = pyEl.innerHTML;
@@ -2438,31 +2423,31 @@
         pyEl.innerHTML = res.pinyin;
       });
 
-      document.querySelectorAll('.classroom-box, .dialog-box').forEach(box => {
-        box.querySelectorAll('.bubble-hanzi').forEach(hzEl => {
-          let pyEl = null;
-          if (hzEl.previousElementSibling && hzEl.previousElementSibling.classList.contains('bubble-pinyin')) {
-            pyEl = hzEl.previousElementSibling;
-          } else if (hzEl.nextElementSibling && hzEl.nextElementSibling.classList.contains('bubble-pinyin')) {
-            pyEl = hzEl.nextElementSibling;
-          } else {
-            const item = hzEl.closest('.bubble-wrap') || hzEl.parentElement;
-            if (item) pyEl = item.querySelector('.bubble-pinyin');
-          }
-          if (!pyEl) return;
+      document.querySelectorAll('.selection-item').forEach(item => {
+        const hzEl = item.querySelector('strong');
+        const pyEl = item.querySelector('.selection-pinyin');
+        if (!hzEl || !pyEl) return;
+        if (!hzEl.dataset.origHtml) hzEl.dataset.origHtml = hzEl.innerHTML;
+        if (!pyEl.dataset.origHtml) pyEl.dataset.origHtml = pyEl.innerHTML;
+        const res = colorizePair(hzEl.dataset.origHtml, pyEl.dataset.origHtml, charColorMap);
+        hzEl.innerHTML = res.hanzi;
+        pyEl.innerHTML = res.pinyin;
+      });
 
-          if (!hzEl.dataset.origHtml) hzEl.dataset.origHtml = hzEl.innerHTML;
-          if (!pyEl.dataset.origHtml) pyEl.dataset.origHtml = pyEl.innerHTML;
-
-          const res = colorizePair(hzEl.dataset.origHtml, pyEl.dataset.origHtml, charColorMap);
-          hzEl.innerHTML = res.hanzi;
-          pyEl.innerHTML = res.pinyin;
-        });
+      document.querySelectorAll('.obj-hz').forEach(hzEl => {
+        const parent = hzEl.closest('.color-pair') || hzEl.parentElement;
+        const pyEl = parent ? parent.querySelector('.obj-py') : null;
+        if (!pyEl) return;
+        if (!hzEl.dataset.origHtml) hzEl.dataset.origHtml = hzEl.innerHTML;
+        if (!pyEl.dataset.origHtml) pyEl.dataset.origHtml = pyEl.innerHTML;
+        const res = colorizePair(hzEl.dataset.origHtml, pyEl.dataset.origHtml, charColorMap);
+        hzEl.innerHTML = res.hanzi;
+        pyEl.innerHTML = res.pinyin;
       });
     }
 
     function removeColors() {
-      const selector = '.bubble-hanzi, .bubble-pinyin, .word-char, .word-pinyin, .speaker-hanzi, .speaker-pinyin, .classroom-box .bubble-hanzi, .classroom-box .bubble-pinyin, .dialog-box .bubble-hanzi, .dialog-box .bubble-pinyin';
+      const selector = '.bubble-hanzi, .bubble-pinyin, .word-char, .word-pinyin, .speaker-hanzi, .speaker-pinyin, .selection-item strong, .selection-pinyin, .obj-hz, .obj-py';
       document.querySelectorAll(selector).forEach(el => {
         if (el.dataset.origHtml !== undefined) {
           el.innerHTML = el.dataset.origHtml;

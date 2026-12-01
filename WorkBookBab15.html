@@ -2001,7 +2001,6 @@
     .dialog5-pinyin {
       font-size: 0.88rem;
       color: #3b82f6;
-      font-style: italic;
       margin-top: 2px;
       display: none;
     }
@@ -2992,6 +2991,7 @@
       grid-template-columns: 1fr;
     }
   }
+      .bubble-pinyin, .speaker-pinyin, .word-pinyin, .twister-pinyin, .selection-pinyin, .obj-py, .inline-py, .inline-pinyin, .opt-py, .vocab-py, .dialog-py, .dialog5-pinyin, .soal-py, .dialog-soal-py, .soal-option-py, .erhua-py, .pair-py, .match-py, .cloze-py, .pair-box-py, .phonetic-pinyin, .phonetic-pinyin-toned, .tone-opt-pinyin, .quiz-options em, .comp-quiz-badge em { font-style: normal !important; }
   </style>
 </head>
 <body class="show-pinyin show-arti show-vocab">
@@ -4253,13 +4253,13 @@
               <!-- Pilihan Jawaban Soal 9 -->
               <div class="quiz-options" style="display:flex; flex-wrap:wrap; gap:0.65rem;">
                 <span class="quiz-option-btn correct" onclick="playWord('西安', 'Xī\'ān')" style="background:#dcfce7; border:1.5px solid #16a34a; border-radius:8px; padding:0.5rem 0.85rem; font-weight:600; cursor:pointer;">
-                  A. <span class="opt-hz" style="font-weight:700; color:#15803d;">西安</span> <em class="opt-py" style="color:#16a34a;">(Xī'ān)</em> <span class="opt-trans" style="color:#334155;">= Xi'an</span> <span class="quiz-check" style="color:#16a34a; font-weight:800;">✓</span>
+                  A. <span class="opt-hz" style="font-weight:700; color:#15803d;">西安</span> <span class="opt-py" style="color:#16a34a;">(Xī'ān)</span> <span class="opt-trans" style="color:#334155;">= Xi'an</span> <span class="quiz-check" style="color:#16a34a; font-weight:800;">✓</span>
                 </span>
                 <span class="quiz-option-btn" onclick="playWord('北京', 'Běijīng')" style="background:#ffffff; border:1.5px solid #e2e8f0; border-radius:8px; padding:0.5rem 0.85rem; font-weight:600; cursor:pointer;">
-                  B. <span class="opt-hz">北京</span> <em class="opt-py">(Běijīng)</em> <span class="opt-trans">= Beijing</span>
+                  B. <span class="opt-hz">北京</span> <span class="opt-py">(Běijīng)</span> <span class="opt-trans">= Beijing</span>
                 </span>
                 <span class="quiz-option-btn" onclick="playWord('上海', 'Shànghǎi')" style="background:#ffffff; border:1.5px solid #e2e8f0; border-radius:8px; padding:0.5rem 0.85rem; font-weight:600; cursor:pointer;">
-                  C. <span class="opt-hz">上海</span> <em class="opt-py">(Shànghǎi)</em> <span class="opt-trans">= Shanghai</span>
+                  C. <span class="opt-hz">上海</span> <span class="opt-py">(Shànghǎi)</span> <span class="opt-trans">= Shanghai</span>
                 </span>
               </div>
 
@@ -4298,13 +4298,13 @@
               <!-- Pilihan Jawaban Soal 10 -->
               <div class="quiz-options" style="display:flex; flex-wrap:wrap; gap:0.65rem;">
                 <span class="quiz-option-btn" onclick="playWord('坐飞机', 'zuò fēijī')" style="background:#ffffff; border:1.5px solid #e2e8f0; border-radius:8px; padding:0.5rem 0.85rem; font-weight:600; cursor:pointer;">
-                  A. <span class="opt-hz">坐飞机</span> <em class="opt-py">(zuò fēijī)</em> <span class="opt-trans">= Naik pesawat</span>
+                  A. <span class="opt-hz">坐飞机</span> <span class="opt-py">(zuò fēijī)</span> <span class="opt-trans">= Naik pesawat</span>
                 </span>
                 <span class="quiz-option-btn correct" onclick="playWord('坐火车', 'zuò huǒchē')" style="background:#dcfce7; border:1.5px solid #16a34a; border-radius:8px; padding:0.5rem 0.85rem; font-weight:600; cursor:pointer;">
-                  B. <span class="opt-hz" style="font-weight:700; color:#15803d;">坐火车</span> <em class="opt-py" style="color:#16a34a;">(zuò huǒchē)</em> <span class="opt-trans" style="color:#334155;">= Naik kereta api</span> <span class="quiz-check" style="color:#16a34a; font-weight:800;">✓</span>
+                  B. <span class="opt-hz" style="font-weight:700; color:#15803d;">坐火车</span> <span class="opt-py" style="color:#16a34a;">(zuò huǒchē)</span> <span class="opt-trans" style="color:#334155;">= Naik kereta api</span> <span class="quiz-check" style="color:#16a34a; font-weight:800;">✓</span>
                 </span>
                 <span class="quiz-option-btn" onclick="playWord('坐出租车', 'zuò chūzūchē')" style="background:#ffffff; border:1.5px solid #e2e8f0; border-radius:8px; padding:0.5rem 0.85rem; font-weight:600; cursor:pointer;">
-                  C. <span class="opt-hz">坐出租车</span> <em class="opt-py">(zuò chūzūchē)</em> <span class="opt-trans">= Naik taksi</span>
+                  C. <span class="opt-hz">坐出租车</span> <span class="opt-py">(zuò chūzūchē)</span> <span class="opt-trans">= Naik taksi</span>
                 </span>
               </div>
 
