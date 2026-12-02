@@ -155,6 +155,15 @@
       color: #0f172a;
       transform: translateX(-2px);
     }
+    .nav-pager-btn.next {
+      background: var(--primary);
+      color: #ffffff;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+    }
+    .nav-pager-btn.next:hover {
+      background: var(--primary-dark);
+      transform: translateX(2px);
+    }
 
     /* ── LAYOUT WRAP ── */
     .wrap {
@@ -710,7 +719,10 @@
       </div>
 
       <div class="nav-side-right">
-        <!-- Bab 16 saat ini adalah bab terbaru (HSK 2 Pelajaran 1) -->
+        <a href="Bab17.html" class="nav-pager-btn next" title="Lanjut ke Bab 17">
+          <span>Bab 17</span>
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>
+        </a>
       </div>
     </div>
   </nav>
@@ -1783,15 +1795,15 @@
                 <div style="border-top:1px dashed #e2e8f0; padding-top:0.65rem;">
                   <div style="font-size:0.84rem; font-weight:700; color:#92400e; margin-bottom:0.5rem;">🟥 完成对话 · Latihan Dialog Lengkap (Pola “是……的”):</div>
                   <div style="display:flex; flex-direction:column; gap:0.6rem;">
-                    <div style="background:#fffbeb; border-radius:8px; padding:0.7rem 0.9rem; border:1px solid #fde68a; cursor:pointer;" onclick="playWord('你是坐车来学校的吗？是的，我是坐车来的。','Nǐ shì zuòchē lái xuéxiào de ma? Shì de, wǒ shì zuòchē lái de.')">
-                      <div class="bubble-pinyin" style="margin-top:0; font-size:0.83rem; font-weight:600; color:#b45309;">A: Nǐ shì zuòchē lái xuéxiào de ma? / B: Shì de, wǒ shì zuòchē lái de.</div>
-                      <div class="bubble-hanzi" style="font-size:1.1rem; font-weight:700;">（1）A: 你是坐车来学校的吗？ B: <u>是的，我是坐车来的</u>。</div>
-                      <div class="bubble-arti" style="font-size:0.8rem;">→ <strong>Arti:</strong> A: Apakah kamu ke sekolah naik mobil/bus? / B: Ya, saya datang naik mobil/bus. (Atau negatif: 不是，我不是坐车来的。)</div>
+                    <div style="background:#fffbeb; border-radius:8px; padding:0.7rem 0.9rem; border:1px solid #fde68a; cursor:pointer;" onclick="playWord('你是坐车来学校的吗？我是坐车来学校的。','Nǐ shì zuòchē lái xuéxiào de ma? Wǒ shì zuòchē lái xuéxiào de.')">
+                      <div class="bubble-pinyin" style="margin-top:0; font-size:0.83rem; font-weight:600; color:#b45309;">A: Nǐ shì zuòchē lái xuéxiào de ma? / B: Wǒ shì zuòchē lái xuéxiào de.</div>
+                      <div class="bubble-hanzi" style="font-size:1.1rem; font-weight:700;">（1）A: 你是坐车来学校的吗？ B: <u>我是坐车来学校的</u>。</div>
+                      <div class="bubble-arti" style="font-size:0.8rem;">→ <strong>Arti:</strong> A: Apakah kamu naik mobil datang ke sekolah? / B: Saya datang ke sekolah naik mobil.</div>
                     </div>
-                    <div style="background:#fffbeb; border-radius:8px; padding:0.7rem 0.9rem; border:1px solid #fde68a; cursor:pointer;" onclick="playWord('你今天是几点到学校的？我是今天早上八点到学校的。','Nǐ jīntiān shì jǐ diǎn dào xuéxiào de? Wǒ shì jīntiān zǎoshang bā diǎn dào xuéxiào de.')">
-                      <div class="bubble-pinyin" style="margin-top:0; font-size:0.83rem; font-weight:600; color:#b45309;">A: Nǐ jīntiān shì jǐ diǎn dào xuéxiào de? / B: Wǒ shì jīntiān zǎoshang bā diǎn dào xuéxiào de.</div>
-                      <div class="bubble-hanzi" style="font-size:1.1rem; font-weight:700;">（2）A: 你今天是几点到学校的？ B: <u>我是今天早上八点到学校的</u>。</div>
-                      <div class="bubble-arti" style="font-size:0.8rem;">→ <strong>Arti:</strong> A: Hari ini kamu tiba di sekolah jam berapa? / B: Saya tiba di sekolah tadi pagi jam delapan.</div>
+                    <div style="background:#fffbeb; border-radius:8px; padding:0.7rem 0.9rem; border:1px solid #fde68a; cursor:pointer;" onclick="playWord('你今天是几点到学校的？我今天是八点到学校的。','Nǐ jīntiān shì jǐ diǎn dào xuéxiào de? Wǒ jīntiān shì bā diǎn dào xuéxiào de.')">
+                      <div class="bubble-pinyin" style="margin-top:0; font-size:0.83rem; font-weight:600; color:#b45309;">A: Nǐ jīntiān shì jǐ diǎn dào xuéxiào de? / B: Wǒ jīntiān shì bā diǎn dào xuéxiào de.</div>
+                      <div class="bubble-hanzi" style="font-size:1.1rem; font-weight:700;">（2）A: 你今天是几点到学校的？ B: <u>我今天是八点到学校的</u>。</div>
+                      <div class="bubble-arti" style="font-size:0.8rem;">→ <strong>Arti:</strong> A: Kamu hari ini jam berapa tiba di sekolah? / B: Saya hari ini tiba di sekolah jam delapan.</div>
                     </div>
                     <div style="background:#fffbeb; border-radius:8px; padding:0.7rem 0.9rem; border:1px solid #fde68a; cursor:pointer;" onclick="playWord('你是在哪儿看见安妮的？我是在书店看见安妮的。','Nǐ shì zài nǎr kànjiàn Ānnī de? Wǒ shì zài shūdiàn kànjiàn Ānnī de.')">
                       <div class="bubble-pinyin" style="margin-top:0; font-size:0.83rem; font-weight:600; color:#b45309;">A: Nǐ shì zài nǎr kànjiàn Ānnī de? / B: Wǒ shì zài shūdiàn kànjiàn Ānnī de.</div>
@@ -2029,6 +2041,82 @@
               <div class="word-arti">conj. kalau begitu / maka (then)</div>
             </div>
           </div>
+
+          <!-- Catatan Tambahan Kosakata Teks 3 (Kata 7 – 10) -->
+          <div style="border-top:1px dashed #e2e8f0; padding-top:0.85rem; margin-top:1rem;">
+            <div style="font-size:0.84rem; font-weight:700; color:var(--primary-dark); margin-bottom:0.65rem; display:flex; align-items:center; gap:0.4rem;">
+              <span>📝 Catatan Pola, Sinonim &amp; Contoh Penggunaan · 生词笔记 (Kata 7 – 10)</span>
+            </div>
+            <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(260px, 1fr)); gap:0.75rem;">
+              <!-- 7. 帮忙 -->
+              <div style="background:#f8fafc; border-radius:10px; padding:0.75rem 0.9rem; border:1px solid var(--border); border-left:4px solid var(--primary); display:flex; flex-direction:column; gap:0.45rem;">
+                <div style="font-size:0.82rem; font-weight:700; color:var(--primary-dark);">
+                  ⑦ <span class="color-pair"><strong class="obj-hz">帮忙</strong> <span class="obj-py">bāng máng</span></span> · <span style="background:#fef3c7; color:#92400e; padding:0.1rem 0.45rem; border-radius:6px; font-size:0.75rem;">pola V – O (帮 V + 忙 O)</span>
+                </div>
+                <div style="background:#fff; border-radius:8px; padding:0.55rem 0.75rem; border:1px solid var(--border); cursor:pointer;" onclick="playWord('帮个忙','bāng ge máng')" title="Klik dengar: 帮个忙">
+                  <div class="bubble-pinyin" style="margin-top:0; font-size:0.82rem; font-weight:600; color:#b45309;">bāng ge máng</div>
+                  <div class="bubble-hanzi" style="font-size:1.1rem; font-weight:700;">帮个忙</div>
+                  <div class="bubble-arti" style="font-size:0.79rem; margin-top:0.25rem; padding-top:0.25rem;">→ Bantu sebentar / tolong bantu (sisipan <strong>个</strong> di tengah V–O).</div>
+                </div>
+                <div style="background:#fff; border-radius:8px; padding:0.55rem 0.75rem; border:1px solid var(--border); cursor:pointer;" onclick="playWord('吃饭','chī fàn')" title="Klik dengar: 吃饭">
+                  <div class="bubble-pinyin" style="margin-top:0; font-size:0.82rem; font-weight:600; color:#b45309;">chī fàn</div>
+                  <div class="bubble-hanzi" style="font-size:1.1rem; font-weight:700;">吃饭</div>
+                  <div class="bubble-arti" style="font-size:0.79rem; margin-top:0.25rem; padding-top:0.25rem;">→ Contoh pola <strong>V – O</strong> serupa (吃 V + 饭 O).</div>
+                </div>
+                <div style="background:#fffbeb; border-radius:8px; padding:0.5rem 0.75rem; border:1px solid #fde68a; font-size:0.78rem; color:#78350f; line-height:1.45;">
+                  📌 <strong>Catatan:</strong> Karena sudah berbentuk <strong>V–O</strong> (<em>离合词</em>), <strong>belakangnya tidak boleh langsung diberi objek</strong> (mis. tidak boleh <em>帮忙你</em>).
+                </div>
+              </div>
+
+              <!-- 8. 不好意思 -->
+              <div style="background:#f8fafc; border-radius:10px; padding:0.75rem 0.9rem; border:1px solid var(--border); border-left:4px solid #dc2626; display:flex; flex-direction:column; gap:0.45rem;">
+                <div style="font-size:0.82rem; font-weight:700; color:#b91c1c;">
+                  ⑧ <span class="color-pair"><strong class="obj-hz">不好意思</strong> <span class="obj-py">bù hǎo yì si</span></span> · <span style="background:#fee2e2; color:#991b1b; padding:0.1rem 0.45rem; border-radius:6px; font-size:0.75rem;">ungkapan maaf / sungkan</span>
+                </div>
+                <div style="background:#fff; border-radius:8px; padding:0.55rem 0.75rem; border:1px solid var(--border); cursor:pointer;" onclick="playWord('抱歉','bàoqiàn')" title="Klik dengar: 抱歉">
+                  <div class="bubble-pinyin" style="margin-top:0; font-size:0.82rem; font-weight:600; color:#b91c1c;">bào qiàn</div>
+                  <div class="bubble-hanzi" style="font-size:1.1rem; font-weight:700;">抱歉</div>
+                  <div class="bubble-arti" style="font-size:0.79rem; margin-top:0.25rem; padding-top:0.25rem;">→ Maaf / merasa bersalah (padanan lebih formal).</div>
+                </div>
+                <div style="display:grid; grid-template-columns:1fr 1fr; gap:0.45rem;">
+                  <div style="background:#fff; border-radius:8px; padding:0.55rem 0.75rem; border:1px solid var(--border); cursor:pointer;" onclick="playWord('对不起','duìbuqǐ')" title="Klik dengar: 对不起">
+                    <div class="bubble-pinyin" style="margin-top:0; font-size:0.82rem; font-weight:600; color:#b91c1c;">duì bu qǐ</div>
+                    <div class="bubble-hanzi" style="font-size:1.05rem; font-weight:700;">对不起</div>
+                    <div class="bubble-arti" style="font-size:0.78rem; margin-top:0.25rem; padding-top:0.25rem;">→ Maaf.</div>
+                  </div>
+                  <div style="background:#fff; border-radius:8px; padding:0.55rem 0.75rem; border:1px solid var(--border); cursor:pointer;" onclick="playWord('麻烦','máfan')" title="Klik dengar: 麻烦">
+                    <div class="bubble-pinyin" style="margin-top:0; font-size:0.82rem; font-weight:600; color:#b91c1c;">má fan</div>
+                    <div class="bubble-hanzi" style="font-size:1.05rem; font-weight:700;">麻烦</div>
+                    <div class="bubble-arti" style="font-size:0.78rem; margin-top:0.25rem; padding-top:0.25rem;">→ Merepotkan.</div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- 9. 已经 -->
+              <div style="background:#f8fafc; border-radius:10px; padding:0.75rem 0.9rem; border:1px solid var(--border); border-left:4px solid #16a34a; display:flex; flex-direction:column; gap:0.45rem;">
+                <div style="font-size:0.82rem; font-weight:700; color:#15803d;">
+                  ⑨ <span class="color-pair"><strong class="obj-hz">已经</strong> <span class="obj-py">yǐ jīng</span></span> · <span style="background:#dcfce7; color:#166534; padding:0.1rem 0.45rem; border-radius:6px; font-size:0.75rem;">sudah · pola 已经……了</span>
+                </div>
+                <div style="background:#fff; border-radius:8px; padding:0.55rem 0.75rem; border:1px solid var(--border); cursor:pointer;" onclick="playWord('我已经到北京了。','Wǒ yǐjīng dào Běijīng le.')" title="Klik dengar: 我已经到北京了">
+                  <div class="bubble-pinyin" style="margin-top:0; font-size:0.82rem; font-weight:600; color:#15803d;">Wǒ yǐjīng dào Běijīng le.</div>
+                  <div class="bubble-hanzi" style="font-size:1.1rem; font-weight:700;">我<u>已经</u>到北京<u>了</u>。</div>
+                  <div class="bubble-arti" style="font-size:0.79rem; margin-top:0.25rem; padding-top:0.25rem;">→ Saya <strong>sudah</strong> tiba di Beijing.</div>
+                </div>
+              </div>
+
+              <!-- 10. 那 -->
+              <div style="background:#f8fafc; border-radius:10px; padding:0.75rem 0.9rem; border:1px solid var(--border); border-left:4px solid #2563eb; display:flex; flex-direction:column; gap:0.45rem;">
+                <div style="font-size:0.82rem; font-weight:700; color:#1d4ed8;">
+                  ⑩ <span class="color-pair"><strong class="obj-hz">那</strong> <span class="obj-py">nà</span></span> · <span style="background:#dbeafe; color:#1e40af; padding:0.1rem 0.45rem; border-radius:6px; font-size:0.75rem;">kalau begitu</span>
+                </div>
+                <div style="background:#fff; border-radius:8px; padding:0.55rem 0.75rem; border:1px solid var(--border); cursor:pointer;" onclick="playWord('那你找李文吧。','Nà nǐ zhǎo Lǐ Wén ba.')" title="Klik dengar: 那你找李文吧">
+                  <div class="bubble-pinyin" style="margin-top:0; font-size:0.82rem; font-weight:600; color:#1d4ed8;">Nà nǐ zhǎo Lǐ Wén ba.</div>
+                  <div class="bubble-hanzi" style="font-size:1.1rem; font-weight:700;"><u>那</u>你找李文吧。</div>
+                  <div class="bubble-arti" style="font-size:0.79rem; margin-top:0.25rem; padding-top:0.25rem;">→ <strong>Kalau begitu</strong> kamu cari Li Wen saja.</div>
+                </div>
+              </div>
+            </div>
+          </div>
         </div>
       </div>
     </div>
@@ -2133,6 +2221,79 @@
                   (Predikat kalimat pivotal tersusun dari dua frasa verba, di mana objek dari verba pertama berperan sebagai subjek bagi verba kedua. Ketika verba pertama berupa <span class="color-pair"><strong class="obj-hz">请</strong> <span class="obj-py">qǐng</span></span> = mengundang/meminta, <span class="color-pair"><strong class="obj-hz">让</strong> <span class="obj-py">ràng</span></span> = menyuruh/membiarkan, atau <span class="color-pair"><strong class="obj-hz">叫</strong> <span class="obj-py">jiào</span></span> = menyuruh/memanggil, kalimat ini menyatakan meminta/menyuruh seseorang melakukan suatu tindakan.)
                 </div>
 
+                <!-- Catatan Tambahan Perbedaan 请 / 让 / 叫 -->
+                <div style="border-top:1px dashed #e2e8f0; padding-top:0.65rem;">
+                  <div style="font-size:0.84rem; font-weight:700; color:#b45309; margin-bottom:0.55rem;">📝 Catatan Tambahan · Perbedaan Penggunaan 请 (qǐng), 让 (ràng) &amp; 叫 (jiào):</div>
+                  <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(230px, 1fr)); gap:0.65rem;">
+                    <!-- 请 -->
+                    <div style="background:#f8fafc; border-radius:10px; padding:0.75rem 0.9rem; border:1px solid var(--border); border-left:4px solid #16a34a; display:flex; flex-direction:column; gap:0.45rem;">
+                      <div style="font-size:0.82rem; font-weight:700; color:#15803d;">
+                        ① <span class="color-pair"><strong class="obj-hz">请</strong> <span class="obj-py">qǐng</span></span> · <span style="background:#dcfce7; color:#166534; padding:0.1rem 0.45rem; border-radius:6px; font-size:0.74rem;">paling sopan</span>
+                      </div>
+                      <div style="font-size:0.79rem; color:#334155; line-height:1.45;">
+                        Yang <strong>paling sopan</strong> di antara 3 kata ini (<em>“please / silakan”</em>).
+                      </div>
+                      <div style="background:#fff; border-radius:8px; padding:0.55rem 0.75rem; border:1px solid var(--border); cursor:pointer;" onclick="playWord('请坐','qǐng zuò')" title="Klik dengar: 请坐">
+                        <div class="bubble-pinyin" style="margin-top:0; font-size:0.82rem; font-weight:600; color:#15803d;">qǐng zuò</div>
+                        <div class="bubble-hanzi" style="font-size:1.1rem; font-weight:700;">请坐</div>
+                        <div class="bubble-arti" style="font-size:0.79rem; margin-top:0.25rem; padding-top:0.25rem;">→ Silakan duduk.</div>
+                      </div>
+                    </div>
+
+                    <!-- 让 -->
+                    <div style="background:#f8fafc; border-radius:10px; padding:0.75rem 0.9rem; border:1px solid var(--border); border-left:4px solid #dc2626; display:flex; flex-direction:column; gap:0.45rem;">
+                      <div style="font-size:0.82rem; font-weight:700; color:#b91c1c;">
+                        ② <span class="color-pair"><strong class="obj-hz">让</strong> <span class="obj-py">ràng</span></span> · <span style="background:#fee2e2; color:#991b1b; padding:0.1rem 0.45rem; border-radius:6px; font-size:0.74rem;">let / membiarkan / menyuruh</span>
+                      </div>
+                      <div style="font-size:0.79rem; color:#334155; line-height:1.45;">
+                        <em>Let</em> / membiarkan; bisa dipakai juga untuk <strong>menyuruh yang setara / di bawah</strong>.
+                      </div>
+                      <div style="background:#fff; border-radius:8px; padding:0.55rem 0.75rem; border:1px solid var(--border); cursor:pointer;" onclick="playWord('让我想想','ràng wǒ xiǎngxiang')" title="Klik dengar: 让我想想">
+                        <div class="bubble-pinyin" style="margin-top:0; font-size:0.82rem; font-weight:600; color:#b91c1c;">ràng wǒ xiǎngxiang</div>
+                        <div class="bubble-hanzi" style="font-size:1.1rem; font-weight:700;">让我想想</div>
+                        <div class="bubble-arti" style="font-size:0.79rem; margin-top:0.25rem; padding-top:0.25rem;">→ Biarkan aku berpikir.</div>
+                      </div>
+                      <div style="background:#fff; border-radius:8px; padding:0.55rem 0.75rem; border:1px solid var(--border); cursor:pointer;" onclick="playWord('让他过来','ràng tā guòlai')" title="Klik dengar: 让他过来">
+                        <div class="bubble-pinyin" style="margin-top:0; font-size:0.82rem; font-weight:600; color:#b91c1c;">ràng tā guòlai</div>
+                        <div class="bubble-hanzi" style="font-size:1.1rem; font-weight:700;">让他过来</div>
+                        <div class="bubble-arti" style="font-size:0.79rem; margin-top:0.25rem; padding-top:0.25rem;">→ Suruh dia kemari.</div>
+                      </div>
+                    </div>
+
+                    <!-- 叫 -->
+                    <div style="background:#f8fafc; border-radius:10px; padding:0.75rem 0.9rem; border:1px solid var(--border); border-left:4px solid #b45309; display:flex; flex-direction:column; gap:0.45rem;">
+                      <div style="font-size:0.82rem; font-weight:700; color:#92400e;">
+                        ③ <span class="color-pair"><strong class="obj-hz">叫</strong> <span class="obj-py">jiào</span></span> · <span style="background:#fef3c7; color:#92400e; padding:0.1rem 0.45rem; border-radius:6px; font-size:0.74rem;">panggil / bernama / menyuruh</span>
+                      </div>
+                      <div style="font-size:0.79rem; color:#334155; line-height:1.45;">
+                        Dipanggil (biasa dipakai untuk nama) atau bisa juga dipakai untuk panggil / menyuruh.
+                      </div>
+                      <div style="display:grid; grid-template-columns:1fr 1fr; gap:0.45rem;">
+                        <div style="background:#fff; border-radius:8px; padding:0.5rem 0.65rem; border:1px solid var(--border); cursor:pointer;" onclick="playWord('叫出租车','jiào chūzūchē')" title="Klik dengar: 叫出租车">
+                          <div class="bubble-pinyin" style="margin-top:0; font-size:0.78rem; font-weight:600; color:#b45309;">jiào chūzūchē</div>
+                          <div class="bubble-hanzi" style="font-size:1.02rem; font-weight:700;">叫出租车</div>
+                          <div class="bubble-arti" style="font-size:0.76rem; margin-top:0.2rem; padding-top:0.2rem;">→ Panggil taksi.</div>
+                        </div>
+                        <div style="background:#fff; border-radius:8px; padding:0.5rem 0.65rem; border:1px solid var(--border); cursor:pointer;" onclick="playWord('我叫大卫','Wǒ jiào Dàwèi')" title="Klik dengar: 我叫大卫">
+                          <div class="bubble-pinyin" style="margin-top:0; font-size:0.78rem; font-weight:600; color:#b45309;">Wǒ jiào Dàwèi</div>
+                          <div class="bubble-hanzi" style="font-size:1.02rem; font-weight:700;">我叫大卫</div>
+                          <div class="bubble-arti" style="font-size:0.76rem; margin-top:0.2rem; padding-top:0.2rem;">→ Aku dipanggil David (namaku David).</div>
+                        </div>
+                      </div>
+                      <div style="background:#fff; border-radius:8px; padding:0.55rem 0.75rem; border:1px solid var(--border); cursor:pointer;" onclick="playWord('叫他过来','jiào tā guòlai')" title="Klik dengar: 叫他过来">
+                        <div class="bubble-pinyin" style="margin-top:0; font-size:0.82rem; font-weight:600; color:#b45309;">jiào tā guòlai</div>
+                        <div class="bubble-hanzi" style="font-size:1.08rem; font-weight:700;">叫他过来</div>
+                        <div class="bubble-arti" style="font-size:0.78rem; margin-top:0.25rem; padding-top:0.25rem;">→ Suruh dia kemari <em>(lebih sopan pakai <strong>让他过来</strong>)</em>.</div>
+                      </div>
+                      <div style="background:#fff; border-radius:8px; padding:0.55rem 0.75rem; border:1px solid var(--border); cursor:pointer;" onclick="playWord('有人叫你','Yǒu rén jiào nǐ')" title="Klik dengar: 有人叫你">
+                        <div class="bubble-pinyin" style="margin-top:0; font-size:0.82rem; font-weight:600; color:#b45309;">Yǒu rén jiào nǐ</div>
+                        <div class="bubble-hanzi" style="font-size:1.08rem; font-weight:700;">有人叫你</div>
+                        <div class="bubble-arti" style="font-size:0.78rem; margin-top:0.25rem; padding-top:0.25rem;">→ Ada orang panggil kamu.</div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
                 <!-- 例如 -->
                 <div style="border-top:1px dashed #e2e8f0; padding-top:0.65rem;">
                   <div style="font-size:0.84rem; font-weight:700; color:#b45309; margin-bottom:0.5rem;">🟥 例如 · Contoh Kalimat:</div>
@@ -2159,20 +2320,20 @@
                 <div style="border-top:1px dashed #e2e8f0; padding-top:0.65rem;">
                   <div style="font-size:0.84rem; font-weight:700; color:#92400e; margin-bottom:0.5rem;">🟥 完成对话 · Latihan Dialog Lengkap (兼语句):</div>
                   <div style="display:flex; flex-direction:column; gap:0.6rem;">
-                    <div style="background:#fffbeb; border-radius:8px; padding:0.7rem 0.9rem; border:1px solid #fde68a; cursor:pointer;" onclick="playWord('明天我想请你来我家吃饭。好的，我下班后去买点儿菜。','Míngtiān wǒ xiǎng qǐng nǐ lái wǒ jiā chīfàn. Hǎo de, wǒ xiàbān hòu qù mǎi diǎnr cài.')">
-                      <div class="bubble-pinyin" style="margin-top:0; font-size:0.83rem; font-weight:600; color:#b45309;">A: Míngtiān wǒ xiǎng qǐng nǐ lái wǒ jiā chīfàn. / B: Hǎo de, wǒ xiàbān hòu qù mǎi diǎnr cài.</div>
-                      <div class="bubble-hanzi" style="font-size:1.1rem; font-weight:700;">（1）A: 明天我想请<u>你</u>来<u>我家吃饭</u>。 B: 好的，我下班后去买点儿菜。</div>
-                      <div class="bubble-arti" style="font-size:0.8rem;">→ <strong>Arti:</strong> A: Besok saya ingin mengundangmu datang ke rumah saya makan. / B: Baik, sepulang kerja saya beli sedikit sayur.</div>
+                    <div style="background:#fffbeb; border-radius:8px; padding:0.7rem 0.9rem; border:1px solid #fde68a; cursor:pointer;" onclick="playWord('明天我想请白家月来我们家。好的，我下班后去买点儿菜。','Míngtiān wǒ xiǎng qǐng Bái Jiāyuè lái wǒmen jiā. Hǎo de, wǒ xiàbān hòu qù mǎi diǎnr cài.')">
+                      <div class="bubble-pinyin" style="margin-top:0; font-size:0.83rem; font-weight:600; color:#b45309;">A: Míngtiān wǒ xiǎng qǐng Bái Jiāyuè lái wǒmen jiā. / B: Hǎo de, wǒ xiàbān hòu qù mǎi diǎnr cài.</div>
+                      <div class="bubble-hanzi" style="font-size:1.1rem; font-weight:700;">（1）A: 明天我想请<u>白家月</u>来<u>我们家</u>。 B: 好的，我下班后去买点儿菜。</div>
+                      <div class="bubble-arti" style="font-size:0.8rem;">→ <strong>Arti:</strong> A: Besok saya ingin mengundang Bai Jiayue datang ke rumah kita. / B: Baiklah, sepulang kerja saya pergi membeli sedikit sayur.</div>
                     </div>
                     <div style="background:#fffbeb; border-radius:8px; padding:0.7rem 0.9rem; border:1px solid #fde68a; cursor:pointer;" onclick="playWord('家月，王老师让我们去办公室找她。好的，我现在就去找她。','Jiāyuè, Wáng lǎoshī ràng wǒmen qù bàngōngshì zhǎo tā. Hǎo de, wǒ xiànzài jiù qù zhǎo tā.')">
                       <div class="bubble-pinyin" style="margin-top:0; font-size:0.83rem; font-weight:600; color:#b45309;">A: Jiāyuè, Wáng lǎoshī ràng wǒmen qù bàngōngshì zhǎo tā. / B: Hǎo de, wǒ xiànzài jiù qù zhǎo tā.</div>
                       <div class="bubble-hanzi" style="font-size:1.1rem; font-weight:700;">（2）A: 家月，王老师让<u>我们</u>去<u>办公室找她</u>。 B: 好的，我现在就去找她。</div>
                       <div class="bubble-arti" style="font-size:0.8rem;">→ <strong>Arti:</strong> A: Jiayue, Guru Wang menyuruh kita pergi ke kantor menemuinya. / B: Baik, sekarang juga saya pergi menemuinya.</div>
                     </div>
-                    <div style="background:#fffbeb; border-radius:8px; padding:0.7rem 0.9rem; border:1px solid #fde68a; cursor:pointer;" onclick="playWord('小雪，你去哪儿？我去超市。妈妈叫我去买苹果。','Xiǎoxuě, nǐ qù nǎr? Wǒ qù chāoshì. Māma jiào wǒ qù mǎi píngguǒ.')">
-                      <div class="bubble-pinyin" style="margin-top:0; font-size:0.83rem; font-weight:600; color:#b45309;">A: Xiǎoxuě, nǐ qù nǎr? / B: Wǒ qù chāoshì. Māma jiào wǒ qù mǎi píngguǒ.</div>
-                      <div class="bubble-hanzi" style="font-size:1.1rem; font-weight:700;">（3）A: 小雪，你去哪儿？ B: 我去超市。妈妈叫<u>我去买苹果</u>。</div>
-                      <div class="bubble-arti" style="font-size:0.8rem;">→ <strong>Arti:</strong> A: Xiaoxue, kamu mau ke mana? / B: Saya pergi ke supermarket. Ibu menyuruh saya pergi membeli apel.</div>
+                    <div style="background:#fffbeb; border-radius:8px; padding:0.7rem 0.9rem; border:1px solid #fde68a; cursor:pointer;" onclick="playWord('小雪，你去哪儿？我去超市。妈妈叫我买东西。','Xiǎoxuě, nǐ qù nǎr? Wǒ qù chāoshì. Māma jiào wǒ mǎi dōngxi.')">
+                      <div class="bubble-pinyin" style="margin-top:0; font-size:0.83rem; font-weight:600; color:#b45309;">A: Xiǎoxuě, nǐ qù nǎr? / B: Wǒ qù chāoshì. Māma jiào wǒ mǎi dōngxi.</div>
+                      <div class="bubble-hanzi" style="font-size:1.1rem; font-weight:700;">（3）A: 小雪，你去哪儿？ B: 我去超市。妈妈叫<u>我买东西</u>。</div>
+                      <div class="bubble-arti" style="font-size:0.8rem;">→ <strong>Arti:</strong> A: Xiaoxue, kamu mau ke mana? / B: Saya pergi ke supermarket. Ibu menyuruh saya membeli barang.</div>
                     </div>
                   </div>
                 </div>
@@ -2267,6 +2428,79 @@
               <div class="word-char">北京烤鸭</div>
               <div class="word-pinyin">Běi jīng Kǎo yā</div>
               <div class="word-arti">专有名词 · Bebek Panggang Beijing (Peking Duck)</div>
+            </div>
+          </div>
+
+          <!-- Catatan Tambahan Kosakata Teks 4 (Kata 11 – 14) -->
+          <div style="border-top:1px dashed #e2e8f0; padding-top:0.85rem; margin-top:1rem;">
+            <div style="font-size:0.84rem; font-weight:700; color:var(--primary-dark); margin-bottom:0.65rem; display:flex; align-items:center; gap:0.4rem;">
+              <span>📝 Catatan Pola, Sinonim &amp; Contoh Penggunaan · 生词笔记 (Kata 11 – 14)</span>
+            </div>
+            <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(260px, 1fr)); gap:0.75rem;">
+              <!-- 11. 介绍 -->
+              <div style="background:#f8fafc; border-radius:10px; padding:0.75rem 0.9rem; border:1px solid var(--border); border-left:4px solid var(--primary); display:flex; flex-direction:column; gap:0.45rem;">
+                <div style="font-size:0.82rem; font-weight:700; color:var(--primary-dark);">
+                  ⑪ <span class="color-pair"><strong class="obj-hz">介绍</strong> <span class="obj-py">jiè shào</span></span> · <span style="background:#fef3c7; color:#92400e; padding:0.1rem 0.45rem; border-radius:6px; font-size:0.75rem;">memperkenalkan</span>
+                </div>
+                <div style="background:#fff; border-radius:8px; padding:0.55rem 0.75rem; border:1px solid var(--border); cursor:pointer;" onclick="playWord('她给我们介绍了很多东西。','Tā gěi wǒmen jièshào le hěn duō dōngxi.')" title="Klik dengar: 她给我们介绍了很多东西">
+                  <div class="bubble-pinyin" style="margin-top:0; font-size:0.82rem; font-weight:600; color:#b45309;">Tā gěi wǒmen jièshào le hěn duō dōngxi.</div>
+                  <div class="bubble-hanzi" style="font-size:1.08rem; font-weight:700;">她给我们<u>介绍</u>了很多东西。</div>
+                  <div class="bubble-arti" style="font-size:0.79rem; margin-top:0.25rem; padding-top:0.25rem;">→ Beliau memperkenalkan/menceritakan banyak hal kepada kami.</div>
+                </div>
+              </div>
+
+              <!-- 12. 有时 -->
+              <div style="background:#f8fafc; border-radius:10px; padding:0.75rem 0.9rem; border:1px solid var(--border); border-left:4px solid #0284c7; display:flex; flex-direction:column; gap:0.45rem;">
+                <div style="font-size:0.82rem; font-weight:700; color:#0369a1;">
+                  ⑫ <span class="color-pair"><strong class="obj-hz">有时</strong> <span class="obj-py">yǒu shí</span></span> · <span style="background:#e0f2fe; color:#0369a1; padding:0.1rem 0.45rem; border-radius:6px; font-size:0.75rem;">terkadang · sinonim: 有时候</span>
+                </div>
+                <div style="background:#fff; border-radius:8px; padding:0.55rem 0.75rem; border:1px solid var(--border); cursor:pointer;" onclick="playWord('有时候','yǒu shíhou')" title="Klik dengar: 有时候">
+                  <div class="bubble-pinyin" style="margin-top:0; font-size:0.82rem; font-weight:600; color:#0369a1;">yǒu shí hou</div>
+                  <div class="bubble-hanzi" style="font-size:1.1rem; font-weight:700;">有时候</div>
+                  <div class="bubble-arti" style="font-size:0.79rem; margin-top:0.25rem; padding-top:0.25rem;">→ Bentuk lengkap dari <strong>有时</strong> (terkadang / kadang-kadang).</div>
+                </div>
+                <div style="background:#fff; border-radius:8px; padding:0.55rem 0.75rem; border:1px solid var(--border); cursor:pointer;" onclick="playWord('有时我喜欢去学校看书。','Yǒushí wǒ xǐhuan qù xuéxiào kàn shū.')" title="Klik dengar: 有时我喜欢去学校看书">
+                  <div class="bubble-pinyin" style="margin-top:0; font-size:0.82rem; font-weight:600; color:#0369a1;">Yǒushí wǒ xǐhuan qù xuéxiào kàn shū.</div>
+                  <div class="bubble-hanzi" style="font-size:1.08rem; font-weight:700;"><u>有时</u>我喜欢去学校看书。</div>
+                  <div class="bubble-arti" style="font-size:0.79rem; margin-top:0.25rem; padding-top:0.25rem;">→ Terkadang saya suka pergi ke sekolah membaca buku.</div>
+                </div>
+              </div>
+
+              <!-- 13. 懂 -->
+              <div style="background:#f8fafc; border-radius:10px; padding:0.75rem 0.9rem; border:1px solid var(--border); border-left:4px solid #16a34a; display:flex; flex-direction:column; gap:0.45rem;">
+                <div style="font-size:0.82rem; font-weight:700; color:#15803d;">
+                  ⑬ <span class="color-pair"><strong class="obj-hz">懂</strong> <span class="obj-py">dǒng</span></span> · <span style="background:#dcfce7; color:#166534; padding:0.1rem 0.45rem; border-radius:6px; font-size:0.75rem;">pola V + 懂 · sinonim: 明白</span>
+                </div>
+                <div style="background:#fff; border-radius:8px; padding:0.55rem 0.75rem; border:1px solid var(--border); cursor:pointer;" onclick="playWord('明白','míngbai')" title="Klik dengar: 明白">
+                  <div class="bubble-pinyin" style="margin-top:0; font-size:0.82rem; font-weight:600; color:#15803d;">míng bai</div>
+                  <div class="bubble-hanzi" style="font-size:1.1rem; font-weight:700;">明白</div>
+                  <div class="bubble-arti" style="font-size:0.79rem; margin-top:0.25rem; padding-top:0.25rem;">→ Mengerti / paham (sinonim <strong>懂</strong>).</div>
+                </div>
+                <div style="display:grid; grid-template-columns:1fr 1fr; gap:0.45rem;">
+                  <div style="background:#fff; border-radius:8px; padding:0.55rem 0.75rem; border:1px solid var(--border); cursor:pointer;" onclick="playWord('听懂了吗？','Tīng dǒng le ma?')" title="Klik dengar: 听懂了吗？">
+                    <div class="bubble-pinyin" style="margin-top:0; font-size:0.8rem; font-weight:600; color:#15803d;">Tīng dǒng le ma?</div>
+                    <div class="bubble-hanzi" style="font-size:1.05rem; font-weight:700;">听懂了吗？</div>
+                    <div class="bubble-arti" style="font-size:0.78rem; margin-top:0.25rem; padding-top:0.25rem;">→ Sudah paham (dengarnya)?</div>
+                  </div>
+                  <div style="background:#fff; border-radius:8px; padding:0.55rem 0.75rem; border:1px solid var(--border); cursor:pointer;" onclick="playWord('听不懂','tīng bu dǒng')" title="Klik dengar: 听不懂">
+                    <div class="bubble-pinyin" style="margin-top:0; font-size:0.8rem; font-weight:600; color:#15803d;">tīng bu dǒng</div>
+                    <div class="bubble-hanzi" style="font-size:1.05rem; font-weight:700;">听不懂</div>
+                    <div class="bubble-arti" style="font-size:0.78rem; margin-top:0.25rem; padding-top:0.25rem;">→ Gak ngerti (dengarnya).</div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- 14. 意思 -->
+              <div style="background:#f8fafc; border-radius:10px; padding:0.75rem 0.9rem; border:1px solid var(--border); border-left:4px solid #7c3aed; display:flex; flex-direction:column; gap:0.45rem;">
+                <div style="font-size:0.82rem; font-weight:700; color:#6d28d9;">
+                  ⑭ <span class="color-pair"><strong class="obj-hz">意思</strong> <span class="obj-py">yì si</span></span> · <span style="background:#ede9fe; color:#5b21b6; padding:0.1rem 0.45rem; border-radius:6px; font-size:0.75rem;">arti / maksud</span>
+                </div>
+                <div style="background:#fff; border-radius:8px; padding:0.55rem 0.75rem; border:1px solid var(--border); cursor:pointer;" onclick="playWord('什么意思？','Shénme yìsi?')" title="Klik dengar: 什么意思？">
+                  <div class="bubble-pinyin" style="margin-top:0; font-size:0.82rem; font-weight:600; color:#6d28d9;">shénme yìsi?</div>
+                  <div class="bubble-hanzi" style="font-size:1.1rem; font-weight:700;">什么意思？</div>
+                  <div class="bubble-arti" style="font-size:0.79rem; margin-top:0.25rem; padding-top:0.25rem;">→ Artinya apa?</div>
+                </div>
+              </div>
             </div>
           </div>
         </div>
